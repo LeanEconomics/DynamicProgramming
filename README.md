@@ -199,6 +199,7 @@ is in [PROPOSAL-LjungqvistSargent.md](PROPOSAL-LjungqvistSargent.md).
 
 | Project | Chapter | Checked results | Start here |
 | --- | --- | --- | --- |
+| [LjungqvistSargent/LinearProjections](LjungqvistSargent/LinearProjections/README.md) | Appendix B Linear Projections and Hidden Markov Models | 54 theorems: linear least-squares projection of a square-integrable random vector on another over any finite index types (Definition B.1.1, the coefficient Σ_yxΣ_xx⁻¹ and formula (B.1.1)), Theorem B.1.1 (existence and uniqueness, by completing the square), Theorem B.1.2 (the normal equations, the error has zero projection), Theorem B.1.3 (projection on a constant and X), Theorem B.1.4 (orthogonal regressors), affine targets, a concrete two-coin instance, and hidden Markov models (§B.2–B.3: martingale-difference representations, the corrected footnote 1 covariances, the predictive likelihood and the filtering recursion with probability-vector output). Depends on Miao PartialInformation. Corrections: Σ_xx invertibility, the citation in the proof of B.1.3, h for n in (B.1.2), the footnote 1 expansion | [Project overview](LjungqvistSargent/LinearProjections/README.md) |
 
 ## RQMC for Markov chains
 

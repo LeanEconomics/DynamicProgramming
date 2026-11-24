@@ -52,7 +52,7 @@ page.
 sits alongside `AKMM/`, `HeerMaussner/` and the Miao, Stokey–Lucas–Prescott,
 Sargent–Stachurski and Meyn–Tweedie projects, on which it depends.
 
-Status: decisions settled by the user 2026-11-25 ("Yes, as proposed": every §4 item as proposed); Phase 0 scaffold done 2026-11-25; no chapter built yet.
+Status: decisions settled by the user 2026-11-25 ("Yes, as proposed": every §4 item as proposed); Phase 0 scaffold done 2026-11-25; Projects done: B.
 
 ---
 
