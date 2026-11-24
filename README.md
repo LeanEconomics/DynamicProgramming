@@ -4,12 +4,14 @@ Checked dynamic programming, following Sargent and Stachurski, *Dynamic
 Programming*, Volume 1: *Finite States* and Volume 2: *General States*; Stokey
 and Lucas with Prescott, *Recursive Methods in Economic Dynamics*; Miao,
 *Economic Dynamics in Discrete Time*; and Azzimonti, Krusell, McKay and Mukoyama,
-*Macroeconomics*; and Heer and Maußner, *Dynamic General Equilibrium Modeling*. Each folder is an independent Lean/Mathlib
+*Macroeconomics*; Heer and Maußner, *Dynamic General Equilibrium Modeling*; and Ljungqvist
+and Sargent, *Recursive Macroeconomic Theory*. Each folder is an independent Lean/Mathlib
 project for one chapter, with precise statements, a source map to the book's
 results and pages, and reproducible proof checks. Volume 1 projects live under
 `FiniteStates/`, Volume 2 under `GeneralStates/`, Stokey–Lucas–Prescott under
 `RecursiveMethods/`, Miao under `EconomicDynamics/`, Azzimonti–Krusell–McKay–Mukoyama under
-`AKMM/`, Heer–Maußner under `HeerMaussner/`. Results beyond the books
+`AKMM/`, Heer–Maußner under `HeerMaussner/`, Ljungqvist–Sargent under `LjungqvistSargent/`.
+Results beyond the books
 that build on them live under `Extensions/`.
 
 | Project | Chapter | Checked results | Start here |
@@ -184,6 +186,19 @@ them proved. As in the AKMM programme, projects depend on earlier projects throu
 | [HeerMaussner/DifferentiationIntegration](HeerMaussner/DifferentiationIntegration/README.md) | 14 Differentiation and Integration | 153 theorems: forward, backward and central differences (14.1)–(14.8) with truncation and round-off error bounds and the optimal step, Richardson extrapolation (Algorithm 14.2.1) to any order, mixed partials (14.9)–(14.14), Newton–Cotes rules (14.15)–(14.18) with trapezoid error and Simpson's exactness for cubics, general Gaussian quadrature (real simple nodes, positive weights, exactness to degree 2m − 1, sharpness, the Hermite-interpolation remainder), Gauss–Chebyshev (Theorem 14.3.1 with its remainder, (14.20)–(14.22)), change of variables (14.21)–(14.23), monomial rules of degree 3 and 5 on the cube (14.24)–(14.26), normal expectations by standardisation (14.27)–(14.29), Gauss–Hermite existence and remainder (14.30)–(14.31), Golub–Welsch (nodes = eigenvalues of the Jacobi matrix, weights from eigenvectors), product rules (14.32)–(14.33) and the Gaussian monomial rules (14.34)–(14.41). Depends on HeerMaussner/FunctionApproximation and Miao NumericalMethods. Lean counterexamples: the round-off bound on p. 793, (14.14), (14.27), var(x) = E(xxᵀ), the (14.38) node, the (14.41) weight | [Chapter overview](HeerMaussner/DifferentiationIntegration/README.md) |
 | [HeerMaussner/NonlinearEquations](HeerMaussner/NonlinearEquations/README.md) | 15 Nonlinear Equations and Optimization | 124 theorems: stopping criteria and convergence rates (15.3)–(15.9) with linear, superlinear and quadratic convergence and the a-posteriori bound for contractions, bisection (Algorithm 15.3.1: bracketing, length, convergence, termination) and its uniqueness condition, modified Newton (15.10) and the secant method (15.11) with local convergence, Gauss–Seidel iteration under Carnahan's condition, Newton's method for systems with local quadratic convergence (Theorem 15.3.1) and backtracking (Algorithm 15.3.2), Broyden's update (15.14)–(15.17) as the Frobenius-minimal secant change with Sherman–Morrison, line search (15.18)–(15.22) with the quadratic and cubic step rules and termination of Algorithm 15.3.3, trust regions with the Cauchy and dogleg steps, golden-section search (15.23)–(15.26) and Algorithm 15.4.1 (bracketing, convergence, termination), Gauss–Newton (15.28) and its normal equations, quasi-Newton steps (15.29) with the BFGS update (15.30)–(15.31) symmetric, positive definite and satisfying the secant condition, and genetic algorithms (selection, sampling, sigma scaling, crossover, mutation (15.32)–(15.33), elitism). Depends on AKMM/ComputationalTools. Lean counterexamples: (15.3) for q = 2, the scaled criterion after (15.8), bisection uniqueness for monotone f, the Algorithm 15.3.2 boundary step, λ₂ in (15.20), the polynomial-gradient Lipschitz claim, the second-order necessary condition, linear crossover, sigma-scaling probabilities | [Chapter overview](HeerMaussner/NonlinearEquations/README.md) |
 | [HeerMaussner/DifferenceEquations](HeerMaussner/DifferenceEquations/README.md) | 16 Difference Equations and Stochastic Processes | 143 theorems: difference operators, the scalar equation (16.1) and its stability over ℝ and ℂ, linear systems (16.2)–(16.3) with diagonalisable and saddle cases (Theorem 16.2.1, convergence iff the initial point lies in the stable subspace), local asymptotic stability of a nonlinear map when every Jacobian eigenvalue lies inside the unit circle (without Hartman–Grobman), boundary value problems and shooting, strict and covariance stationarity, consistency of sample means, covariances and autocorrelations (16.6)–(16.10) for ergodic processes, VAR(1) moments (16.11), AR processes (16.12)–(16.16), Markov chains (16.14)–(16.15) with stationary distributions and the linear system for π, the employment chain and Table 16.1, Tauchen's algorithm (Algorithm 16.4.1) and Rouwenhorst's (Algorithm 16.4.2, corrected grid, for every ρ in (−1, 1), with the Kopecky–Suen variance), linear filters (16.17) and the HP filter (16.18)–(16.19: positive definite pentadiagonal A, unique trend, the λ = 0 and λ → ∞ limits, linear-trend invariance, strict gain). Depends on Miao DifferenceEquations, MarkovProcesses, RationalExpectations and ErgodicTheory, Sargent–Stachurski MarkovDynamics and AKMM/RealBusinessCycles and ComputationalTools. Lean counterexamples: the Rouwenhorst grid, the cos boundary value problem, rank(I − P′), the eigenvector of −P′, "at least k steps", the tridiagonal A, the HP penalty, the 32-quarter cutoff | [Chapter overview](HeerMaussner/DifferenceEquations/README.md) |
+
+## Ljungqvist and Sargent
+
+Lars Ljungqvist and Thomas J. Sargent, *Recursive Macroeconomic Theory* (4th edition, MIT Press,
+2018), one project per chapter and per technical appendix under `LjungqvistSargent/`, cited by
+the 4th edition's pages. The two appendices (functional analysis; linear projections and hidden
+Markov models) are built first, then Chapters 1–31. The analytic parts of the end-of-chapter
+exercises are formalised with each chapter. As in the AKMM and Heer–Maußner programmes, projects
+depend on earlier projects through Lake `require`s instead of copying their material. The plan
+is in [PROPOSAL-LjungqvistSargent.md](PROPOSAL-LjungqvistSargent.md).
+
+| Project | Chapter | Checked results | Start here |
+| --- | --- | --- | --- |
 
 ## RQMC for Markov chains
 
