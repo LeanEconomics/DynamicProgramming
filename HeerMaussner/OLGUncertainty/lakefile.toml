@@ -1,0 +1,31 @@
+name = "HMOLGUncertainty"
+version = "0.1.0"
+keywords = ["math", "economics", "macroeconomics", "computational economics"]
+defaultTargets = ["HMOLGUncertainty"]
+
+[leanOptions]
+pp.unicode.fun = true # pretty-prints `fun a ↦ b`
+autoImplicit = false
+relaxedAutoImplicit = false
+weak.linter.mathlibStandardSet = true
+maxSynthPendingDepth = 3
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "v4.34.0"
+
+[[require]]
+name = "HMOLGPerfectForesight"
+path = "../../HeerMaussner/OLGPerfectForesight"
+
+[[require]]
+name = "HMDifferenceEquations"
+path = "../../HeerMaussner/DifferenceEquations"
+
+[[require]]
+name = "IncompleteMarkets"
+path = "../../EconomicDynamics/IncompleteMarkets"
+
+[[lean_lib]]
+name = "HMOLGUncertainty"
