@@ -50,7 +50,7 @@ by a similar factor.
 alongside `AKMM/` and the Miao (`EconomicDynamics/`), Stokey–Lucas–Prescott, Sargent–Stachurski
 and Meyn–Tweedie projects, on which it depends heavily.
 
-Status: decisions settled by the user 2026-11-25 ("Yes, as proposed": every §4 item as proposed); Phase 0 scaffold done 2026-11-25; Chapters done: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16.
+Status: decisions settled by the user 2026-11-25 ("Yes, as proposed": every §4 item as proposed); Phase 0 scaffold done 2026-11-25; all 16 chapters done 2026-11-25 (2,233 theorems; Part III first, then Chapters 1–11, on stacked branches from `hm-ch12-linear-algebra` to `hm-ch06-simulation-methods`). Items listed as beyond the text, deferred (decision 5) are in each project's source map.
 
 ---
 
