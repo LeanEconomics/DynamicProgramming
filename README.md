@@ -4,12 +4,12 @@ Checked dynamic programming, following Sargent and Stachurski, *Dynamic
 Programming*, Volume 1: *Finite States* and Volume 2: *General States*; Stokey
 and Lucas with Prescott, *Recursive Methods in Economic Dynamics*; Miao,
 *Economic Dynamics in Discrete Time*; and Azzimonti, Krusell, McKay and Mukoyama,
-*Macroeconomics*. Each folder is an independent Lean/Mathlib
+*Macroeconomics*; and Heer and Maußner, *Dynamic General Equilibrium Modeling*. Each folder is an independent Lean/Mathlib
 project for one chapter, with precise statements, a source map to the book's
 results and pages, and reproducible proof checks. Volume 1 projects live under
 `FiniteStates/`, Volume 2 under `GeneralStates/`, Stokey–Lucas–Prescott under
 `RecursiveMethods/`, Miao under `EconomicDynamics/`, Azzimonti–Krusell–McKay–Mukoyama under
-`AKMM/`. Results beyond the books
+`AKMM/`, Heer–Maußner under `HeerMaussner/`. Results beyond the books
 that build on them live under `Extensions/`.
 
 | Project | Chapter | Checked results | Start here |
@@ -154,6 +154,20 @@ copying their material. The plan is in [PROPOSAL-AKMM.md](PROPOSAL-AKMM.md).
 | [AKMM/InternationalMacro](AKMM/InternationalMacro/README.md) | 23 International Macroeconomics | 133 theorems: open-economy accounting identities, Armington CES demand and duality (23.3)–(23.6), the real exchange rate (23.8) with PPP iff identical baskets and home bias, complete-markets risk sharing (23.9)–(23.16) on an event tree, UIP (23.11) and the corrected (23.19), the box envelope result, the bond-economy martingale and unit root, the log-linear system (23.21)–(23.27) as exact derivatives, equilibrium terms of trade (23.28)–(23.29) with signs and limits, Cole–Obstfeld and Backus–Smith, net exports (23.30)–(23.31) and the GE Marshall–Lerner condition, the production economy (23.33)–(23.38), footnote 30, and the symmetric steady state (existence, uniqueness for φ ≥ 1/2, and multiplicity below). Depends on Miao CompleteMarkets and Obstfeld–Rogoff IntertemporalTrade, RealExchangeRate, SmallOpenEconomyDynamics and StickyPriceModels. Lean counterexamples: footnote 15, R ≥ 1 on p. 709, (23.19), (23.36) | [Chapter overview](AKMM/InternationalMacro/README.md) |
 | [AKMM/SovereignDefault](AKMM/SovereignDefault/README.md) | 24 Sovereign Debt and Default Risk | 220 theorems: the two-period default model in full (the default rule (24.3)–(24.4), the zero-profit price (24.5) and its properties, existence of an optimal borrowing level on the increasing side of the Laffer curve, the Leibniz derivative and Euler equation (24.6), state-contingent debt (footnote 8), FOSD (footnote 14)), long-term debt bookkeeping (24.7)–(24.8) with yield, duration and spread, the bond-price recursion (24.12) as a contraction, the Bellman system (24.9)–(24.11) as a Blackwell RDP with monotone values and default sets, existence and uniqueness of the Markov perfect equilibrium for one-period debt with continuous debt (Auclert–Rognlie replication, Aguiar–Amador capacity contraction; permanent exclusion, satiated utility for existence), two equilibria on a debt grid for δ = 1/2 and for δ = 1, the finite-horizon game (unique equilibrium, converging to the MPE under a slope condition on u, via a moving-contraction lemma), two MPEs with long-term debt (δ = 1/2) on continuous debt in an economy whose δ = 1 version has a unique MPE, strict self-fulfilling dilution (with B′ ≥ 0 and a crisis state: values strictly lower and dilution strictly preferred, unique equilibrium at δ = 1), Markov perfect equilibrium as a fixed point with a proved instance, (24.13) and debt dilution, footnote 44 by the implicit function theorem, and extreme-value smoothing with logit choice probabilities derived from Gumbel laws (24.A.6), plus the calibration formulas. Depends on Sargent–Stachurski RecursiveDecisionProcesses and Obstfeld–Rogoff CapitalMarketImperfections. Lean counterexamples: (24.5), (24.13), the μ in Table 24.A.1 | [Chapter overview](AKMM/SovereignDefault/README.md) |
 | [AKMM/Sustainability](AKMM/Sustainability/README.md) | 25 Sustainability | 164 theorems: temperature dynamics (25.1) and the climate sensitivity (25.3), the two-box climate (25.4)–(25.5) with its unique steady state and stability, the corrected carbon cycle (25.6)–(25.8) as a Markov system with conservation of carbon, the GHKT kernel (25.9)–(25.10), Nordhaus damages and footnote 12, adaptation, the static integrated assessment model (market, planner, the Pigouvian tax τ* = 2γE*, caps, two firms), the log-utility oil owner, CES energy (25.26)–(25.28), the constant saving rate with the transversality argument, the GHKT optimal carbon tax (25.32) as a planner theorem proved by guess-and-verify with a concrete coal economy, cake eating and its Hotelling equilibrium, Dasgupta–Heal, Hotelling with extraction costs, the Leontief resource economy, the corrected CES inversion (25.33)–(25.34), the technology menu, and App. 25.A. Depends on Sargent–Stachurski ContinuousTime and OperatorsFixedPoints, Miao DifferenceEquations, SLP DeterministicApplications and Obstfeld–Rogoff RealExchangeRate. Lean counterexamples: (25.6) carbon totals, (25.10), (25.29) and its saving display, (25.34) | [Chapter overview](AKMM/Sustainability/README.md) |
+
+## Heer and Maußner
+
+Burkhard Heer and Alfred Maußner, *Dynamic General Equilibrium Modeling: Computational Methods
+and Applications* (3rd edition, Springer, 2024), one project per chapter under `HeerMaussner/`,
+cited by the 3rd edition's pages. Part III (the numerical tools, Chapters 12–16) is built first,
+then Chapters 1–11, so that the model chapters depend on the tool chapters. Algorithms are
+formalised as maps on grids, matrices and functions, with the properties the book claims for
+them proved. As in the AKMM programme, projects depend on earlier projects through Lake
+`require`s instead of copying their material. The plan is in
+[PROPOSAL-HeerMaussner.md](PROPOSAL-HeerMaussner.md).
+
+| Project | Chapter | Checked results | Start here |
+| --- | --- | --- | --- |
 
 ## RQMC for Markov chains
 
