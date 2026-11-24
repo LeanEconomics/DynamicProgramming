@@ -50,7 +50,7 @@ by a similar factor.
 alongside `AKMM/` and the Miao (`EconomicDynamics/`), Stokey–Lucas–Prescott, Sargent–Stachurski
 and Meyn–Tweedie projects, on which it depends heavily.
 
-Status: decisions settled by the user 2026-11-25 ("Yes, as proposed": every §4 item as proposed); Phase 0 scaffold done 2026-11-25; Chapters done: 1, 2, 3, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16.
+Status: decisions settled by the user 2026-11-25 ("Yes, as proposed": every §4 item as proposed); Phase 0 scaffold done 2026-11-25; Chapters done: 1, 2, 3, 5, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16.
 
 ---
 
