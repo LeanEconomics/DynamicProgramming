@@ -1,0 +1,1857 @@
+{
+  "checked_at_utc": "2026-11-24T16:33:06.814602+00:00",
+  "theorems": 165,
+  "module_theorems": {
+    "HMLinearAlgebra/ComplexNumbers.lean": 10,
+    "HMLinearAlgebra/Norms.lean": 7,
+    "HMLinearAlgebra/MatrixAlgebra.lean": 31,
+    "HMLinearAlgebra/PartitionedInverse.lean": 6,
+    "HMLinearAlgebra/KroneckerVec.lean": 13,
+    "HMLinearAlgebra/QuadraticForms.lean": 15,
+    "HMLinearAlgebra/Eigenvalues.lean": 20,
+    "HMLinearAlgebra/Jordan.lean": 11,
+    "HMLinearAlgebra/Schur.lean": 6,
+    "HMLinearAlgebra/QZ.lean": 9,
+    "HMLinearAlgebra/LUCholesky.lean": 19,
+    "HMLinearAlgebra/QR.lean": 3,
+    "HMLinearAlgebra/SVD.lean": 15
+  },
+  "audited_declarations": 182,
+  "declarations": [
+    {
+      "name": "HM.LinearAlgebra.cn_modulus",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/ComplexNumbers.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.cn_polar",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/ComplexNumbers.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.cn_add",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/ComplexNumbers.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.cn_mul",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/ComplexNumbers.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.cn_conj",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/ComplexNumbers.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.cn_polar_mul",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/ComplexNumbers.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.eq_12_1",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/ComplexNumbers.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.cn_norm_pow",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/ComplexNumbers.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.eq_12_2",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/ComplexNumbers.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.cn_pow_tendsto_zero_iff",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/ComplexNumbers.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.vec_axpy",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/Norms.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.eq_12_3",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/Norms.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.norm_sup_eq",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/Norms.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.norm_two_eq",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/Norms.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.linIndep_iff_book",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/Norms.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.basis_representation",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/Norms.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.matrix_norm_two_eq",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/Norms.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.eq_12_4",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/MatrixAlgebra.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.eq_12_5a",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/MatrixAlgebra.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.eq_12_5b",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/MatrixAlgebra.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.eq_12_6",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/MatrixAlgebra.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.eq_12_7a",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/MatrixAlgebra.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.eq_12_7b",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/MatrixAlgebra.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.eq_12_7c",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/MatrixAlgebra.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.mul_not_comm",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/MatrixAlgebra.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.eq_12_8",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/MatrixAlgebra.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.eq_12_9_row",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/MatrixAlgebra.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.eq_12_9_col",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/MatrixAlgebra.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.eq_12_10a",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/MatrixAlgebra.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.eq_12_10b",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/MatrixAlgebra.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.rank_row_eq_col",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/MatrixAlgebra.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.conjTranspose_apply'",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/MatrixAlgebra.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.eq_12_11",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/MatrixAlgebra.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.inv_unique",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/MatrixAlgebra.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.no_inverse_of_det_zero",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/MatrixAlgebra.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.det_zero_of_zero_row",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/MatrixAlgebra.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.det_zero_of_dependent_rows",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/MatrixAlgebra.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.det_zero_of_dependent_cols",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/MatrixAlgebra.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.eq_12_15a",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/MatrixAlgebra.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.eq_12_15b",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/MatrixAlgebra.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.eq_12_15c",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/MatrixAlgebra.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.eq_12_15d",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/MatrixAlgebra.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.orthogonal_inv",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/MatrixAlgebra.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.unitary_inv",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/MatrixAlgebra.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.eq_12_16",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/MatrixAlgebra.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.eq_12_17a",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/MatrixAlgebra.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.eq_12_17b",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/MatrixAlgebra.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.eq_12_17c",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/MatrixAlgebra.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.pi_det_eq_schur\u2081\u2081",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/PartitionedInverse.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.pi_det_eq_schur\u2082\u2082",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/PartitionedInverse.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.eq_12_13",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/PartitionedInverse.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.eq_12_14",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/PartitionedInverse.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.eq_12_13_printed_false",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/PartitionedInverse.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.eq_12_14_printed_false",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/PartitionedInverse.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.eq_12_18",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/KroneckerVec.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.eq_12_19a",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/KroneckerVec.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.eq_12_19b",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/KroneckerVec.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.eq_12_19c",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/KroneckerVec.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.eq_12_19d",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/KroneckerVec.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.eq_12_19e",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/KroneckerVec.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.eq_12_20",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/KroneckerVec.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.eq_12_21a",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/KroneckerVec.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.eq_12_21b_left",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/KroneckerVec.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.eq_12_21b_right",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/KroneckerVec.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.eq_12_21c_left",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/KroneckerVec.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.eq_12_21c_mid",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/KroneckerVec.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.eq_12_21c_right",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/KroneckerVec.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.gradCLM",
+      "kind": "def",
+      "module": "HMLinearAlgebra/QuadraticForms.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.gradCLM_apply",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/QuadraticForms.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.eq_12_22",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/QuadraticForms.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.eq_12_23",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/QuadraticForms.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.eq_12_24",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/QuadraticForms.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.eq_12_25a",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/QuadraticForms.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.eq_12_25b",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/QuadraticForms.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.eq_12_26_expand",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/QuadraticForms.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.eq_12_26_upper",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/QuadraticForms.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.qf_symmetrise",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/QuadraticForms.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.eq_12_27",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/QuadraticForms.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.IsPSDQ",
+      "kind": "def",
+      "module": "HMLinearAlgebra/QuadraticForms.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.IsPDQ",
+      "kind": "def",
+      "module": "HMLinearAlgebra/QuadraticForms.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.IsNSDQ",
+      "kind": "def",
+      "module": "HMLinearAlgebra/QuadraticForms.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.IsNDQ",
+      "kind": "def",
+      "module": "HMLinearAlgebra/QuadraticForms.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.qf_neg_iff",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/QuadraticForms.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.qf_pd_iff_posDef",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/QuadraticForms.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.btb_psd",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/QuadraticForms.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.btb_pd_iff",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/QuadraticForms.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.btb_pd_printed_false",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/QuadraticForms.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.eq_12_28",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/Eigenvalues.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.left_eigvec_iff",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/Eigenvalues.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.eig_iff_det",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/Eigenvalues.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.eig_det_eq_charpoly",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/Eigenvalues.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.eig_charpoly_degree",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/Eigenvalues.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.eig_exists",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/Eigenvalues.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.eig_card_roots",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/Eigenvalues.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.eig_smul",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/Eigenvalues.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.eig_normalize",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/Eigenvalues.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.eig_unitary_norm",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/Eigenvalues.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.eq_12_29a",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/Eigenvalues.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.eq_12_29b",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/Eigenvalues.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.IsGenEigvec",
+      "kind": "def",
+      "module": "HMLinearAlgebra/Eigenvalues.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.genEigvec_rank_one",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/Eigenvalues.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.eig_toLin'_pow",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/Eigenvalues.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.genEigvec_mem",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/Eigenvalues.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.genEigenspaces_span",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/Eigenvalues.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.stableE",
+      "kind": "def",
+      "module": "HMLinearAlgebra/Eigenvalues.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.centerE",
+      "kind": "def",
+      "module": "HMLinearAlgebra/Eigenvalues.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.unstableE",
+      "kind": "def",
+      "module": "HMLinearAlgebra/Eigenvalues.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.eigenspace_partition",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/Eigenvalues.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.eig_subspace_invariant",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/Eigenvalues.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.stableE_tendsto_iff",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/Eigenvalues.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.stableE_finrank",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/Eigenvalues.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.diag_of_distinct",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/Jordan.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.diag_exists_of_distinct",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/Jordan.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.not_diagonalisable",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/Jordan.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.jordan_example",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/Jordan.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.real_jordan_block_eig",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/Jordan.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.jordan_conj_pow",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/Jordan.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.eq_12_31",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/Jordan.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.eq_12_31_sqrt",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/Jordan.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.psd_printed_false",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/Jordan.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.psd_example_not_diagonalisable",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/Jordan.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.eq_12_32",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/Jordan.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.schur_charpoly_deflate",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/Schur.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.schur_map_univ_succ",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/Schur.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.schur_any_order",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/Schur.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.schur_listing",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/Schur.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.eq_12_33",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/Schur.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.schur_diag_eq_roots",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/Schur.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.qzKey",
+      "kind": "def",
+      "module": "HMLinearAlgebra/QZ.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.qzKey_of_ne",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/QZ.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.qzKey_smul",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/QZ.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.qz_min_eigenpair",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/QZ.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.qz_sorted",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/QZ.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.qz_regular_iff",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/QZ.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.eq_12_34",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/QZ.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.qz_reverse_eigenvalue",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/QZ.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.qz_infinite_eigenvalue",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/QZ.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.qz_singular_pencil",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/QZ.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.IsUnitLower",
+      "kind": "def",
+      "module": "HMLinearAlgebra/LUCholesky.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.leadBlock",
+      "kind": "def",
+      "module": "HMLinearAlgebra/LUCholesky.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.lu_lower_mul_diag",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/LUCholesky.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.lu_lead_mul",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/LUCholesky.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.lu_lead_det_upper",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/LUCholesky.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.lu_lead_det_lower",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/LUCholesky.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.lu_exists",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/LUCholesky.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.eq_12_36",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/LUCholesky.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.lu_unique",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/LUCholesky.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.lu_printed_false",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/LUCholesky.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.lu_permuted_example",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/LUCholesky.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.eq_12_37",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/LUCholesky.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.cholesky_sign",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/LUCholesky.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.fwdSub",
+      "kind": "def",
+      "module": "HMLinearAlgebra/LUCholesky.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.backSub",
+      "kind": "def",
+      "module": "HMLinearAlgebra/LUCholesky.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.fwd_sub_formula",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/LUCholesky.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.back_sub_formula",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/LUCholesky.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.fwd_sub_unit",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/LUCholesky.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.lu_row_split",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/LUCholesky.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.fwd_sub_solves",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/LUCholesky.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.back_sub_solves",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/LUCholesky.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.lu_solve",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/LUCholesky.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.cholesky_solve",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/LUCholesky.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.IsUpperTrap",
+      "kind": "def",
+      "module": "HMLinearAlgebra/QR.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.qr_exists",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/QR.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.qr_solve",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/QR.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.eq_12_38",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/QR.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.svdD",
+      "kind": "def",
+      "module": "HMLinearAlgebra/SVD.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.svdU1",
+      "kind": "def",
+      "module": "HMLinearAlgebra/SVD.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.svd_UD",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/SVD.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.svd_full_to_thin",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/SVD.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.svd_gram",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/SVD.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.svd_eigen",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/SVD.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.svd_eigen_only",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/SVD.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.svd_sigma_sqrt",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/SVD.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.svd_zero_sigma",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/SVD.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.svd_thin_exists",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/SVD.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.svd_ls",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/SVD.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.svd_principal_components",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/SVD.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.svd_trunc_gram",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/SVD.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.eq_12_40",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/SVD.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.eq_12_40_full",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/SVD.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.svd_cond_gram",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/SVD.lean"
+    },
+    {
+      "name": "HM.LinearAlgebra.svd_cond_printed_false",
+      "kind": "theorem",
+      "module": "HMLinearAlgebra/SVD.lean"
+    }
+  ],
+  "full_build": "passed",
+  "fresh_source_compilation": "passed",
+  "fresh_source_lint_options": [
+    "-Dlinter.mathlibStandardSet=true",
+    "-Dlinter.style.header=false"
+  ],
+  "axioms": {
+    "HM.LinearAlgebra.cn_modulus": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.cn_polar": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.cn_add": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.cn_mul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.cn_conj": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.cn_polar_mul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.eq_12_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.cn_norm_pow": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.eq_12_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.cn_pow_tendsto_zero_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.vec_axpy": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.eq_12_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.norm_sup_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.norm_two_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.linIndep_iff_book": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.basis_representation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.matrix_norm_two_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.eq_12_4": [
+      "propext",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.eq_12_5a": [
+      "propext",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.eq_12_5b": [
+      "propext",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.eq_12_6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.eq_12_7a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.eq_12_7b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.eq_12_7c": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.mul_not_comm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.eq_12_8": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.eq_12_9_row": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.eq_12_9_col": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.eq_12_10a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.eq_12_10b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.rank_row_eq_col": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.conjTranspose_apply'": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.eq_12_11": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.inv_unique": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.no_inverse_of_det_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.det_zero_of_zero_row": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.det_zero_of_dependent_rows": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.det_zero_of_dependent_cols": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.eq_12_15a": [
+      "propext",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.eq_12_15b": [
+      "propext",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.eq_12_15c": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.eq_12_15d": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.orthogonal_inv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.unitary_inv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.eq_12_16": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.eq_12_17a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.eq_12_17b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.eq_12_17c": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.pi_det_eq_schur\u2081\u2081": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.pi_det_eq_schur\u2082\u2082": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.eq_12_13": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.eq_12_14": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.eq_12_13_printed_false": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.eq_12_14_printed_false": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.eq_12_18": [
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.eq_12_19a": [
+      "propext",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.eq_12_19b": [
+      "propext",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.eq_12_19c": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.eq_12_19d": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.eq_12_19e": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.eq_12_20": [],
+    "HM.LinearAlgebra.eq_12_21a": [],
+    "HM.LinearAlgebra.eq_12_21b_left": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.eq_12_21b_right": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.eq_12_21c_left": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.eq_12_21c_mid": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.eq_12_21c_right": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.gradCLM": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.gradCLM_apply": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.eq_12_22": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.eq_12_23": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.eq_12_24": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.eq_12_25a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.eq_12_25b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.eq_12_26_expand": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.eq_12_26_upper": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.qf_symmetrise": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.eq_12_27": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.IsPSDQ": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.IsPDQ": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.IsNSDQ": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.IsNDQ": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.qf_neg_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.qf_pd_iff_posDef": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.btb_psd": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.btb_pd_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.btb_pd_printed_false": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.eq_12_28": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.left_eigvec_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.eig_iff_det": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.eig_det_eq_charpoly": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.eig_charpoly_degree": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.eig_exists": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.eig_card_roots": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.eig_smul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.eig_normalize": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.eig_unitary_norm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.eq_12_29a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.eq_12_29b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.IsGenEigvec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.genEigvec_rank_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.eig_toLin'_pow": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.genEigvec_mem": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.genEigenspaces_span": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.stableE": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.centerE": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.unstableE": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.eigenspace_partition": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.eig_subspace_invariant": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.stableE_tendsto_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.stableE_finrank": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.diag_of_distinct": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.diag_exists_of_distinct": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.not_diagonalisable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.jordan_example": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.real_jordan_block_eig": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.jordan_conj_pow": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.eq_12_31": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.eq_12_31_sqrt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.psd_printed_false": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.psd_example_not_diagonalisable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.eq_12_32": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.schur_charpoly_deflate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.schur_map_univ_succ": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.schur_any_order": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.schur_listing": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.eq_12_33": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.schur_diag_eq_roots": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.qzKey": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.qzKey_of_ne": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.qzKey_smul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.qz_min_eigenpair": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.qz_sorted": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.qz_regular_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.eq_12_34": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.qz_reverse_eigenvalue": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.qz_infinite_eigenvalue": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.qz_singular_pencil": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.IsUnitLower": [
+      "propext",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.leadBlock": [
+      "propext",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.lu_lower_mul_diag": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.lu_lead_mul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.lu_lead_det_upper": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.lu_lead_det_lower": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.lu_exists": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.eq_12_36": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.lu_unique": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.lu_printed_false": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.lu_permuted_example": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.eq_12_37": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.cholesky_sign": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.fwdSub": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.backSub": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.fwd_sub_formula": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.back_sub_formula": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.fwd_sub_unit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.lu_row_split": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.fwd_sub_solves": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.back_sub_solves": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.lu_solve": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.cholesky_solve": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.IsUpperTrap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.qr_exists": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.qr_solve": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.eq_12_38": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.svdD": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.svdU1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.svd_UD": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.svd_full_to_thin": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.svd_gram": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.svd_eigen": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.svd_eigen_only": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.svd_sigma_sqrt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.svd_zero_sigma": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.svd_thin_exists": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.svd_ls": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.svd_principal_components": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.svd_trunc_gram": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.eq_12_40": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.eq_12_40_full": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.svd_cond_gram": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.LinearAlgebra.svd_cond_printed_false": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "source_sha256": {
+    "HMLinearAlgebra/ComplexNumbers.lean": "9f50a728f15e56009c18c6d328e69d5302fff6af813e16e8b96e01d8fd2fb5f8",
+    "HMLinearAlgebra/Norms.lean": "74f34e82b280ad6147f86ed3e48691d46bcd0990e683d043efab4b54cb60801b",
+    "HMLinearAlgebra/MatrixAlgebra.lean": "54085c2906f1ab1cccb89e53df6bf081af87b14296f2415deccb71c85887c458",
+    "HMLinearAlgebra/PartitionedInverse.lean": "2efd1122ab1f40daeadee53b7f1171de2a88c14bdc16a4c9b56187f46caa811f",
+    "HMLinearAlgebra/KroneckerVec.lean": "b43708b5511b13f21e29296040e3b2f571c10d900789b002997216c4a3bba4e6",
+    "HMLinearAlgebra/QuadraticForms.lean": "e7058884ba16a756a05e8393dbee3bae24c89fbb6eb6730e596099d113564b3e",
+    "HMLinearAlgebra/Eigenvalues.lean": "04c0fa85262763a46311f7aeb6627d2e3917816bb877235b70c762feb2275d30",
+    "HMLinearAlgebra/Jordan.lean": "ba0b1cd063748c7076b0ae2cf95b2f9d6455bac86793df4bf94e1519cad1da5f",
+    "HMLinearAlgebra/Schur.lean": "22c3376fd5618c57a6c6f1e45cfed6aed9071a707d3605903504e68e54e65d57",
+    "HMLinearAlgebra/QZ.lean": "3a4886886a87dff853b9f730f98432f92e2d4065305acb4a3e6c270f6ba8bf61",
+    "HMLinearAlgebra/LUCholesky.lean": "a26d70da16109311ad9e6c8427fa5dd6ce1fe194c282c2b9e7b5387350cdde49",
+    "HMLinearAlgebra/QR.lean": "286699a730aa81f6febe175ca217350924fbf5589040f554fec6a213d7315c5f",
+    "HMLinearAlgebra/SVD.lean": "dbe089e28e9439896b408b931f640f3f46e2cd4a9cb40c63522d3bad663116cf",
+    "HMLinearAlgebra.lean": "0cfd68de3734debea2b255011ad4f7ad007f9a486d3262fc25de68f9dfc376ab",
+    "lean-toolchain": "8733782dc070a99b312039cda424f601b80f3be6f6f512627da5ba25adc27632",
+    "lakefile.toml": "ff45e04858e4d436049971e22d4e5961c6c7dc5f483a2ddc96c289d26f999230",
+    "lake-manifest.json": "3dbfa5c5ecb309153cfebb5c8cfc07b0c7d7ab78196c7223207640a095f53b8c",
+    "proof-manifest.json": "3163b8ef699ab05911f79cd9858304235ee21019783a73e28aade0821d66d007",
+    "scripts/verify.py": "a70b1fa704dd590f937f8b37682afa88a9d85a9150065acb935c7d2c9589da3b",
+    "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+  },
+  "fresh_audit_sha256": "baef1196bc7d265c40172503ccca70927f0043bc774a6b2a9f20fcfe4d3f12b7",
+  "lean_toolchain": "leanprover/lean4:v4.34.0",
+  "scope": "Heer and Maussner, Chapter 12: complex numbers, norms, matrix algebra, Kronecker and vec rules, quadratic forms, eigenvalues and matrix factorisations.",
+  "source": "Burkhard Heer and Alfred Maussner, Dynamic General Equilibrium Modeling: Computational Methods and Applications, 3rd edition (Springer, 2024), Chapter 12"
+}

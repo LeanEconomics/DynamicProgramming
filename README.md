@@ -168,6 +168,7 @@ them proved. As in the AKMM programme, projects depend on earlier projects throu
 
 | Project | Chapter | Checked results | Start here |
 | --- | --- | --- | --- |
+| [HeerMaussner/LinearAlgebra](HeerMaussner/LinearAlgebra/README.md) | 12 Linear Algebra | 165 theorems: complex numbers in polar form and De Moivre (12.1)–(12.2), norms, matrix algebra and determinants (12.4)–(12.17), the corrected partitioned inverses (12.13)–(12.14), Kronecker and vec rules (12.18)–(12.21), gradients of linear and quadratic forms (12.22)–(12.27) and definiteness (BᵀB positive semidefinite, definite iff full column rank), eigenvalues with trace and determinant (12.29) and the stable/centre/unstable decomposition, diagonalisation with distinct eigenvalues and matrix roots (12.31)–(12.32), Schur triangulation with eigenvalues in any prescribed order, QZ with eigenvalues sorted by modulus and infinite eigenvalues (12.34), LU existence iff nonzero leading minors with uniqueness, Cholesky, forward and back substitution, QR and column-pivoted QR, and the thin SVD for full column rank with least squares and the truncated principal-components estimator (12.40). Depends on Miao DifferenceEquations and AKMM/QuantitativeMethods. Lean counterexamples: (12.13), (12.14), "BᵀB positive definite", nonnegative eigenvalues ⇒ semidefinite, full rank ⇒ LU, the condition number of XᵀX, QZ for a singular pencil | [Chapter overview](HeerMaussner/LinearAlgebra/README.md) |
 
 ## RQMC for Markov chains
 
