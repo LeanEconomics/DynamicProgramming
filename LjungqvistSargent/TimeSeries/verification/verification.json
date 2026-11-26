@@ -1,0 +1,4042 @@
+{
+  "checked_at_utc": "2026-11-26T10:20:23.623457+00:00",
+  "theorems": 338,
+  "module_theorems": {
+    "LSTimeSeries/MarkovChains.lean": 31,
+    "LSTimeSeries/Ergodicity.lean": 26,
+    "LSTimeSeries/MarkovLLN.lean": 14,
+    "LSTimeSeries/LinearStateSpace.lean": 24,
+    "LSTimeSeries/QuadraticSums.lean": 16,
+    "LSTimeSeries/Regression.lean": 7,
+    "LSTimeSeries/Likelihood.lean": 9,
+    "LSTimeSeries/KalmanFilter.lean": 19,
+    "LSTimeSeries/InnovationsVAR.lean": 7,
+    "LSTimeSeries/Muth.lean": 22,
+    "LSTimeSeries/Jovanovic.lean": 9,
+    "LSTimeSeries/Spectrum.lean": 17,
+    "LSTimeSeries/PermanentIncome.lean": 28,
+    "LSTimeSeries/DifferenceEquations.lean": 12,
+    "LSTimeSeries/Exercises1.lean": 39,
+    "LSTimeSeries/Exercises2.lean": 58
+  },
+  "audited_declarations": 398,
+  "declarations": [
+    {
+      "name": "LS.TimeSeries.chain_AssumptionM",
+      "kind": "def",
+      "module": "LSTimeSeries/MarkovChains.lean"
+    },
+    {
+      "name": "LS.TimeSeries.chain_isMarkov_iff_rowStochastic",
+      "kind": "theorem",
+      "module": "LSTimeSeries/MarkovChains.lean"
+    },
+    {
+      "name": "LS.TimeSeries.chain_two_step",
+      "kind": "theorem",
+      "module": "LSTimeSeries/MarkovChains.lean"
+    },
+    {
+      "name": "LS.TimeSeries.chain_pow_succ",
+      "kind": "theorem",
+      "module": "LSTimeSeries/MarkovChains.lean"
+    },
+    {
+      "name": "LS.TimeSeries.chain_dist",
+      "kind": "def",
+      "module": "LSTimeSeries/MarkovChains.lean"
+    },
+    {
+      "name": "LS.TimeSeries.eq_2_2_2",
+      "kind": "theorem",
+      "module": "LSTimeSeries/MarkovChains.lean"
+    },
+    {
+      "name": "LS.TimeSeries.chain_dist_isDistribution",
+      "kind": "theorem",
+      "module": "LSTimeSeries/MarkovChains.lean"
+    },
+    {
+      "name": "LS.TimeSeries.chain_IsStationary",
+      "kind": "def",
+      "module": "LSTimeSeries/MarkovChains.lean"
+    },
+    {
+      "name": "LS.TimeSeries.eq_2_2_4",
+      "kind": "theorem",
+      "module": "LSTimeSeries/MarkovChains.lean"
+    },
+    {
+      "name": "LS.TimeSeries.chain_isStationary_iff_mc",
+      "kind": "theorem",
+      "module": "LSTimeSeries/MarkovChains.lean"
+    },
+    {
+      "name": "LS.TimeSeries.chain_exists_stationary",
+      "kind": "theorem",
+      "module": "LSTimeSeries/MarkovChains.lean"
+    },
+    {
+      "name": "LS.TimeSeries.chain_unit_eigenvalue",
+      "kind": "theorem",
+      "module": "LSTimeSeries/MarkovChains.lean"
+    },
+    {
+      "name": "LS.TimeSeries.chain_P1",
+      "kind": "def",
+      "module": "LSTimeSeries/MarkovChains.lean"
+    },
+    {
+      "name": "LS.TimeSeries.chain_example1_stationary",
+      "kind": "theorem",
+      "module": "LSTimeSeries/MarkovChains.lean"
+    },
+    {
+      "name": "LS.TimeSeries.chain_example1_two",
+      "kind": "theorem",
+      "module": "LSTimeSeries/MarkovChains.lean"
+    },
+    {
+      "name": "LS.TimeSeries.chain_P2",
+      "kind": "def",
+      "module": "LSTimeSeries/MarkovChains.lean"
+    },
+    {
+      "name": "LS.TimeSeries.chain_example2_stationary",
+      "kind": "theorem",
+      "module": "LSTimeSeries/MarkovChains.lean"
+    },
+    {
+      "name": "LS.TimeSeries.chain_example2_printed",
+      "kind": "theorem",
+      "module": "LSTimeSeries/MarkovChains.lean"
+    },
+    {
+      "name": "LS.TimeSeries.chain_IsAsympStationary",
+      "kind": "def",
+      "module": "LSTimeSeries/MarkovChains.lean"
+    },
+    {
+      "name": "LS.TimeSeries.theorem_2_2_2",
+      "kind": "theorem",
+      "module": "LSTimeSeries/MarkovChains.lean"
+    },
+    {
+      "name": "LS.TimeSeries.theorem_2_2_1",
+      "kind": "theorem",
+      "module": "LSTimeSeries/MarkovChains.lean"
+    },
+    {
+      "name": "LS.TimeSeries.chain_no_distribution_of_isEmpty",
+      "kind": "theorem",
+      "module": "LSTimeSeries/MarkovChains.lean"
+    },
+    {
+      "name": "LS.TimeSeries.eq_2_2_5",
+      "kind": "theorem",
+      "module": "LSTimeSeries/MarkovChains.lean"
+    },
+    {
+      "name": "LS.TimeSeries.eq_2_2_6",
+      "kind": "theorem",
+      "module": "LSTimeSeries/MarkovChains.lean"
+    },
+    {
+      "name": "LS.TimeSeries.eq_2_2_7",
+      "kind": "theorem",
+      "module": "LSTimeSeries/MarkovChains.lean"
+    },
+    {
+      "name": "LS.TimeSeries.eq_2_2_8",
+      "kind": "theorem",
+      "module": "LSTimeSeries/MarkovChains.lean"
+    },
+    {
+      "name": "LS.TimeSeries.eq_2_2_9",
+      "kind": "theorem",
+      "module": "LSTimeSeries/MarkovChains.lean"
+    },
+    {
+      "name": "LS.TimeSeries.chain_iterated_expectations",
+      "kind": "theorem",
+      "module": "LSTimeSeries/MarkovChains.lean"
+    },
+    {
+      "name": "LS.TimeSeries.chain_uncond_mean",
+      "kind": "theorem",
+      "module": "LSTimeSeries/MarkovChains.lean"
+    },
+    {
+      "name": "LS.TimeSeries.eq_2_2_10",
+      "kind": "theorem",
+      "module": "LSTimeSeries/MarkovChains.lean"
+    },
+    {
+      "name": "LS.TimeSeries.chain_resolvent",
+      "kind": "theorem",
+      "module": "LSTimeSeries/MarkovChains.lean"
+    },
+    {
+      "name": "LS.TimeSeries.chain_P_of_forecasts",
+      "kind": "theorem",
+      "module": "LSTimeSeries/MarkovChains.lean"
+    },
+    {
+      "name": "LS.TimeSeries.chain_forecasts_determine",
+      "kind": "theorem",
+      "module": "LSTimeSeries/MarkovChains.lean"
+    },
+    {
+      "name": "LS.TimeSeries.chain_lik",
+      "kind": "def",
+      "module": "LSTimeSeries/MarkovChains.lean"
+    },
+    {
+      "name": "LS.TimeSeries.eq_2_2_15",
+      "kind": "theorem",
+      "module": "LSTimeSeries/MarkovChains.lean"
+    },
+    {
+      "name": "LS.TimeSeries.chain_count",
+      "kind": "def",
+      "module": "LSTimeSeries/MarkovChains.lean"
+    },
+    {
+      "name": "LS.TimeSeries.chain_lik_multinomial",
+      "kind": "theorem",
+      "module": "LSTimeSeries/MarkovChains.lean"
+    },
+    {
+      "name": "LS.TimeSeries.chain_lik_marginal",
+      "kind": "theorem",
+      "module": "LSTimeSeries/MarkovChains.lean"
+    },
+    {
+      "name": "LS.TimeSeries.chain_lik_sum",
+      "kind": "theorem",
+      "module": "LSTimeSeries/MarkovChains.lean"
+    },
+    {
+      "name": "LS.TimeSeries.erg_IsInvariantFn",
+      "kind": "def",
+      "module": "LSTimeSeries/Ergodicity.lean"
+    },
+    {
+      "name": "LS.TimeSeries.erg_invariantFn_pow",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Ergodicity.lean"
+    },
+    {
+      "name": "LS.TimeSeries.erg_invariantFn_of_pow",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Ergodicity.lean"
+    },
+    {
+      "name": "LS.TimeSeries.eq_2_2_13",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Ergodicity.lean"
+    },
+    {
+      "name": "LS.TimeSeries.erg_sq_dev_eq",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Ergodicity.lean"
+    },
+    {
+      "name": "LS.TimeSeries.erg_sq_dev_zero",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Ergodicity.lean"
+    },
+    {
+      "name": "LS.TimeSeries.theorem_2_2_4_support",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Ergodicity.lean"
+    },
+    {
+      "name": "LS.TimeSeries.theorem_2_2_4",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Ergodicity.lean"
+    },
+    {
+      "name": "LS.TimeSeries.erg_invariantFn_iff",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Ergodicity.lean"
+    },
+    {
+      "name": "LS.TimeSeries.erg_IsErgodic",
+      "kind": "def",
+      "module": "LSTimeSeries/Ergodicity.lean"
+    },
+    {
+      "name": "LS.TimeSeries.erg_closed_mass",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Ergodicity.lean"
+    },
+    {
+      "name": "LS.TimeSeries.erg_support_closed",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Ergodicity.lean"
+    },
+    {
+      "name": "LS.TimeSeries.erg_indicator_invariant",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Ergodicity.lean"
+    },
+    {
+      "name": "LS.TimeSeries.erg_eq_of_le",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Ergodicity.lean"
+    },
+    {
+      "name": "LS.TimeSeries.erg_restrict_invariant",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Ergodicity.lean"
+    },
+    {
+      "name": "LS.TimeSeries.erg_ergodic_iff_extreme",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Ergodicity.lean"
+    },
+    {
+      "name": "LS.TimeSeries.erg_stationary_convex",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Ergodicity.lean"
+    },
+    {
+      "name": "LS.TimeSeries.erg_stationary_decomposition",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Ergodicity.lean"
+    },
+    {
+      "name": "LS.TimeSeries.erg_swap",
+      "kind": "def",
+      "module": "LSTimeSeries/Ergodicity.lean"
+    },
+    {
+      "name": "LS.TimeSeries.erg_swap_isMarkov",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Ergodicity.lean"
+    },
+    {
+      "name": "LS.TimeSeries.erg_swap_stationary",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Ergodicity.lean"
+    },
+    {
+      "name": "LS.TimeSeries.erg_swap_invariant",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Ergodicity.lean"
+    },
+    {
+      "name": "LS.TimeSeries.erg_swap_ergodic",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Ergodicity.lean"
+    },
+    {
+      "name": "LS.TimeSeries.erg_identity_stationary",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Ergodicity.lean"
+    },
+    {
+      "name": "LS.TimeSeries.erg_identity_all_invariant",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Ergodicity.lean"
+    },
+    {
+      "name": "LS.TimeSeries.erg_identity_ergodic_iff",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Ergodicity.lean"
+    },
+    {
+      "name": "LS.TimeSeries.erg_P3",
+      "kind": "def",
+      "module": "LSTimeSeries/Ergodicity.lean"
+    },
+    {
+      "name": "LS.TimeSeries.erg_ex3_stationary",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Ergodicity.lean"
+    },
+    {
+      "name": "LS.TimeSeries.erg_ex3_invariant",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Ergodicity.lean"
+    },
+    {
+      "name": "LS.TimeSeries.erg_ex3_ergodic_iff",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Ergodicity.lean"
+    },
+    {
+      "name": "LS.TimeSeries.lln_measure",
+      "kind": "def",
+      "module": "LSTimeSeries/MarkovLLN.lean"
+    },
+    {
+      "name": "LS.TimeSeries.lln_kernel",
+      "kind": "def",
+      "module": "LSTimeSeries/MarkovLLN.lean"
+    },
+    {
+      "name": "LS.TimeSeries.lln_measure_singleton",
+      "kind": "theorem",
+      "module": "LSTimeSeries/MarkovLLN.lean"
+    },
+    {
+      "name": "LS.TimeSeries.lln_kernel_apply",
+      "kind": "theorem",
+      "module": "LSTimeSeries/MarkovLLN.lean"
+    },
+    {
+      "name": "LS.TimeSeries.lln_isProbabilityMeasure",
+      "kind": "theorem",
+      "module": "LSTimeSeries/MarkovLLN.lean"
+    },
+    {
+      "name": "LS.TimeSeries.lln_isMarkovKernel",
+      "kind": "theorem",
+      "module": "LSTimeSeries/MarkovLLN.lean"
+    },
+    {
+      "name": "LS.TimeSeries.lln_integral",
+      "kind": "theorem",
+      "module": "LSTimeSeries/MarkovLLN.lean"
+    },
+    {
+      "name": "LS.TimeSeries.lln_ae_pos",
+      "kind": "theorem",
+      "module": "LSTimeSeries/MarkovLLN.lean"
+    },
+    {
+      "name": "LS.TimeSeries.lln_isInvariant",
+      "kind": "theorem",
+      "module": "LSTimeSeries/MarkovLLN.lean"
+    },
+    {
+      "name": "LS.TimeSeries.lln_isErgodicMeasure",
+      "kind": "theorem",
+      "module": "LSTimeSeries/MarkovLLN.lean"
+    },
+    {
+      "name": "LS.TimeSeries.lln_extreme",
+      "kind": "theorem",
+      "module": "LSTimeSeries/MarkovLLN.lean"
+    },
+    {
+      "name": "LS.TimeSeries.theorem_2_2_3",
+      "kind": "theorem",
+      "module": "LSTimeSeries/MarkovLLN.lean"
+    },
+    {
+      "name": "LS.TimeSeries.theorem_2_2_5",
+      "kind": "theorem",
+      "module": "LSTimeSeries/MarkovLLN.lean"
+    },
+    {
+      "name": "LS.TimeSeries.lln_identity_paths",
+      "kind": "theorem",
+      "module": "LSTimeSeries/MarkovLLN.lean"
+    },
+    {
+      "name": "LS.TimeSeries.lln_swap_not_tendsto",
+      "kind": "theorem",
+      "module": "LSTimeSeries/MarkovLLN.lean"
+    },
+    {
+      "name": "LS.TimeSeries.theorem_2_3_1",
+      "kind": "theorem",
+      "module": "LSTimeSeries/MarkovLLN.lean"
+    },
+    {
+      "name": "LS.TimeSeries.lss_example1",
+      "kind": "theorem",
+      "module": "LSTimeSeries/LinearStateSpace.lean"
+    },
+    {
+      "name": "LS.TimeSeries.lss_example2",
+      "kind": "theorem",
+      "module": "LSTimeSeries/LinearStateSpace.lean"
+    },
+    {
+      "name": "LS.TimeSeries.lss_companion",
+      "kind": "def",
+      "module": "LSTimeSeries/LinearStateSpace.lean"
+    },
+    {
+      "name": "LS.TimeSeries.lss_example3",
+      "kind": "theorem",
+      "module": "LSTimeSeries/LinearStateSpace.lean"
+    },
+    {
+      "name": "LS.TimeSeries.lss_A1_implies_A2",
+      "kind": "theorem",
+      "module": "LSTimeSeries/LinearStateSpace.lean"
+    },
+    {
+      "name": "LS.TimeSeries.lss_A2_implies_A3",
+      "kind": "theorem",
+      "module": "LSTimeSeries/LinearStateSpace.lean"
+    },
+    {
+      "name": "LS.TimeSeries.lss_IsStable",
+      "kind": "def",
+      "module": "LSTimeSeries/LinearStateSpace.lean"
+    },
+    {
+      "name": "LS.TimeSeries.lss_blockA",
+      "kind": "def",
+      "module": "LSTimeSeries/LinearStateSpace.lean"
+    },
+    {
+      "name": "LS.TimeSeries.lss_block_pow",
+      "kind": "theorem",
+      "module": "LSTimeSeries/LinearStateSpace.lean"
+    },
+    {
+      "name": "LS.TimeSeries.lss_block_unit_eigvec",
+      "kind": "theorem",
+      "module": "LSTimeSeries/LinearStateSpace.lean"
+    },
+    {
+      "name": "LS.TimeSeries.lss_block_first_const",
+      "kind": "theorem",
+      "module": "LSTimeSeries/LinearStateSpace.lean"
+    },
+    {
+      "name": "LS.TimeSeries.lss_block_mean_tendsto",
+      "kind": "theorem",
+      "module": "LSTimeSeries/LinearStateSpace.lean"
+    },
+    {
+      "name": "LS.TimeSeries.eq_2_4_7",
+      "kind": "theorem",
+      "module": "LSTimeSeries/LinearStateSpace.lean"
+    },
+    {
+      "name": "LS.TimeSeries.eq_2_4_8",
+      "kind": "theorem",
+      "module": "LSTimeSeries/LinearStateSpace.lean"
+    },
+    {
+      "name": "LS.TimeSeries.lss_centred",
+      "kind": "def",
+      "module": "LSTimeSeries/LinearStateSpace.lean"
+    },
+    {
+      "name": "LS.TimeSeries.eq_2_4_9",
+      "kind": "theorem",
+      "module": "LSTimeSeries/LinearStateSpace.lean"
+    },
+    {
+      "name": "LS.TimeSeries.lss_cov",
+      "kind": "def",
+      "module": "LSTimeSeries/LinearStateSpace.lean"
+    },
+    {
+      "name": "LS.TimeSeries.lss_cov_rec",
+      "kind": "theorem",
+      "module": "LSTimeSeries/LinearStateSpace.lean"
+    },
+    {
+      "name": "LS.TimeSeries.eq_2_4_10",
+      "kind": "theorem",
+      "module": "LSTimeSeries/LinearStateSpace.lean"
+    },
+    {
+      "name": "LS.TimeSeries.eq_2_4_11",
+      "kind": "theorem",
+      "module": "LSTimeSeries/LinearStateSpace.lean"
+    },
+    {
+      "name": "LS.TimeSeries.eq_2_4_12",
+      "kind": "theorem",
+      "module": "LSTimeSeries/LinearStateSpace.lean"
+    },
+    {
+      "name": "LS.TimeSeries.lss_table_cond_cov",
+      "kind": "theorem",
+      "module": "LSTimeSeries/LinearStateSpace.lean"
+    },
+    {
+      "name": "LS.TimeSeries.eq_2_4_14",
+      "kind": "theorem",
+      "module": "LSTimeSeries/LinearStateSpace.lean"
+    },
+    {
+      "name": "LS.TimeSeries.eq_2_4_15",
+      "kind": "theorem",
+      "module": "LSTimeSeries/LinearStateSpace.lean"
+    },
+    {
+      "name": "LS.TimeSeries.eq_2_4_16",
+      "kind": "theorem",
+      "module": "LSTimeSeries/LinearStateSpace.lean"
+    },
+    {
+      "name": "LS.TimeSeries.lss_impulse_response",
+      "kind": "theorem",
+      "module": "LSTimeSeries/LinearStateSpace.lean"
+    },
+    {
+      "name": "LS.TimeSeries.eq_2_4_17",
+      "kind": "theorem",
+      "module": "LSTimeSeries/LinearStateSpace.lean"
+    },
+    {
+      "name": "LS.TimeSeries.lss_neumann",
+      "kind": "theorem",
+      "module": "LSTimeSeries/LinearStateSpace.lean"
+    },
+    {
+      "name": "LS.TimeSeries.eq_2_4_18",
+      "kind": "theorem",
+      "module": "LSTimeSeries/LinearStateSpace.lean"
+    },
+    {
+      "name": "LS.TimeSeries.qs_dot_transpose",
+      "kind": "theorem",
+      "module": "LSTimeSeries/QuadraticSums.lean"
+    },
+    {
+      "name": "LS.TimeSeries.qs_mom_affine",
+      "kind": "theorem",
+      "module": "LSTimeSeries/QuadraticSums.lean"
+    },
+    {
+      "name": "LS.TimeSeries.qs_quad_expect",
+      "kind": "theorem",
+      "module": "LSTimeSeries/QuadraticSums.lean"
+    },
+    {
+      "name": "LS.TimeSeries.qs_fn8",
+      "kind": "theorem",
+      "module": "LSTimeSeries/QuadraticSums.lean"
+    },
+    {
+      "name": "LS.TimeSeries.eq_2_4_19_20",
+      "kind": "theorem",
+      "module": "LSTimeSeries/QuadraticSums.lean"
+    },
+    {
+      "name": "LS.TimeSeries.qs_sigma",
+      "kind": "theorem",
+      "module": "LSTimeSeries/QuadraticSums.lean"
+    },
+    {
+      "name": "LS.TimeSeries.qs_nu_unique",
+      "kind": "theorem",
+      "module": "LSTimeSeries/QuadraticSums.lean"
+    },
+    {
+      "name": "LS.TimeSeries.qs_asset_pricing",
+      "kind": "theorem",
+      "module": "LSTimeSeries/QuadraticSums.lean"
+    },
+    {
+      "name": "LS.TimeSeries.qs_risk_premium_zero",
+      "kind": "theorem",
+      "module": "LSTimeSeries/QuadraticSums.lean"
+    },
+    {
+      "name": "LS.TimeSeries.eq_2_4_23",
+      "kind": "theorem",
+      "module": "LSTimeSeries/QuadraticSums.lean"
+    },
+    {
+      "name": "LS.TimeSeries.eq_2_4_25",
+      "kind": "theorem",
+      "module": "LSTimeSeries/QuadraticSums.lean"
+    },
+    {
+      "name": "LS.TimeSeries.qs_complete_square",
+      "kind": "theorem",
+      "module": "LSTimeSeries/QuadraticSums.lean"
+    },
+    {
+      "name": "LS.TimeSeries.eq_2_4_28",
+      "kind": "theorem",
+      "module": "LSTimeSeries/QuadraticSums.lean"
+    },
+    {
+      "name": "LS.TimeSeries.qs_howard_step",
+      "kind": "def",
+      "module": "LSTimeSeries/QuadraticSums.lean"
+    },
+    {
+      "name": "LS.TimeSeries.qs_riccati_step",
+      "kind": "def",
+      "module": "LSTimeSeries/QuadraticSums.lean"
+    },
+    {
+      "name": "LS.TimeSeries.qs_howard_no_deviation",
+      "kind": "theorem",
+      "module": "LSTimeSeries/QuadraticSums.lean"
+    },
+    {
+      "name": "LS.TimeSeries.qs_lyap_at_gain",
+      "kind": "theorem",
+      "module": "LSTimeSeries/QuadraticSums.lean"
+    },
+    {
+      "name": "LS.TimeSeries.qs_howard_fixed_riccati",
+      "kind": "theorem",
+      "module": "LSTimeSeries/QuadraticSums.lean"
+    },
+    {
+      "name": "LS.TimeSeries.reg_mse",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Regression.lean"
+    },
+    {
+      "name": "LS.TimeSeries.reg_complete_square",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Regression.lean"
+    },
+    {
+      "name": "LS.TimeSeries.reg_fn12",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Regression.lean"
+    },
+    {
+      "name": "LS.TimeSeries.eq_2_5_2",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Regression.lean"
+    },
+    {
+      "name": "LS.TimeSeries.eq_2_5_4",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Regression.lean"
+    },
+    {
+      "name": "LS.TimeSeries.eq_2_5_3",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Regression.lean"
+    },
+    {
+      "name": "LS.TimeSeries.reg_unique",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Regression.lean"
+    },
+    {
+      "name": "LS.TimeSeries.lik_gaussDensity",
+      "kind": "def",
+      "module": "LSTimeSeries/Likelihood.lean"
+    },
+    {
+      "name": "LS.TimeSeries.lik_gaussDensity_pos",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Likelihood.lean"
+    },
+    {
+      "name": "LS.TimeSeries.lik_log_gaussDensity",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Likelihood.lean"
+    },
+    {
+      "name": "LS.TimeSeries.eq_2_6_3",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Likelihood.lean"
+    },
+    {
+      "name": "LS.TimeSeries.eq_2_8_3",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Likelihood.lean"
+    },
+    {
+      "name": "LS.TimeSeries.lik_joint",
+      "kind": "def",
+      "module": "LSTimeSeries/Likelihood.lean"
+    },
+    {
+      "name": "LS.TimeSeries.eq_2_6_2",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Likelihood.lean"
+    },
+    {
+      "name": "LS.TimeSeries.lik_log_joint",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Likelihood.lean"
+    },
+    {
+      "name": "LS.TimeSeries.lik_posterior_integral",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Likelihood.lean"
+    },
+    {
+      "name": "LS.TimeSeries.lik_posterior_nonneg",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Likelihood.lean"
+    },
+    {
+      "name": "LS.TimeSeries.lik_posterior_discrete",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Likelihood.lean"
+    },
+    {
+      "name": "LS.TimeSeries.kal_gain",
+      "kind": "def",
+      "module": "LSTimeSeries/KalmanFilter.lean"
+    },
+    {
+      "name": "LS.TimeSeries.kal_joseph",
+      "kind": "def",
+      "module": "LSTimeSeries/KalmanFilter.lean"
+    },
+    {
+      "name": "LS.TimeSeries.kal_Sigma",
+      "kind": "def",
+      "module": "LSTimeSeries/KalmanFilter.lean"
+    },
+    {
+      "name": "LS.TimeSeries.eq_2_7_7",
+      "kind": "theorem",
+      "module": "LSTimeSeries/KalmanFilter.lean"
+    },
+    {
+      "name": "LS.TimeSeries.eq_2_7_10",
+      "kind": "theorem",
+      "module": "LSTimeSeries/KalmanFilter.lean"
+    },
+    {
+      "name": "LS.TimeSeries.eq_2_7_11",
+      "kind": "theorem",
+      "module": "LSTimeSeries/KalmanFilter.lean"
+    },
+    {
+      "name": "LS.TimeSeries.kal_innov_moments",
+      "kind": "theorem",
+      "module": "LSTimeSeries/KalmanFilter.lean"
+    },
+    {
+      "name": "LS.TimeSeries.kal_regression",
+      "kind": "theorem",
+      "module": "LSTimeSeries/KalmanFilter.lean"
+    },
+    {
+      "name": "LS.TimeSeries.eq_2_7_12",
+      "kind": "theorem",
+      "module": "LSTimeSeries/KalmanFilter.lean"
+    },
+    {
+      "name": "LS.TimeSeries.kal_joseph_complete",
+      "kind": "theorem",
+      "module": "LSTimeSeries/KalmanFilter.lean"
+    },
+    {
+      "name": "LS.TimeSeries.eq_2_7_15",
+      "kind": "theorem",
+      "module": "LSTimeSeries/KalmanFilter.lean"
+    },
+    {
+      "name": "LS.TimeSeries.kal_gain_optimal",
+      "kind": "theorem",
+      "module": "LSTimeSeries/KalmanFilter.lean"
+    },
+    {
+      "name": "LS.TimeSeries.kal_joseph_posSemidef",
+      "kind": "theorem",
+      "module": "LSTimeSeries/KalmanFilter.lean"
+    },
+    {
+      "name": "LS.TimeSeries.kal_Sigma_posSemidef",
+      "kind": "theorem",
+      "module": "LSTimeSeries/KalmanFilter.lean"
+    },
+    {
+      "name": "LS.TimeSeries.kal_Om_posDef",
+      "kind": "theorem",
+      "module": "LSTimeSeries/KalmanFilter.lean"
+    },
+    {
+      "name": "LS.TimeSeries.kal_sys",
+      "kind": "def",
+      "module": "LSTimeSeries/KalmanFilter.lean"
+    },
+    {
+      "name": "LS.TimeSeries.kal_cross_zero",
+      "kind": "theorem",
+      "module": "LSTimeSeries/KalmanFilter.lean"
+    },
+    {
+      "name": "LS.TimeSeries.kal_Sigma_eq_Spred",
+      "kind": "theorem",
+      "module": "LSTimeSeries/KalmanFilter.lean"
+    },
+    {
+      "name": "LS.TimeSeries.kal_gain_eq",
+      "kind": "theorem",
+      "module": "LSTimeSeries/KalmanFilter.lean"
+    },
+    {
+      "name": "LS.TimeSeries.eq_2_8_1",
+      "kind": "theorem",
+      "module": "LSTimeSeries/KalmanFilter.lean"
+    },
+    {
+      "name": "LS.TimeSeries.kal_model",
+      "kind": "theorem",
+      "module": "LSTimeSeries/KalmanFilter.lean"
+    },
+    {
+      "name": "LS.TimeSeries.kal_innov_orth",
+      "kind": "theorem",
+      "module": "LSTimeSeries/KalmanFilter.lean"
+    },
+    {
+      "name": "LS.TimeSeries.eq_2_7_4",
+      "kind": "theorem",
+      "module": "LSTimeSeries/KalmanFilter.lean"
+    },
+    {
+      "name": "LS.TimeSeries.ivar_closed_loop",
+      "kind": "theorem",
+      "module": "LSTimeSeries/InnovationsVAR.lean"
+    },
+    {
+      "name": "LS.TimeSeries.ivar_finite_lag",
+      "kind": "theorem",
+      "module": "LSTimeSeries/InnovationsVAR.lean"
+    },
+    {
+      "name": "LS.TimeSeries.ivar_lag_int",
+      "kind": "theorem",
+      "module": "LSTimeSeries/InnovationsVAR.lean"
+    },
+    {
+      "name": "LS.TimeSeries.eq_2_9_2",
+      "kind": "theorem",
+      "module": "LSTimeSeries/InnovationsVAR.lean"
+    },
+    {
+      "name": "LS.TimeSeries.eq_2_9_3",
+      "kind": "theorem",
+      "module": "LSTimeSeries/InnovationsVAR.lean"
+    },
+    {
+      "name": "LS.TimeSeries.ivar_innov_xpred",
+      "kind": "theorem",
+      "module": "LSTimeSeries/InnovationsVAR.lean"
+    },
+    {
+      "name": "LS.TimeSeries.eq_2_9_4",
+      "kind": "theorem",
+      "module": "LSTimeSeries/InnovationsVAR.lean"
+    },
+    {
+      "name": "LS.TimeSeries.muth_f",
+      "kind": "def",
+      "module": "LSTimeSeries/Muth.lean"
+    },
+    {
+      "name": "LS.TimeSeries.eq_2_10_3",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Muth.lean"
+    },
+    {
+      "name": "LS.TimeSeries.eq_2_10_4",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Muth.lean"
+    },
+    {
+      "name": "LS.TimeSeries.muth_f_zero",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Muth.lean"
+    },
+    {
+      "name": "LS.TimeSeries.muth_f_sub",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Muth.lean"
+    },
+    {
+      "name": "LS.TimeSeries.muth_f_strictMonoOn",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Muth.lean"
+    },
+    {
+      "name": "LS.TimeSeries.muth_Sstar",
+      "kind": "def",
+      "module": "LSTimeSeries/Muth.lean"
+    },
+    {
+      "name": "LS.TimeSeries.muth_Sstar_pos",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Muth.lean"
+    },
+    {
+      "name": "LS.TimeSeries.muth_Sstar_sq",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Muth.lean"
+    },
+    {
+      "name": "LS.TimeSeries.muth_fixed_iff",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Muth.lean"
+    },
+    {
+      "name": "LS.TimeSeries.muth_fixed_pos",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Muth.lean"
+    },
+    {
+      "name": "LS.TimeSeries.muth_hasDerivAt",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Muth.lean"
+    },
+    {
+      "name": "LS.TimeSeries.muth_slope_lt_one",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Muth.lean"
+    },
+    {
+      "name": "LS.TimeSeries.muth_contract",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Muth.lean"
+    },
+    {
+      "name": "LS.TimeSeries.muth_converge",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Muth.lean"
+    },
+    {
+      "name": "LS.TimeSeries.muth_fig_2_10_1",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Muth.lean"
+    },
+    {
+      "name": "LS.TimeSeries.muth_K",
+      "kind": "def",
+      "module": "LSTimeSeries/Muth.lean"
+    },
+    {
+      "name": "LS.TimeSeries.muth_K_mem",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Muth.lean"
+    },
+    {
+      "name": "LS.TimeSeries.muth_kappa",
+      "kind": "def",
+      "module": "LSTimeSeries/Muth.lean"
+    },
+    {
+      "name": "LS.TimeSeries.muth_K_eq",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Muth.lean"
+    },
+    {
+      "name": "LS.TimeSeries.muth_K_strictMono",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Muth.lean"
+    },
+    {
+      "name": "LS.TimeSeries.eq_2_10_5",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Muth.lean"
+    },
+    {
+      "name": "LS.TimeSeries.muth_distributed_lag",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Muth.lean"
+    },
+    {
+      "name": "LS.TimeSeries.eq_2_10_1",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Muth.lean"
+    },
+    {
+      "name": "LS.TimeSeries.eq_2_10_6",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Muth.lean"
+    },
+    {
+      "name": "LS.TimeSeries.eq_2_10_7",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Muth.lean"
+    },
+    {
+      "name": "LS.TimeSeries.eq_2_10_8",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Jovanovic.lean"
+    },
+    {
+      "name": "LS.TimeSeries.eq_2_10_9",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Jovanovic.lean"
+    },
+    {
+      "name": "LS.TimeSeries.jov_Sigma",
+      "kind": "def",
+      "module": "LSTimeSeries/Jovanovic.lean"
+    },
+    {
+      "name": "LS.TimeSeries.jov_closed",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Jovanovic.lean"
+    },
+    {
+      "name": "LS.TimeSeries.jov_tendsto_zero",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Jovanovic.lean"
+    },
+    {
+      "name": "LS.TimeSeries.jov_fixed_zero",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Jovanovic.lean"
+    },
+    {
+      "name": "LS.TimeSeries.jov_fn24",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Jovanovic.lean"
+    },
+    {
+      "name": "LS.TimeSeries.jov_sample_mean",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Jovanovic.lean"
+    },
+    {
+      "name": "LS.TimeSeries.jov_increment_var",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Jovanovic.lean"
+    },
+    {
+      "name": "LS.TimeSeries.jov_g",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Jovanovic.lean"
+    },
+    {
+      "name": "LS.TimeSeries.spec_density",
+      "kind": "def",
+      "module": "LSTimeSeries/Spectrum.lean"
+    },
+    {
+      "name": "LS.TimeSeries.spec_density_apply",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Spectrum.lean"
+    },
+    {
+      "name": "LS.TimeSeries.spec_inversion",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Spectrum.lean"
+    },
+    {
+      "name": "LS.TimeSeries.spec_variance",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Spectrum.lean"
+    },
+    {
+      "name": "LS.TimeSeries.spec_zero",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Spectrum.lean"
+    },
+    {
+      "name": "LS.TimeSeries.spec_entry_bound",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Spectrum.lean"
+    },
+    {
+      "name": "LS.TimeSeries.spec_neumann",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Spectrum.lean"
+    },
+    {
+      "name": "LS.TimeSeries.spec_cov",
+      "kind": "def",
+      "module": "LSTimeSeries/Spectrum.lean"
+    },
+    {
+      "name": "LS.TimeSeries.spec_alg0",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Spectrum.lean"
+    },
+    {
+      "name": "LS.TimeSeries.spec_alg",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Spectrum.lean"
+    },
+    {
+      "name": "LS.TimeSeries.spec_pos_hasSum",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Spectrum.lean"
+    },
+    {
+      "name": "LS.TimeSeries.spec_neg_hasSum",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Spectrum.lean"
+    },
+    {
+      "name": "LS.TimeSeries.spec_match",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Spectrum.lean"
+    },
+    {
+      "name": "LS.TimeSeries.eq_2_11_2",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Spectrum.lean"
+    },
+    {
+      "name": "LS.TimeSeries.spec_h",
+      "kind": "def",
+      "module": "LSTimeSeries/Spectrum.lean"
+    },
+    {
+      "name": "LS.TimeSeries.spec_fig_2_11_4",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Spectrum.lean"
+    },
+    {
+      "name": "LS.TimeSeries.spec_normSq_ar4",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Spectrum.lean"
+    },
+    {
+      "name": "LS.TimeSeries.spec_fig_2_11_3",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Spectrum.lean"
+    },
+    {
+      "name": "LS.TimeSeries.spec_normSq_one_add_exp",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Spectrum.lean"
+    },
+    {
+      "name": "LS.TimeSeries.spec_normSq_one_sub_exp",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Spectrum.lean"
+    },
+    {
+      "name": "LS.TimeSeries.pih_forward_finite",
+      "kind": "theorem",
+      "module": "LSTimeSeries/PermanentIncome.lean"
+    },
+    {
+      "name": "LS.TimeSeries.eq_2_12_7",
+      "kind": "theorem",
+      "module": "LSTimeSeries/PermanentIncome.lean"
+    },
+    {
+      "name": "LS.TimeSeries.eq_2_12_8_iff_9",
+      "kind": "theorem",
+      "module": "LSTimeSeries/PermanentIncome.lean"
+    },
+    {
+      "name": "LS.TimeSeries.eq_2_12_10",
+      "kind": "theorem",
+      "module": "LSTimeSeries/PermanentIncome.lean"
+    },
+    {
+      "name": "LS.TimeSeries.pih_unique_jump",
+      "kind": "theorem",
+      "module": "LSTimeSeries/PermanentIncome.lean"
+    },
+    {
+      "name": "LS.TimeSeries.pih_pv",
+      "kind": "theorem",
+      "module": "LSTimeSeries/PermanentIncome.lean"
+    },
+    {
+      "name": "LS.TimeSeries.pih_pv_dot",
+      "kind": "theorem",
+      "module": "LSTimeSeries/PermanentIncome.lean"
+    },
+    {
+      "name": "LS.TimeSeries.pih_z",
+      "kind": "def",
+      "module": "LSTimeSeries/PermanentIncome.lean"
+    },
+    {
+      "name": "LS.TimeSeries.pih_c",
+      "kind": "def",
+      "module": "LSTimeSeries/PermanentIncome.lean"
+    },
+    {
+      "name": "LS.TimeSeries.pih_b",
+      "kind": "def",
+      "module": "LSTimeSeries/PermanentIncome.lean"
+    },
+    {
+      "name": "LS.TimeSeries.eq_2_12_18a",
+      "kind": "theorem",
+      "module": "LSTimeSeries/PermanentIncome.lean"
+    },
+    {
+      "name": "LS.TimeSeries.eq_2_12_9",
+      "kind": "theorem",
+      "module": "LSTimeSeries/PermanentIncome.lean"
+    },
+    {
+      "name": "LS.TimeSeries.eq_2_12_19",
+      "kind": "theorem",
+      "module": "LSTimeSeries/PermanentIncome.lean"
+    },
+    {
+      "name": "LS.TimeSeries.pih_budget",
+      "kind": "theorem",
+      "module": "LSTimeSeries/PermanentIncome.lean"
+    },
+    {
+      "name": "LS.TimeSeries.eq_2_12_20",
+      "kind": "theorem",
+      "module": "LSTimeSeries/PermanentIncome.lean"
+    },
+    {
+      "name": "LS.TimeSeries.eq_2_12_11",
+      "kind": "theorem",
+      "module": "LSTimeSeries/PermanentIncome.lean"
+    },
+    {
+      "name": "LS.TimeSeries.eq_2_12_14",
+      "kind": "theorem",
+      "module": "LSTimeSeries/PermanentIncome.lean"
+    },
+    {
+      "name": "LS.TimeSeries.eq_2_12_15",
+      "kind": "theorem",
+      "module": "LSTimeSeries/PermanentIncome.lean"
+    },
+    {
+      "name": "LS.TimeSeries.pih_box",
+      "kind": "theorem",
+      "module": "LSTimeSeries/PermanentIncome.lean"
+    },
+    {
+      "name": "LS.TimeSeries.eq_2_12_6",
+      "kind": "theorem",
+      "module": "LSTimeSeries/PermanentIncome.lean"
+    },
+    {
+      "name": "LS.TimeSeries.pih_var_linear",
+      "kind": "theorem",
+      "module": "LSTimeSeries/PermanentIncome.lean"
+    },
+    {
+      "name": "LS.TimeSeries.pih_var_tendsto",
+      "kind": "theorem",
+      "module": "LSTimeSeries/PermanentIncome.lean"
+    },
+    {
+      "name": "LS.TimeSeries.pih_M1",
+      "kind": "def",
+      "module": "LSTimeSeries/PermanentIncome.lean"
+    },
+    {
+      "name": "LS.TimeSeries.pih_M1_inv",
+      "kind": "theorem",
+      "module": "LSTimeSeries/PermanentIncome.lean"
+    },
+    {
+      "name": "LS.TimeSeries.eq_2_12_21",
+      "kind": "theorem",
+      "module": "LSTimeSeries/PermanentIncome.lean"
+    },
+    {
+      "name": "LS.TimeSeries.eq_2_12_22",
+      "kind": "theorem",
+      "module": "LSTimeSeries/PermanentIncome.lean"
+    },
+    {
+      "name": "LS.TimeSeries.pih_M2",
+      "kind": "def",
+      "module": "LSTimeSeries/PermanentIncome.lean"
+    },
+    {
+      "name": "LS.TimeSeries.pih_M2_inv",
+      "kind": "theorem",
+      "module": "LSTimeSeries/PermanentIncome.lean"
+    },
+    {
+      "name": "LS.TimeSeries.eq_2_12_23",
+      "kind": "theorem",
+      "module": "LSTimeSeries/PermanentIncome.lean"
+    },
+    {
+      "name": "LS.TimeSeries.eq_2_12_24",
+      "kind": "theorem",
+      "module": "LSTimeSeries/PermanentIncome.lean"
+    },
+    {
+      "name": "LS.TimeSeries.eq_2_12_25",
+      "kind": "theorem",
+      "module": "LSTimeSeries/PermanentIncome.lean"
+    },
+    {
+      "name": "LS.TimeSeries.pih_fn30",
+      "kind": "theorem",
+      "module": "LSTimeSeries/PermanentIncome.lean"
+    },
+    {
+      "name": "LS.TimeSeries.pih_fn30_counterexample",
+      "kind": "theorem",
+      "module": "LSTimeSeries/PermanentIncome.lean"
+    },
+    {
+      "name": "LS.TimeSeries.de_summable",
+      "kind": "theorem",
+      "module": "LSTimeSeries/DifferenceEquations.lean"
+    },
+    {
+      "name": "LS.TimeSeries.de_lag",
+      "kind": "def",
+      "module": "LSTimeSeries/DifferenceEquations.lean"
+    },
+    {
+      "name": "LS.TimeSeries.eq_2_A_2",
+      "kind": "theorem",
+      "module": "LSTimeSeries/DifferenceEquations.lean"
+    },
+    {
+      "name": "LS.TimeSeries.de_lag_bound",
+      "kind": "theorem",
+      "module": "LSTimeSeries/DifferenceEquations.lean"
+    },
+    {
+      "name": "LS.TimeSeries.de_lead",
+      "kind": "def",
+      "module": "LSTimeSeries/DifferenceEquations.lean"
+    },
+    {
+      "name": "LS.TimeSeries.eq_2_A_5",
+      "kind": "theorem",
+      "module": "LSTimeSeries/DifferenceEquations.lean"
+    },
+    {
+      "name": "LS.TimeSeries.de_homog",
+      "kind": "theorem",
+      "module": "LSTimeSeries/DifferenceEquations.lean"
+    },
+    {
+      "name": "LS.TimeSeries.de_bounded_unique",
+      "kind": "theorem",
+      "module": "LSTimeSeries/DifferenceEquations.lean"
+    },
+    {
+      "name": "LS.TimeSeries.de_lag_diverges",
+      "kind": "theorem",
+      "module": "LSTimeSeries/DifferenceEquations.lean"
+    },
+    {
+      "name": "LS.TimeSeries.de_lead_diverges",
+      "kind": "theorem",
+      "module": "LSTimeSeries/DifferenceEquations.lean"
+    },
+    {
+      "name": "LS.TimeSeries.de2_ff",
+      "kind": "def",
+      "module": "LSTimeSeries/DifferenceEquations.lean"
+    },
+    {
+      "name": "LS.TimeSeries.de2_ff_rec",
+      "kind": "theorem",
+      "module": "LSTimeSeries/DifferenceEquations.lean"
+    },
+    {
+      "name": "LS.TimeSeries.eq_2_A_7",
+      "kind": "theorem",
+      "module": "LSTimeSeries/DifferenceEquations.lean"
+    },
+    {
+      "name": "LS.TimeSeries.de2_y",
+      "kind": "def",
+      "module": "LSTimeSeries/DifferenceEquations.lean"
+    },
+    {
+      "name": "LS.TimeSeries.de2_solves",
+      "kind": "theorem",
+      "module": "LSTimeSeries/DifferenceEquations.lean"
+    },
+    {
+      "name": "LS.TimeSeries.de2_bounded",
+      "kind": "theorem",
+      "module": "LSTimeSeries/DifferenceEquations.lean"
+    },
+    {
+      "name": "LS.TimeSeries.ex1_P",
+      "kind": "def",
+      "module": "LSTimeSeries/Exercises1.lean"
+    },
+    {
+      "name": "LS.TimeSeries.exercise_2_1_a",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Exercises1.lean"
+    },
+    {
+      "name": "LS.TimeSeries.exercise_2_1_b",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Exercises1.lean"
+    },
+    {
+      "name": "LS.TimeSeries.exercise_2_1_c",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Exercises1.lean"
+    },
+    {
+      "name": "LS.TimeSeries.exercise_2_2_exists",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Exercises1.lean"
+    },
+    {
+      "name": "LS.TimeSeries.exercise_2_2_unique",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Exercises1.lean"
+    },
+    {
+      "name": "LS.TimeSeries.exercise_2_3_a",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Exercises1.lean"
+    },
+    {
+      "name": "LS.TimeSeries.exercise_2_3_b",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Exercises1.lean"
+    },
+    {
+      "name": "LS.TimeSeries.ex3_P2",
+      "kind": "def",
+      "module": "LSTimeSeries/Exercises1.lean"
+    },
+    {
+      "name": "LS.TimeSeries.exercise_2_3_b_indifferent",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Exercises1.lean"
+    },
+    {
+      "name": "LS.TimeSeries.exercise_2_3_c",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Exercises1.lean"
+    },
+    {
+      "name": "LS.TimeSeries.exercise_2_3_d",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Exercises1.lean"
+    },
+    {
+      "name": "LS.TimeSeries.exercise_2_3_e",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Exercises1.lean"
+    },
+    {
+      "name": "LS.TimeSeries.ex4_last_row_unit",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Exercises1.lean"
+    },
+    {
+      "name": "LS.TimeSeries.ex4_A",
+      "kind": "def",
+      "module": "LSTimeSeries/Exercises1.lean"
+    },
+    {
+      "name": "LS.TimeSeries.exercise_2_4_a",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Exercises1.lean"
+    },
+    {
+      "name": "LS.TimeSeries.exercise_2_4_unit_root",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Exercises1.lean"
+    },
+    {
+      "name": "LS.TimeSeries.exercise_2_4_mean",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Exercises1.lean"
+    },
+    {
+      "name": "LS.TimeSeries.exercise_2_4_b_i",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Exercises1.lean"
+    },
+    {
+      "name": "LS.TimeSeries.exercise_2_4_b_iii",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Exercises1.lean"
+    },
+    {
+      "name": "LS.TimeSeries.exercise_2_4_b_v",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Exercises1.lean"
+    },
+    {
+      "name": "LS.TimeSeries.exercise_2_5_a",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Exercises1.lean"
+    },
+    {
+      "name": "LS.TimeSeries.ex5_A",
+      "kind": "def",
+      "module": "LSTimeSeries/Exercises1.lean"
+    },
+    {
+      "name": "LS.TimeSeries.exercise_2_5_unit_root",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Exercises1.lean"
+    },
+    {
+      "name": "LS.TimeSeries.ex8_p",
+      "kind": "def",
+      "module": "LSTimeSeries/Exercises1.lean"
+    },
+    {
+      "name": "LS.TimeSeries.exercise_2_8_a",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Exercises1.lean"
+    },
+    {
+      "name": "LS.TimeSeries.exercise_2_8_b",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Exercises1.lean"
+    },
+    {
+      "name": "LS.TimeSeries.exercise_2_8_b_continuum",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Exercises1.lean"
+    },
+    {
+      "name": "LS.TimeSeries.exercise_2_8_c",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Exercises1.lean"
+    },
+    {
+      "name": "LS.TimeSeries.exercise_2_8_d",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Exercises1.lean"
+    },
+    {
+      "name": "LS.TimeSeries.exercise_2_8_d_bubble",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Exercises1.lean"
+    },
+    {
+      "name": "LS.TimeSeries.exercise_2_8_e",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Exercises1.lean"
+    },
+    {
+      "name": "LS.TimeSeries.ex9_quad",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Exercises1.lean"
+    },
+    {
+      "name": "LS.TimeSeries.exercise_2_9_a",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Exercises1.lean"
+    },
+    {
+      "name": "LS.TimeSeries.exercise_2_10",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Exercises1.lean"
+    },
+    {
+      "name": "LS.TimeSeries.exercise_2_11",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Exercises1.lean"
+    },
+    {
+      "name": "LS.TimeSeries.exercise_2_12",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Exercises1.lean"
+    },
+    {
+      "name": "LS.TimeSeries.ex13_A",
+      "kind": "def",
+      "module": "LSTimeSeries/Exercises1.lean"
+    },
+    {
+      "name": "LS.TimeSeries.exercise_2_13_a",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Exercises1.lean"
+    },
+    {
+      "name": "LS.TimeSeries.exercise_2_13_a_eig",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Exercises1.lean"
+    },
+    {
+      "name": "LS.TimeSeries.ex14_P",
+      "kind": "def",
+      "module": "LSTimeSeries/Exercises1.lean"
+    },
+    {
+      "name": "LS.TimeSeries.ex14_\u03c8",
+      "kind": "def",
+      "module": "LSTimeSeries/Exercises1.lean"
+    },
+    {
+      "name": "LS.TimeSeries.exercise_2_14_a",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Exercises1.lean"
+    },
+    {
+      "name": "LS.TimeSeries.exercise_2_14_b",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Exercises1.lean"
+    },
+    {
+      "name": "LS.TimeSeries.exercise_2_14_c",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Exercises1.lean"
+    },
+    {
+      "name": "LS.TimeSeries.exercise_2_15",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Exercises1.lean"
+    },
+    {
+      "name": "LS.TimeSeries.exercise_2_15_zeros",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Exercises1.lean"
+    },
+    {
+      "name": "LS.TimeSeries.ex_lag_unique",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Exercises2.lean"
+    },
+    {
+      "name": "LS.TimeSeries.ex_lead_unique",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Exercises2.lean"
+    },
+    {
+      "name": "LS.TimeSeries.exercise_2_16_a",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Exercises2.lean"
+    },
+    {
+      "name": "LS.TimeSeries.exercise_2_16_b",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Exercises2.lean"
+    },
+    {
+      "name": "LS.TimeSeries.ex17_P",
+      "kind": "def",
+      "module": "LSTimeSeries/Exercises2.lean"
+    },
+    {
+      "name": "LS.TimeSeries.exercise_2_17_a",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Exercises2.lean"
+    },
+    {
+      "name": "LS.TimeSeries.exercise_2_17_a_ergodic",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Exercises2.lean"
+    },
+    {
+      "name": "LS.TimeSeries.exercise_2_17_b",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Exercises2.lean"
+    },
+    {
+      "name": "LS.TimeSeries.ex17_g",
+      "kind": "def",
+      "module": "LSTimeSeries/Exercises2.lean"
+    },
+    {
+      "name": "LS.TimeSeries.exercise_2_17_c",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Exercises2.lean"
+    },
+    {
+      "name": "LS.TimeSeries.exercise_2_17_e",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Exercises2.lean"
+    },
+    {
+      "name": "LS.TimeSeries.exercise_2_17_f",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Exercises2.lean"
+    },
+    {
+      "name": "LS.TimeSeries.exercise_2_17_g",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Exercises2.lean"
+    },
+    {
+      "name": "LS.TimeSeries.ex18_P",
+      "kind": "def",
+      "module": "LSTimeSeries/Exercises2.lean"
+    },
+    {
+      "name": "LS.TimeSeries.ex18_isMarkov",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Exercises2.lean"
+    },
+    {
+      "name": "LS.TimeSeries.ex18_step",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Exercises2.lean"
+    },
+    {
+      "name": "LS.TimeSeries.exercise_2_18_a",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Exercises2.lean"
+    },
+    {
+      "name": "LS.TimeSeries.exercise_2_18_b",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Exercises2.lean"
+    },
+    {
+      "name": "LS.TimeSeries.exercise_2_18_b_invariant",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Exercises2.lean"
+    },
+    {
+      "name": "LS.TimeSeries.exercise_2_18_c",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Exercises2.lean"
+    },
+    {
+      "name": "LS.TimeSeries.exercise_2_18_e",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Exercises2.lean"
+    },
+    {
+      "name": "LS.TimeSeries.exercise_2_19_a",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Exercises2.lean"
+    },
+    {
+      "name": "LS.TimeSeries.ex19_IQ",
+      "kind": "def",
+      "module": "LSTimeSeries/Exercises2.lean"
+    },
+    {
+      "name": "LS.TimeSeries.exercise_2_19_a_IQ",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Exercises2.lean"
+    },
+    {
+      "name": "LS.TimeSeries.exercise_2_19_c",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Exercises2.lean"
+    },
+    {
+      "name": "LS.TimeSeries.exercise_2_20_a",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Exercises2.lean"
+    },
+    {
+      "name": "LS.TimeSeries.exercise_2_20_b",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Exercises2.lean"
+    },
+    {
+      "name": "LS.TimeSeries.exercise_2_20_c",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Exercises2.lean"
+    },
+    {
+      "name": "LS.TimeSeries.exercise_2_21",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Exercises2.lean"
+    },
+    {
+      "name": "LS.TimeSeries.exercise_2_22_a",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Exercises2.lean"
+    },
+    {
+      "name": "LS.TimeSeries.exercise_2_22_b_error",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Exercises2.lean"
+    },
+    {
+      "name": "LS.TimeSeries.ex22_joseph",
+      "kind": "def",
+      "module": "LSTimeSeries/Exercises2.lean"
+    },
+    {
+      "name": "LS.TimeSeries.exercise_2_22_b",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Exercises2.lean"
+    },
+    {
+      "name": "LS.TimeSeries.exercise_2_22_b_riccati",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Exercises2.lean"
+    },
+    {
+      "name": "LS.TimeSeries.exercise_2_23_a",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Exercises2.lean"
+    },
+    {
+      "name": "LS.TimeSeries.exercise_2_23_d",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Exercises2.lean"
+    },
+    {
+      "name": "LS.TimeSeries.exercise_2_24_d",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Exercises2.lean"
+    },
+    {
+      "name": "LS.TimeSeries.exercise_2_24_f",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Exercises2.lean"
+    },
+    {
+      "name": "LS.TimeSeries.exercise_2_25_b",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Exercises2.lean"
+    },
+    {
+      "name": "LS.TimeSeries.exercise_2_25_c",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Exercises2.lean"
+    },
+    {
+      "name": "LS.TimeSeries.exercise_2_26_a",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Exercises2.lean"
+    },
+    {
+      "name": "LS.TimeSeries.ex26_Lam",
+      "kind": "def",
+      "module": "LSTimeSeries/Exercises2.lean"
+    },
+    {
+      "name": "LS.TimeSeries.exercise_2_26_a_precision",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Exercises2.lean"
+    },
+    {
+      "name": "LS.TimeSeries.exercise_2_26_c",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Exercises2.lean"
+    },
+    {
+      "name": "LS.TimeSeries.ex27_c",
+      "kind": "def",
+      "module": "LSTimeSeries/Exercises2.lean"
+    },
+    {
+      "name": "LS.TimeSeries.exercise_2_27_a",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Exercises2.lean"
+    },
+    {
+      "name": "LS.TimeSeries.exercise_2_27_b",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Exercises2.lean"
+    },
+    {
+      "name": "LS.TimeSeries.exercise_2_27_d",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Exercises2.lean"
+    },
+    {
+      "name": "LS.TimeSeries.exercise_2_27_e",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Exercises2.lean"
+    },
+    {
+      "name": "LS.TimeSeries.exercise_2_27_e_printed_false",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Exercises2.lean"
+    },
+    {
+      "name": "LS.TimeSeries.exercise_2_27_f",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Exercises2.lean"
+    },
+    {
+      "name": "LS.TimeSeries.exercise_2_28_b",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Exercises2.lean"
+    },
+    {
+      "name": "LS.TimeSeries.exercise_2_28_c",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Exercises2.lean"
+    },
+    {
+      "name": "LS.TimeSeries.exercise_2_28_d",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Exercises2.lean"
+    },
+    {
+      "name": "LS.TimeSeries.exercise_2_28_f",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Exercises2.lean"
+    },
+    {
+      "name": "LS.TimeSeries.exercise_2_29_a",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Exercises2.lean"
+    },
+    {
+      "name": "LS.TimeSeries.exercise_2_29_b",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Exercises2.lean"
+    },
+    {
+      "name": "LS.TimeSeries.exercise_2_29_forward",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Exercises2.lean"
+    },
+    {
+      "name": "LS.TimeSeries.exercise_2_29_printed_false",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Exercises2.lean"
+    },
+    {
+      "name": "LS.TimeSeries.exercise_2_29_d",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Exercises2.lean"
+    },
+    {
+      "name": "LS.TimeSeries.exercise_2_30_b",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Exercises2.lean"
+    },
+    {
+      "name": "LS.TimeSeries.exercise_2_30_c",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Exercises2.lean"
+    },
+    {
+      "name": "LS.TimeSeries.ex30_IsMPE",
+      "kind": "def",
+      "module": "LSTimeSeries/Exercises2.lean"
+    },
+    {
+      "name": "LS.TimeSeries.exercise_2_30_mpe_instance",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Exercises2.lean"
+    },
+    {
+      "name": "LS.TimeSeries.exercise_2_30_g",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Exercises2.lean"
+    },
+    {
+      "name": "LS.TimeSeries.exercise_2_30_j",
+      "kind": "theorem",
+      "module": "LSTimeSeries/Exercises2.lean"
+    }
+  ],
+  "full_build": "passed",
+  "fresh_source_compilation": "passed",
+  "fresh_source_lint_options": [
+    "-Dlinter.mathlibStandardSet=true",
+    "-Dlinter.style.header=false"
+  ],
+  "axioms": {
+    "LS.TimeSeries.chain_AssumptionM": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.chain_isMarkov_iff_rowStochastic": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.chain_two_step": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.chain_pow_succ": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.chain_dist": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.eq_2_2_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.chain_dist_isDistribution": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.chain_IsStationary": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.eq_2_2_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.chain_isStationary_iff_mc": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.chain_exists_stationary": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.chain_unit_eigenvalue": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.chain_P1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.chain_example1_stationary": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.chain_example1_two": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.chain_P2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.chain_example2_stationary": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.chain_example2_printed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.chain_IsAsympStationary": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.theorem_2_2_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.theorem_2_2_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.chain_no_distribution_of_isEmpty": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.eq_2_2_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.eq_2_2_6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.eq_2_2_7": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.eq_2_2_8": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.eq_2_2_9": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.chain_iterated_expectations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.chain_uncond_mean": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.eq_2_2_10": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.chain_resolvent": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.chain_P_of_forecasts": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.chain_forecasts_determine": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.chain_lik": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.eq_2_2_15": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.chain_count": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.chain_lik_multinomial": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.chain_lik_marginal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.chain_lik_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.erg_IsInvariantFn": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.erg_invariantFn_pow": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.erg_invariantFn_of_pow": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.eq_2_2_13": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.erg_sq_dev_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.erg_sq_dev_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.theorem_2_2_4_support": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.theorem_2_2_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.erg_invariantFn_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.erg_IsErgodic": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.erg_closed_mass": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.erg_support_closed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.erg_indicator_invariant": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.erg_eq_of_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.erg_restrict_invariant": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.erg_ergodic_iff_extreme": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.erg_stationary_convex": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.erg_stationary_decomposition": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.erg_swap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.erg_swap_isMarkov": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.erg_swap_stationary": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.erg_swap_invariant": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.erg_swap_ergodic": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.erg_identity_stationary": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.erg_identity_all_invariant": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.erg_identity_ergodic_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.erg_P3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.erg_ex3_stationary": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.erg_ex3_invariant": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.erg_ex3_ergodic_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.lln_measure": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.lln_kernel": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.lln_measure_singleton": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.lln_kernel_apply": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.lln_isProbabilityMeasure": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.lln_isMarkovKernel": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.lln_integral": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.lln_ae_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.lln_isInvariant": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.lln_isErgodicMeasure": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.lln_extreme": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.theorem_2_2_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.theorem_2_2_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.lln_identity_paths": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.lln_swap_not_tendsto": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.theorem_2_3_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.lss_example1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.lss_example2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.lss_companion": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.lss_example3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.lss_A1_implies_A2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.lss_A2_implies_A3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.lss_IsStable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.lss_blockA": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.lss_block_pow": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.lss_block_unit_eigvec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.lss_block_first_const": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.lss_block_mean_tendsto": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.eq_2_4_7": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.eq_2_4_8": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.lss_centred": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.eq_2_4_9": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.lss_cov": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.lss_cov_rec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.eq_2_4_10": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.eq_2_4_11": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.eq_2_4_12": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.lss_table_cond_cov": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.eq_2_4_14": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.eq_2_4_15": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.eq_2_4_16": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.lss_impulse_response": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.eq_2_4_17": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.lss_neumann": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.eq_2_4_18": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.qs_dot_transpose": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.qs_mom_affine": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.qs_quad_expect": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.qs_fn8": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.eq_2_4_19_20": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.qs_sigma": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.qs_nu_unique": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.qs_asset_pricing": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.qs_risk_premium_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.eq_2_4_23": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.eq_2_4_25": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.qs_complete_square": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.eq_2_4_28": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.qs_howard_step": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.qs_riccati_step": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.qs_howard_no_deviation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.qs_lyap_at_gain": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.qs_howard_fixed_riccati": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.reg_mse": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.reg_complete_square": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.reg_fn12": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.eq_2_5_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.eq_2_5_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.eq_2_5_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.reg_unique": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.lik_gaussDensity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.lik_gaussDensity_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.lik_log_gaussDensity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.eq_2_6_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.eq_2_8_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.lik_joint": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.eq_2_6_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.lik_log_joint": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.lik_posterior_integral": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.lik_posterior_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.lik_posterior_discrete": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.kal_gain": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.kal_joseph": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.kal_Sigma": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.eq_2_7_7": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.eq_2_7_10": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.eq_2_7_11": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.kal_innov_moments": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.kal_regression": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.eq_2_7_12": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.kal_joseph_complete": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.eq_2_7_15": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.kal_gain_optimal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.kal_joseph_posSemidef": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.kal_Sigma_posSemidef": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.kal_Om_posDef": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.kal_sys": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.kal_cross_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.kal_Sigma_eq_Spred": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.kal_gain_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.eq_2_8_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.kal_model": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.kal_innov_orth": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.eq_2_7_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.ivar_closed_loop": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.ivar_finite_lag": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.ivar_lag_int": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.eq_2_9_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.eq_2_9_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.ivar_innov_xpred": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.eq_2_9_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.muth_f": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.eq_2_10_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.eq_2_10_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.muth_f_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.muth_f_sub": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.muth_f_strictMonoOn": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.muth_Sstar": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.muth_Sstar_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.muth_Sstar_sq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.muth_fixed_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.muth_fixed_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.muth_hasDerivAt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.muth_slope_lt_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.muth_contract": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.muth_converge": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.muth_fig_2_10_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.muth_K": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.muth_K_mem": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.muth_kappa": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.muth_K_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.muth_K_strictMono": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.eq_2_10_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.muth_distributed_lag": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.eq_2_10_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.eq_2_10_6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.eq_2_10_7": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.eq_2_10_8": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.eq_2_10_9": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.jov_Sigma": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.jov_closed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.jov_tendsto_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.jov_fixed_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.jov_fn24": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.jov_sample_mean": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.jov_increment_var": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.jov_g": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.spec_density": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.spec_density_apply": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.spec_inversion": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.spec_variance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.spec_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.spec_entry_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.spec_neumann": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.spec_cov": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.spec_alg0": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.spec_alg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.spec_pos_hasSum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.spec_neg_hasSum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.spec_match": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.eq_2_11_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.spec_h": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.spec_fig_2_11_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.spec_normSq_ar4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.spec_fig_2_11_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.spec_normSq_one_add_exp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.spec_normSq_one_sub_exp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.pih_forward_finite": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.eq_2_12_7": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.eq_2_12_8_iff_9": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.eq_2_12_10": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.pih_unique_jump": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.pih_pv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.pih_pv_dot": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.pih_z": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.pih_c": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.pih_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.eq_2_12_18a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.eq_2_12_9": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.eq_2_12_19": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.pih_budget": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.eq_2_12_20": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.eq_2_12_11": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.eq_2_12_14": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.eq_2_12_15": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.pih_box": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.eq_2_12_6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.pih_var_linear": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.pih_var_tendsto": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.pih_M1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.pih_M1_inv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.eq_2_12_21": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.eq_2_12_22": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.pih_M2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.pih_M2_inv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.eq_2_12_23": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.eq_2_12_24": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.eq_2_12_25": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.pih_fn30": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.pih_fn30_counterexample": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.de_summable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.de_lag": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.eq_2_A_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.de_lag_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.de_lead": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.eq_2_A_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.de_homog": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.de_bounded_unique": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.de_lag_diverges": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.de_lead_diverges": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.de2_ff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.de2_ff_rec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.eq_2_A_7": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.de2_y": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.de2_solves": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.de2_bounded": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.ex1_P": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.exercise_2_1_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.exercise_2_1_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.exercise_2_1_c": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.exercise_2_2_exists": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.exercise_2_2_unique": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.exercise_2_3_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.exercise_2_3_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.ex3_P2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.exercise_2_3_b_indifferent": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.exercise_2_3_c": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.exercise_2_3_d": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.exercise_2_3_e": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.ex4_last_row_unit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.ex4_A": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.exercise_2_4_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.exercise_2_4_unit_root": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.exercise_2_4_mean": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.exercise_2_4_b_i": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.exercise_2_4_b_iii": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.exercise_2_4_b_v": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.exercise_2_5_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.ex5_A": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.exercise_2_5_unit_root": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.ex8_p": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.exercise_2_8_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.exercise_2_8_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.exercise_2_8_b_continuum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.exercise_2_8_c": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.exercise_2_8_d": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.exercise_2_8_d_bubble": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.exercise_2_8_e": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.ex9_quad": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.exercise_2_9_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.exercise_2_10": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.exercise_2_11": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.exercise_2_12": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.ex13_A": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.exercise_2_13_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.exercise_2_13_a_eig": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.ex14_P": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.ex14_\u03c8": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.exercise_2_14_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.exercise_2_14_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.exercise_2_14_c": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.exercise_2_15": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.exercise_2_15_zeros": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.ex_lag_unique": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.ex_lead_unique": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.exercise_2_16_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.exercise_2_16_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.ex17_P": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.exercise_2_17_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.exercise_2_17_a_ergodic": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.exercise_2_17_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.ex17_g": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.exercise_2_17_c": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.exercise_2_17_e": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.exercise_2_17_f": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.exercise_2_17_g": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.ex18_P": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.ex18_isMarkov": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.ex18_step": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.exercise_2_18_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.exercise_2_18_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.exercise_2_18_b_invariant": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.exercise_2_18_c": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.exercise_2_18_e": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.exercise_2_19_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.ex19_IQ": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.exercise_2_19_a_IQ": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.exercise_2_19_c": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.exercise_2_20_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.exercise_2_20_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.exercise_2_20_c": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.exercise_2_21": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.exercise_2_22_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.exercise_2_22_b_error": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.ex22_joseph": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.exercise_2_22_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.exercise_2_22_b_riccati": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.exercise_2_23_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.exercise_2_23_d": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.exercise_2_24_d": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.exercise_2_24_f": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.exercise_2_25_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.exercise_2_25_c": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.exercise_2_26_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.ex26_Lam": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.exercise_2_26_a_precision": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.exercise_2_26_c": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.ex27_c": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.exercise_2_27_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.exercise_2_27_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.exercise_2_27_d": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.exercise_2_27_e": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.exercise_2_27_e_printed_false": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.exercise_2_27_f": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.exercise_2_28_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.exercise_2_28_c": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.exercise_2_28_d": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.exercise_2_28_f": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.exercise_2_29_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.exercise_2_29_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.exercise_2_29_forward": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.exercise_2_29_printed_false": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.exercise_2_29_d": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.exercise_2_30_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.exercise_2_30_c": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.ex30_IsMPE": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.exercise_2_30_mpe_instance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.exercise_2_30_g": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.TimeSeries.exercise_2_30_j": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "source_sha256": {
+    "LSTimeSeries/MarkovChains.lean": "6d2ecdacc6ce4c3b868d0b23a2677a456b87c47d2353706ec9dbf7de2379fdf5",
+    "LSTimeSeries/Ergodicity.lean": "a1043df32795a6a1350d44eecbd14e0f99cd2a509b85c4d26fcbd025aa1d6399",
+    "LSTimeSeries/MarkovLLN.lean": "23b5674b1b82f5833d3b1a1432c4879fdcc721aa54246f2dd6c05e70bee0079c",
+    "LSTimeSeries/LinearStateSpace.lean": "6b0670215dc5b4e03c99a760c5aea2fc26d1204ac34b1c34c437574b78307b17",
+    "LSTimeSeries/QuadraticSums.lean": "ab7e85fcc674a5df557f230d962e2dd92e877fa6d292095e0d7efd768312c384",
+    "LSTimeSeries/Regression.lean": "c9be420b5b9a9777d0924d423d359751083f30465edc741d2c88a55171b63eed",
+    "LSTimeSeries/Likelihood.lean": "65e064f7778d912ea9ee439462ef715d51319db5cb40f6ac2cac970ba8b9863a",
+    "LSTimeSeries/KalmanFilter.lean": "ff6cccabc37dc80ae8b545ba4d30cf35360a5130bc2949194178e89398f5e333",
+    "LSTimeSeries/InnovationsVAR.lean": "909f4ffeb9798a73e14422d96f250d777cab21acdf99a267a070226d28369d1a",
+    "LSTimeSeries/Muth.lean": "ef4746ed37c4f78970c75122b71c1482db2527d6d3718641f8b16e881b1ac5a2",
+    "LSTimeSeries/Jovanovic.lean": "59a5919b6c2d7998e09030a555d7746d55ccc49e63ec16e7e20e39ce463a4957",
+    "LSTimeSeries/Spectrum.lean": "0678edef9adee215cafe85017da78009005d494c264991cd73210fc96eb9f056",
+    "LSTimeSeries/PermanentIncome.lean": "aed6e7802f36eb83bfea956eedb3f1cb0dddc73ba7591f5e75513f075c6b1b7e",
+    "LSTimeSeries/DifferenceEquations.lean": "6618fb5ddf583a5496ce91bacb9ceedc7a0d02e330d2aa322af5a3ab97353c02",
+    "LSTimeSeries/Exercises1.lean": "ec9f618019b075d8daf33ee83767f0dc34dfc83ad7bd9c02b28f61203817ce03",
+    "LSTimeSeries/Exercises2.lean": "ec19b0e76d1d67b3c0d9bfb0acedf09a9a72ace1d13ed7c404949c377e21c5f9",
+    "LSTimeSeries.lean": "1ca36892e947614b82480be4d8a41d5aa5854b2dd13d938ad5152d26a03b8a60",
+    "lean-toolchain": "8733782dc070a99b312039cda424f601b80f3be6f6f512627da5ba25adc27632",
+    "lakefile.toml": "8d82163067ba403ab3b15f7ec6d67a900c41c983c521e95c1255b7eb65403896",
+    "lake-manifest.json": "92fee2157004be4c74e3a4e29ce5303c27fd9351a01952daa09eac0e834654c7",
+    "proof-manifest.json": "69ff217452ad9f17733dbf7f530291ae9303a1e35108a4dcabb7db043e2456b1",
+    "scripts/verify.py": "a70b1fa704dd590f937f8b37682afa88a9d85a9150065acb935c7d2c9589da3b",
+    "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+  },
+  "fresh_audit_sha256": "01889cf236b0ff34f4a34ec8698c7ab08ed87c8971668757bc902a6ef86cf224",
+  "lean_toolchain": "leanprover/lean4:v4.34.0",
+  "scope": "Ljungqvist and Sargent, Chapter 2: time series: Markov chains, ergodicity, linear stochastic difference equations, prediction, the Kalman filter, spectral analysis and the permanent income model.",
+  "source": "Lars Ljungqvist and Thomas J. Sargent, Recursive Macroeconomic Theory, 4th edition (MIT Press, 2018), Chapter 2"
+}
