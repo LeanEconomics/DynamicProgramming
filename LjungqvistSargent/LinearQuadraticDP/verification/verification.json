@@ -1,0 +1,1816 @@
+{
+  "checked_at_utc": "2026-11-26T11:31:36.890659+00:00",
+  "theorems": 131,
+  "module_theorems": {
+    "LSLinearQuadraticDP/Regulator.lean": 18,
+    "LSLinearQuadraticDP/PolicyIteration.lean": 18,
+    "LSLinearQuadraticDP/Stochastic.lean": 6,
+    "LSLinearQuadraticDP/Stability.lean": 11,
+    "LSLinearQuadraticDP/Lagrangian.lean": 23,
+    "LSLinearQuadraticDP/Kalman.lean": 9,
+    "LSLinearQuadraticDP/MatrixFormulas.lean": 10,
+    "LSLinearQuadraticDP/Exercises.lean": 36
+  },
+  "audited_declarations": 177,
+  "declarations": [
+    {
+      "name": "LS.LinearQuadraticDP.lqp",
+      "kind": "def",
+      "module": "LSLinearQuadraticDP/Regulator.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.ric",
+      "kind": "def",
+      "module": "LSLinearQuadraticDP/Regulator.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.gainF",
+      "kind": "def",
+      "module": "LSLinearQuadraticDP/Regulator.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.reg_T_eq",
+      "kind": "theorem",
+      "module": "LSLinearQuadraticDP/Regulator.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.reg_F_eq",
+      "kind": "theorem",
+      "module": "LSLinearQuadraticDP/Regulator.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.reg_T_fun",
+      "kind": "theorem",
+      "module": "LSLinearQuadraticDP/Regulator.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.reg_loss_eq",
+      "kind": "theorem",
+      "module": "LSLinearQuadraticDP/Regulator.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.eq_5_2_2",
+      "kind": "theorem",
+      "module": "LSLinearQuadraticDP/Regulator.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.eq_5_2_3",
+      "kind": "theorem",
+      "module": "LSLinearQuadraticDP/Regulator.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.reg_eq_of_quad",
+      "kind": "theorem",
+      "module": "LSLinearQuadraticDP/Regulator.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.reg_ric_transpose",
+      "kind": "theorem",
+      "module": "LSLinearQuadraticDP/Regulator.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.eq_5_2_6",
+      "kind": "theorem",
+      "module": "LSLinearQuadraticDP/Regulator.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.reg_toSS_riccati",
+      "kind": "theorem",
+      "module": "LSLinearQuadraticDP/Regulator.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.reg_ric_posSemidef",
+      "kind": "theorem",
+      "module": "LSLinearQuadraticDP/Regulator.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.eq_5_2_9_scaling",
+      "kind": "theorem",
+      "module": "LSLinearQuadraticDP/Regulator.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.reg_discount_rescale",
+      "kind": "theorem",
+      "module": "LSLinearQuadraticDP/Regulator.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.eq_5_2_9",
+      "kind": "theorem",
+      "module": "LSLinearQuadraticDP/Regulator.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.eq_5_2_7",
+      "kind": "theorem",
+      "module": "LSLinearQuadraticDP/Regulator.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.eq_5_2_7_detectable",
+      "kind": "theorem",
+      "module": "LSLinearQuadraticDP/Regulator.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.footnote_5_2",
+      "kind": "theorem",
+      "module": "LSLinearQuadraticDP/Regulator.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.reg_optimal",
+      "kind": "theorem",
+      "module": "LSLinearQuadraticDP/Regulator.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.pi_TF_gain_le",
+      "kind": "theorem",
+      "module": "LSLinearQuadraticDP/PolicyIteration.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.pi_stable_of_le",
+      "kind": "theorem",
+      "module": "LSLinearQuadraticDP/PolicyIteration.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.pi_le_of_tendsto",
+      "kind": "theorem",
+      "module": "LSLinearQuadraticDP/PolicyIteration.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.pi_ge_of_tendsto",
+      "kind": "theorem",
+      "module": "LSLinearQuadraticDP/PolicyIteration.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.pi_PF_le",
+      "kind": "theorem",
+      "module": "LSLinearQuadraticDP/PolicyIteration.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.piSeq",
+      "kind": "def",
+      "module": "LSLinearQuadraticDP/PolicyIteration.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.pi_step",
+      "kind": "theorem",
+      "module": "LSLinearQuadraticDP/PolicyIteration.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.pi_tendsto_TF",
+      "kind": "theorem",
+      "module": "LSLinearQuadraticDP/PolicyIteration.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.pi_converges",
+      "kind": "theorem",
+      "module": "LSLinearQuadraticDP/PolicyIteration.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.pval",
+      "kind": "def",
+      "module": "LSLinearQuadraticDP/PolicyIteration.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.pi_toSS_closedLoop",
+      "kind": "theorem",
+      "module": "LSLinearQuadraticDP/PolicyIteration.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.pi_toSS_costMat",
+      "kind": "theorem",
+      "module": "LSLinearQuadraticDP/PolicyIteration.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.pi_toSS_gain",
+      "kind": "theorem",
+      "module": "LSLinearQuadraticDP/PolicyIteration.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.pval_eq_PF",
+      "kind": "theorem",
+      "module": "LSLinearQuadraticDP/PolicyIteration.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.pval_hasSum",
+      "kind": "theorem",
+      "module": "LSLinearQuadraticDP/PolicyIteration.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.eq_5_2_10",
+      "kind": "theorem",
+      "module": "LSLinearQuadraticDP/PolicyIteration.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.eq_5_2_10_value",
+      "kind": "theorem",
+      "module": "LSLinearQuadraticDP/PolicyIteration.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.eq_5_2_11",
+      "kind": "theorem",
+      "module": "LSLinearQuadraticDP/PolicyIteration.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.piF",
+      "kind": "def",
+      "module": "LSLinearQuadraticDP/PolicyIteration.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.piF_eq_piSeq",
+      "kind": "theorem",
+      "module": "LSLinearQuadraticDP/PolicyIteration.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.policy_iteration",
+      "kind": "theorem",
+      "module": "LSLinearQuadraticDP/PolicyIteration.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.eq_5_3_trace",
+      "kind": "theorem",
+      "module": "LSLinearQuadraticDP/Stochastic.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.eq_5_3_expectation",
+      "kind": "theorem",
+      "module": "LSLinearQuadraticDP/Stochastic.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.reg_bellObj_eq",
+      "kind": "theorem",
+      "module": "LSLinearQuadraticDP/Stochastic.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.eq_5_3_4",
+      "kind": "theorem",
+      "module": "LSLinearQuadraticDP/Stochastic.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.eq_5_3_6",
+      "kind": "theorem",
+      "module": "LSLinearQuadraticDP/Stochastic.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.certainty_equivalence_5_3",
+      "kind": "theorem",
+      "module": "LSLinearQuadraticDP/Stochastic.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.shadowLag",
+      "kind": "def",
+      "module": "LSLinearQuadraticDP/Stability.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.eq_5_4_1_variation",
+      "kind": "theorem",
+      "module": "LSLinearQuadraticDP/Stability.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.eq_5_4_1",
+      "kind": "theorem",
+      "module": "LSLinearQuadraticDP/Stability.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.stab_closed_loop",
+      "kind": "theorem",
+      "module": "LSLinearQuadraticDP/Stability.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.stab_eigen_solution",
+      "kind": "theorem",
+      "module": "LSLinearQuadraticDP/Stability.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.stab_eigen_stable_iff",
+      "kind": "theorem",
+      "module": "LSLinearQuadraticDP/Stability.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.proposition_5_1",
+      "kind": "theorem",
+      "module": "LSLinearQuadraticDP/Stability.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.proposition_5_1_closed_loop",
+      "kind": "theorem",
+      "module": "LSLinearQuadraticDP/Stability.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.assumption_A2",
+      "kind": "theorem",
+      "module": "LSLinearQuadraticDP/Stability.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.proposition_5_2",
+      "kind": "theorem",
+      "module": "LSLinearQuadraticDP/Stability.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.definition_5_4_stabilizable",
+      "kind": "theorem",
+      "module": "LSLinearQuadraticDP/Stability.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.theorem_5_4",
+      "kind": "theorem",
+      "module": "LSLinearQuadraticDP/Stability.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.lag_ric_eq",
+      "kind": "theorem",
+      "module": "LSLinearQuadraticDP/Lagrangian.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.eq_5_5_2",
+      "kind": "theorem",
+      "module": "LSLinearQuadraticDP/Lagrangian.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.lagL",
+      "kind": "def",
+      "module": "LSLinearQuadraticDP/Lagrangian.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.lagN",
+      "kind": "def",
+      "module": "LSLinearQuadraticDP/Lagrangian.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.lagM",
+      "kind": "def",
+      "module": "LSLinearQuadraticDP/Lagrangian.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.eq_5_5_3_system",
+      "kind": "theorem",
+      "module": "LSLinearQuadraticDP/Lagrangian.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.lag_det_L",
+      "kind": "theorem",
+      "module": "LSLinearQuadraticDP/Lagrangian.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.eq_5_5_4",
+      "kind": "theorem",
+      "module": "LSLinearQuadraticDP/Lagrangian.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.lag_S_symm",
+      "kind": "theorem",
+      "module": "LSLinearQuadraticDP/Lagrangian.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.eq_5_5_5",
+      "kind": "theorem",
+      "module": "LSLinearQuadraticDP/Lagrangian.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.symp_J_inv",
+      "kind": "theorem",
+      "module": "LSLinearQuadraticDP/Lagrangian.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.eq_5_5_6",
+      "kind": "theorem",
+      "module": "LSLinearQuadraticDP/Lagrangian.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.symp_det_inv",
+      "kind": "theorem",
+      "module": "LSLinearQuadraticDP/Lagrangian.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.symp_reciprocal",
+      "kind": "theorem",
+      "module": "LSLinearQuadraticDP/Lagrangian.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.eq_5_5_reciprocal",
+      "kind": "theorem",
+      "module": "LSLinearQuadraticDP/Lagrangian.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.eq_5_5_8",
+      "kind": "theorem",
+      "module": "LSLinearQuadraticDP/Lagrangian.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.w12",
+      "kind": "def",
+      "module": "LSLinearQuadraticDP/Lagrangian.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.eq_5_5_9",
+      "kind": "theorem",
+      "module": "LSLinearQuadraticDP/Lagrangian.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.eq_5_5_9_printed_false",
+      "kind": "theorem",
+      "module": "LSLinearQuadraticDP/Lagrangian.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.lag_unstable_zero",
+      "kind": "theorem",
+      "module": "LSLinearQuadraticDP/Lagrangian.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.lag_stable_coord",
+      "kind": "theorem",
+      "module": "LSLinearQuadraticDP/Lagrangian.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.lag_stable_graph",
+      "kind": "theorem",
+      "module": "LSLinearQuadraticDP/Lagrangian.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.eq_5_5_12_identity",
+      "kind": "theorem",
+      "module": "LSLinearQuadraticDP/Lagrangian.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.lag_M_graph",
+      "kind": "theorem",
+      "module": "LSLinearQuadraticDP/Lagrangian.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.eq_5_5_13",
+      "kind": "theorem",
+      "module": "LSLinearQuadraticDP/Lagrangian.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.lag_eigen_scalar",
+      "kind": "theorem",
+      "module": "LSLinearQuadraticDP/Lagrangian.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.lag_example",
+      "kind": "theorem",
+      "module": "LSLinearQuadraticDP/Lagrangian.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.eq_5_6_2",
+      "kind": "theorem",
+      "module": "LSLinearQuadraticDP/Kalman.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.eq_5_6_4",
+      "kind": "theorem",
+      "module": "LSLinearQuadraticDP/Kalman.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.eq_5_6_3a",
+      "kind": "theorem",
+      "module": "LSLinearQuadraticDP/Kalman.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.eq_5_6_3b",
+      "kind": "theorem",
+      "module": "LSLinearQuadraticDP/Kalman.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.eq_5_6_3b_printed_false",
+      "kind": "theorem",
+      "module": "LSLinearQuadraticDP/Kalman.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.eq_5_6_innov",
+      "kind": "theorem",
+      "module": "LSLinearQuadraticDP/Kalman.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.eq_5_6_5",
+      "kind": "theorem",
+      "module": "LSLinearQuadraticDP/Kalman.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.kalman_dual",
+      "kind": "theorem",
+      "module": "LSLinearQuadraticDP/Kalman.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.kalman_dual_iterate",
+      "kind": "theorem",
+      "module": "LSLinearQuadraticDP/Kalman.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.appA_grad_linear",
+      "kind": "theorem",
+      "module": "LSLinearQuadraticDP/MatrixFormulas.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.appA_grad_quad",
+      "kind": "theorem",
+      "module": "LSLinearQuadraticDP/MatrixFormulas.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.appA_grad_bilinear_y",
+      "kind": "theorem",
+      "module": "LSLinearQuadraticDP/MatrixFormulas.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.appA_grad_bilinear_z",
+      "kind": "theorem",
+      "module": "LSLinearQuadraticDP/MatrixFormulas.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.appA_hessian",
+      "kind": "theorem",
+      "module": "LSLinearQuadraticDP/MatrixFormulas.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.appA_deriv_A",
+      "kind": "theorem",
+      "module": "LSLinearQuadraticDP/MatrixFormulas.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.appA_deriv_B",
+      "kind": "theorem",
+      "module": "LSLinearQuadraticDP/MatrixFormulas.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.appA_inv_eigen",
+      "kind": "theorem",
+      "module": "LSLinearQuadraticDP/MatrixFormulas.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.appA_sylvester",
+      "kind": "theorem",
+      "module": "LSLinearQuadraticDP/MatrixFormulas.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.appA_lyapunov",
+      "kind": "theorem",
+      "module": "LSLinearQuadraticDP/MatrixFormulas.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.lqpH",
+      "kind": "def",
+      "module": "LSLinearQuadraticDP/Exercises.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.ricH",
+      "kind": "def",
+      "module": "LSLinearQuadraticDP/Exercises.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.gainH",
+      "kind": "def",
+      "module": "LSLinearQuadraticDP/Exercises.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.exq_T_eq",
+      "kind": "theorem",
+      "module": "LSLinearQuadraticDP/Exercises.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.exq_F_eq",
+      "kind": "theorem",
+      "module": "LSLinearQuadraticDP/Exercises.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.exq_loss_eq",
+      "kind": "theorem",
+      "module": "LSLinearQuadraticDP/Exercises.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.exercise_5_1_a",
+      "kind": "theorem",
+      "module": "LSLinearQuadraticDP/Exercises.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.exercise_5_1_a_riccati",
+      "kind": "theorem",
+      "module": "LSLinearQuadraticDP/Exercises.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.exercise_5_2",
+      "kind": "theorem",
+      "module": "LSLinearQuadraticDP/Exercises.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.ex53A",
+      "kind": "def",
+      "module": "LSLinearQuadraticDP/Exercises.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.ex53B",
+      "kind": "def",
+      "module": "LSLinearQuadraticDP/Exercises.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.ex53h",
+      "kind": "def",
+      "module": "LSLinearQuadraticDP/Exercises.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.exercise_5_3_a",
+      "kind": "theorem",
+      "module": "LSLinearQuadraticDP/Exercises.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.ex54A",
+      "kind": "def",
+      "module": "LSLinearQuadraticDP/Exercises.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.ex54B",
+      "kind": "def",
+      "module": "LSLinearQuadraticDP/Exercises.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.ex54g",
+      "kind": "def",
+      "module": "LSLinearQuadraticDP/Exercises.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.exercise_5_4_a",
+      "kind": "theorem",
+      "module": "LSLinearQuadraticDP/Exercises.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.ex55A",
+      "kind": "def",
+      "module": "LSLinearQuadraticDP/Exercises.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.ex55C",
+      "kind": "def",
+      "module": "LSLinearQuadraticDP/Exercises.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.exercise_5_5_state",
+      "kind": "theorem",
+      "module": "LSLinearQuadraticDP/Exercises.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.exercise_5_5_decomp",
+      "kind": "theorem",
+      "module": "LSLinearQuadraticDP/Exercises.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.exercise_5_5",
+      "kind": "theorem",
+      "module": "LSLinearQuadraticDP/Exercises.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.exq_bellman",
+      "kind": "theorem",
+      "module": "LSLinearQuadraticDP/Exercises.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.ex56A",
+      "kind": "def",
+      "module": "LSLinearQuadraticDP/Exercises.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.ex56C",
+      "kind": "def",
+      "module": "LSLinearQuadraticDP/Exercises.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.ex56H",
+      "kind": "def",
+      "module": "LSLinearQuadraticDP/Exercises.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.exercise_5_6_state",
+      "kind": "theorem",
+      "module": "LSLinearQuadraticDP/Exercises.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.exercise_5_6_a",
+      "kind": "theorem",
+      "module": "LSLinearQuadraticDP/Exercises.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.exercise_5_6_b",
+      "kind": "theorem",
+      "module": "LSLinearQuadraticDP/Exercises.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.caganEq",
+      "kind": "def",
+      "module": "LSLinearQuadraticDP/Exercises.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.caganDisc",
+      "kind": "def",
+      "module": "LSLinearQuadraticDP/Exercises.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.caganLo",
+      "kind": "def",
+      "module": "LSLinearQuadraticDP/Exercises.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.caganHi",
+      "kind": "def",
+      "module": "LSLinearQuadraticDP/Exercises.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.exercise_5_7_stationary",
+      "kind": "theorem",
+      "module": "LSLinearQuadraticDP/Exercises.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.cagan_roots",
+      "kind": "theorem",
+      "module": "LSLinearQuadraticDP/Exercises.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.cagan_char",
+      "kind": "theorem",
+      "module": "LSLinearQuadraticDP/Exercises.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.caganC2",
+      "kind": "def",
+      "module": "LSLinearQuadraticDP/Exercises.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.caganP",
+      "kind": "def",
+      "module": "LSLinearQuadraticDP/Exercises.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.exercise_5_7_solution",
+      "kind": "theorem",
+      "module": "LSLinearQuadraticDP/Exercises.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.exercise_5_7_b",
+      "kind": "theorem",
+      "module": "LSLinearQuadraticDP/Exercises.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.exercise_5_7_c",
+      "kind": "theorem",
+      "module": "LSLinearQuadraticDP/Exercises.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.exercise_5_7_d",
+      "kind": "theorem",
+      "module": "LSLinearQuadraticDP/Exercises.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.exercise_5_7_e",
+      "kind": "theorem",
+      "module": "LSLinearQuadraticDP/Exercises.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.exercise_5_7_numbers",
+      "kind": "theorem",
+      "module": "LSLinearQuadraticDP/Exercises.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.exq_certainty",
+      "kind": "theorem",
+      "module": "LSLinearQuadraticDP/Exercises.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.ex58A",
+      "kind": "def",
+      "module": "LSLinearQuadraticDP/Exercises.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.ex58B",
+      "kind": "def",
+      "module": "LSLinearQuadraticDP/Exercises.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.ex58C",
+      "kind": "def",
+      "module": "LSLinearQuadraticDP/Exercises.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.exercise_5_8_a",
+      "kind": "theorem",
+      "module": "LSLinearQuadraticDP/Exercises.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.exercise_5_8_b",
+      "kind": "theorem",
+      "module": "LSLinearQuadraticDP/Exercises.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.ex59A",
+      "kind": "def",
+      "module": "LSLinearQuadraticDP/Exercises.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.ex59B",
+      "kind": "def",
+      "module": "LSLinearQuadraticDP/Exercises.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.ex59C",
+      "kind": "def",
+      "module": "LSLinearQuadraticDP/Exercises.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.exercise_5_9_a",
+      "kind": "theorem",
+      "module": "LSLinearQuadraticDP/Exercises.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.exercise_5_9_b",
+      "kind": "theorem",
+      "module": "LSLinearQuadraticDP/Exercises.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.exercise_5_9_return",
+      "kind": "theorem",
+      "module": "LSLinearQuadraticDP/Exercises.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.ex510A",
+      "kind": "def",
+      "module": "LSLinearQuadraticDP/Exercises.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.ex510C",
+      "kind": "def",
+      "module": "LSLinearQuadraticDP/Exercises.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.exercise_5_10_a",
+      "kind": "theorem",
+      "module": "LSLinearQuadraticDP/Exercises.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.ex510Au",
+      "kind": "def",
+      "module": "LSLinearQuadraticDP/Exercises.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.exercise_5_10_b",
+      "kind": "theorem",
+      "module": "LSLinearQuadraticDP/Exercises.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.ex511A",
+      "kind": "def",
+      "module": "LSLinearQuadraticDP/Exercises.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.ex511R",
+      "kind": "def",
+      "module": "LSLinearQuadraticDP/Exercises.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.exercise_5_11_a",
+      "kind": "theorem",
+      "module": "LSLinearQuadraticDP/Exercises.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.ex512A",
+      "kind": "def",
+      "module": "LSLinearQuadraticDP/Exercises.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.ex512R",
+      "kind": "def",
+      "module": "LSLinearQuadraticDP/Exercises.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.exercise_5_12_a",
+      "kind": "theorem",
+      "module": "LSLinearQuadraticDP/Exercises.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.ex513A",
+      "kind": "def",
+      "module": "LSLinearQuadraticDP/Exercises.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.exercise_5_13_a",
+      "kind": "theorem",
+      "module": "LSLinearQuadraticDP/Exercises.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.ex514A",
+      "kind": "def",
+      "module": "LSLinearQuadraticDP/Exercises.lean"
+    },
+    {
+      "name": "LS.LinearQuadraticDP.exercise_5_14_a",
+      "kind": "theorem",
+      "module": "LSLinearQuadraticDP/Exercises.lean"
+    }
+  ],
+  "full_build": "passed",
+  "fresh_source_compilation": "passed",
+  "fresh_source_lint_options": [
+    "-Dlinter.mathlibStandardSet=true",
+    "-Dlinter.style.header=false"
+  ],
+  "axioms": {
+    "LS.LinearQuadraticDP.lqp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.ric": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.gainF": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.reg_T_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.reg_F_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.reg_T_fun": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.reg_loss_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.eq_5_2_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.eq_5_2_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.reg_eq_of_quad": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.reg_ric_transpose": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.eq_5_2_6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.reg_toSS_riccati": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.reg_ric_posSemidef": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.eq_5_2_9_scaling": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.reg_discount_rescale": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.eq_5_2_9": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.eq_5_2_7": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.eq_5_2_7_detectable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.footnote_5_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.reg_optimal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.pi_TF_gain_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.pi_stable_of_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.pi_le_of_tendsto": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.pi_ge_of_tendsto": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.pi_PF_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.piSeq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.pi_step": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.pi_tendsto_TF": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.pi_converges": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.pval": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.pi_toSS_closedLoop": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.pi_toSS_costMat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.pi_toSS_gain": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.pval_eq_PF": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.pval_hasSum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.eq_5_2_10": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.eq_5_2_10_value": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.eq_5_2_11": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.piF": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.piF_eq_piSeq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.policy_iteration": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.eq_5_3_trace": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.eq_5_3_expectation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.reg_bellObj_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.eq_5_3_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.eq_5_3_6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.certainty_equivalence_5_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.shadowLag": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.eq_5_4_1_variation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.eq_5_4_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.stab_closed_loop": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.stab_eigen_solution": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.stab_eigen_stable_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.proposition_5_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.proposition_5_1_closed_loop": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.assumption_A2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.proposition_5_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.definition_5_4_stabilizable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.theorem_5_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.lag_ric_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.eq_5_5_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.lagL": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.lagN": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.lagM": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.eq_5_5_3_system": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.lag_det_L": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.eq_5_5_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.lag_S_symm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.eq_5_5_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.symp_J_inv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.eq_5_5_6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.symp_det_inv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.symp_reciprocal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.eq_5_5_reciprocal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.eq_5_5_8": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.w12": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.eq_5_5_9": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.eq_5_5_9_printed_false": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.lag_unstable_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.lag_stable_coord": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.lag_stable_graph": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.eq_5_5_12_identity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.lag_M_graph": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.eq_5_5_13": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.lag_eigen_scalar": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.lag_example": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.eq_5_6_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.eq_5_6_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.eq_5_6_3a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.eq_5_6_3b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.eq_5_6_3b_printed_false": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.eq_5_6_innov": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.eq_5_6_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.kalman_dual": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.kalman_dual_iterate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.appA_grad_linear": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.appA_grad_quad": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.appA_grad_bilinear_y": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.appA_grad_bilinear_z": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.appA_hessian": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.appA_deriv_A": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.appA_deriv_B": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.appA_inv_eigen": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.appA_sylvester": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.appA_lyapunov": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.lqpH": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.ricH": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.gainH": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.exq_T_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.exq_F_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.exq_loss_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.exercise_5_1_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.exercise_5_1_a_riccati": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.exercise_5_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.ex53A": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.ex53B": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.ex53h": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.exercise_5_3_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.ex54A": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.ex54B": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.ex54g": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.exercise_5_4_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.ex55A": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.ex55C": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.exercise_5_5_state": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.exercise_5_5_decomp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.exercise_5_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.exq_bellman": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.ex56A": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.ex56C": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.ex56H": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.exercise_5_6_state": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.exercise_5_6_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.exercise_5_6_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.caganEq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.caganDisc": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.caganLo": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.caganHi": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.exercise_5_7_stationary": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.cagan_roots": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.cagan_char": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.caganC2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.caganP": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.exercise_5_7_solution": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.exercise_5_7_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.exercise_5_7_c": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.exercise_5_7_d": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.exercise_5_7_e": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.exercise_5_7_numbers": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.exq_certainty": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.ex58A": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.ex58B": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.ex58C": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.exercise_5_8_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.exercise_5_8_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.ex59A": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.ex59B": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.ex59C": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.exercise_5_9_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.exercise_5_9_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.exercise_5_9_return": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.ex510A": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.ex510C": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.exercise_5_10_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.ex510Au": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.exercise_5_10_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.ex511A": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.ex511R": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.exercise_5_11_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.ex512A": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.ex512R": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.exercise_5_12_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.ex513A": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.exercise_5_13_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.ex514A": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.LinearQuadraticDP.exercise_5_14_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "source_sha256": {
+    "LSLinearQuadraticDP/Regulator.lean": "f28689218968f1ba74c79c5bc2539a30914562f5616ae6bb0a7555e9cad6fe06",
+    "LSLinearQuadraticDP/PolicyIteration.lean": "9e4fbc0a5bb29a33756ad6741c64c93680aa867ebebf2afeffebd2f56421204f",
+    "LSLinearQuadraticDP/Stochastic.lean": "ab7f099339060f6dd552d4c0fcb041e5117147900e2d4aaeaad9ae9630492196",
+    "LSLinearQuadraticDP/Stability.lean": "21d153e8b5ce10a008f19e233b95ab8a716d163ec7318b129c6824853f64d81f",
+    "LSLinearQuadraticDP/Lagrangian.lean": "195355a0e288f1e1821397b97684a94ab61456718cda6550ead6a5399e008df7",
+    "LSLinearQuadraticDP/Kalman.lean": "7049dd096cf4ce1155ca284b072412e96641f5b3624af3ae601eb171d50aa50d",
+    "LSLinearQuadraticDP/MatrixFormulas.lean": "2839e7d21eeb3a73609c6de49afbfae2f152746f0a1c3a39e180c93447653ecb",
+    "LSLinearQuadraticDP/Exercises.lean": "c7859046acea4d2ac9c943327d705c8db189966460b06b97af92c739dc6b0c77",
+    "LSLinearQuadraticDP.lean": "f056d2f9db3b73864023d3250a38fc6e64062b42afaea04d4577eb954f43178a",
+    "lean-toolchain": "8733782dc070a99b312039cda424f601b80f3be6f6f512627da5ba25adc27632",
+    "lakefile.toml": "eadcbe1718f5572e1712089b781613beae5b52c76639aae209bb64890d3489ff",
+    "lake-manifest.json": "d2aa5799adf3ac2b8dbe97ecee99d9531178e3344e5e4d690b5d2c8ebfc7a2fb",
+    "proof-manifest.json": "903204a0275893314842ae466dd06a44a1b100b020ce9a3862a092cbbbd2c3fe",
+    "scripts/verify.py": "a70b1fa704dd590f937f8b37682afa88a9d85a9150065acb935c7d2c9589da3b",
+    "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+  },
+  "fresh_audit_sha256": "71d5549ba129376c9e8108652b5bf09e96af8bbfdd9a6748f029830b6e3cade0",
+  "lean_toolchain": "leanprover/lean4:v4.34.0",
+  "scope": "Ljungqvist and Sargent, Chapter 5: linear quadratic dynamic programming: the optimal linear regulator, the Riccati equation and its stable solution, discounting, stochastic regulators and certainty equivalence, policy iteration and the Kalman filter as the dual problem.",
+  "source": "Lars Ljungqvist and Thomas J. Sargent, Recursive Macroeconomic Theory, 4th edition (MIT Press, 2018), Chapter 5"
+}
