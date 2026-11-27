@@ -1,0 +1,1580 @@
+{
+  "checked_at_utc": "2026-11-27T03:12:38.883328+00:00",
+  "theorems": 136,
+  "module_theorems": {
+    "LSNoCommitment/Environment.lean": 4,
+    "LSNoCommitment/PathValue.lean": 25,
+    "LSNoCommitment/Distribution.lean": 16,
+    "LSNoCommitment/Bellman.lean": 10,
+    "LSNoCommitment/FOC.lean": 10,
+    "LSNoCommitment/Intervals.lean": 12,
+    "LSNoCommitment/Symmetry.lean": 11,
+    "LSNoCommitment/TwoState.lean": 9,
+    "LSNoCommitment/ThreeState.lean": 5,
+    "LSNoCommitment/Decentralization.lean": 7,
+    "LSNoCommitment/Exercises.lean": 27
+  },
+  "audited_declarations": 153,
+  "declarations": [
+    {
+      "name": "LS.NoCommitment.vaut",
+      "kind": "def",
+      "module": "LSNoCommitment/Environment.lean"
+    },
+    {
+      "name": "LS.NoCommitment.env_vaut_tsum",
+      "kind": "theorem",
+      "module": "LSNoCommitment/Environment.lean"
+    },
+    {
+      "name": "LS.NoCommitment.env_vaut_recursion",
+      "kind": "theorem",
+      "module": "LSNoCommitment/Environment.lean"
+    },
+    {
+      "name": "LS.NoCommitment.env_mean_half",
+      "kind": "theorem",
+      "module": "LSNoCommitment/Environment.lean"
+    },
+    {
+      "name": "LS.NoCommitment.env_vaut_symm",
+      "kind": "theorem",
+      "module": "LSNoCommitment/Environment.lean"
+    },
+    {
+      "name": "LS.NoCommitment.clampC",
+      "kind": "def",
+      "module": "LSNoCommitment/PathValue.lean"
+    },
+    {
+      "name": "LS.NoCommitment.avgOp",
+      "kind": "def",
+      "module": "LSNoCommitment/PathValue.lean"
+    },
+    {
+      "name": "LS.NoCommitment.avgOp_apply",
+      "kind": "theorem",
+      "module": "LSNoCommitment/PathValue.lean"
+    },
+    {
+      "name": "LS.NoCommitment.pathVal",
+      "kind": "def",
+      "module": "LSNoCommitment/PathValue.lean"
+    },
+    {
+      "name": "LS.NoCommitment.eq_22_4_3",
+      "kind": "theorem",
+      "module": "LSNoCommitment/PathValue.lean"
+    },
+    {
+      "name": "LS.NoCommitment.eq_22_8_1a",
+      "kind": "theorem",
+      "module": "LSNoCommitment/PathValue.lean"
+    },
+    {
+      "name": "LS.NoCommitment.eq_22_8_2",
+      "kind": "theorem",
+      "module": "LSNoCommitment/PathValue.lean"
+    },
+    {
+      "name": "LS.NoCommitment.pv_clampC_mem",
+      "kind": "theorem",
+      "module": "LSNoCommitment/PathValue.lean"
+    },
+    {
+      "name": "LS.NoCommitment.pv_clampC_mono",
+      "kind": "theorem",
+      "module": "LSNoCommitment/PathValue.lean"
+    },
+    {
+      "name": "LS.NoCommitment.pv_clampC_continuous",
+      "kind": "theorem",
+      "module": "LSNoCommitment/PathValue.lean"
+    },
+    {
+      "name": "LS.NoCommitment.pv_avg_bound",
+      "kind": "theorem",
+      "module": "LSNoCommitment/PathValue.lean"
+    },
+    {
+      "name": "LS.NoCommitment.pv_iterate_bound",
+      "kind": "theorem",
+      "module": "LSNoCommitment/PathValue.lean"
+    },
+    {
+      "name": "LS.NoCommitment.pv_summable",
+      "kind": "theorem",
+      "module": "LSNoCommitment/PathValue.lean"
+    },
+    {
+      "name": "LS.NoCommitment.eq_22_8_3",
+      "kind": "theorem",
+      "module": "LSNoCommitment/PathValue.lean"
+    },
+    {
+      "name": "LS.NoCommitment.pv_avg_monotone",
+      "kind": "theorem",
+      "module": "LSNoCommitment/PathValue.lean"
+    },
+    {
+      "name": "LS.NoCommitment.pv_monotone",
+      "kind": "theorem",
+      "module": "LSNoCommitment/PathValue.lean"
+    },
+    {
+      "name": "LS.NoCommitment.pv_avg_continuous",
+      "kind": "theorem",
+      "module": "LSNoCommitment/PathValue.lean"
+    },
+    {
+      "name": "LS.NoCommitment.pv_continuous",
+      "kind": "theorem",
+      "module": "LSNoCommitment/PathValue.lean"
+    },
+    {
+      "name": "LS.NoCommitment.soSet",
+      "kind": "def",
+      "module": "LSNoCommitment/PathValue.lean"
+    },
+    {
+      "name": "LS.NoCommitment.eq_22_8_4",
+      "kind": "theorem",
+      "module": "LSNoCommitment/PathValue.lean"
+    },
+    {
+      "name": "LS.NoCommitment.eq_22_8_9",
+      "kind": "theorem",
+      "module": "LSNoCommitment/PathValue.lean"
+    },
+    {
+      "name": "LS.NoCommitment.pv_gap_clamp",
+      "kind": "theorem",
+      "module": "LSNoCommitment/PathValue.lean"
+    },
+    {
+      "name": "LS.NoCommitment.pv_hasDerivAt",
+      "kind": "theorem",
+      "module": "LSNoCommitment/PathValue.lean"
+    },
+    {
+      "name": "LS.NoCommitment.eq_22_8_8",
+      "kind": "theorem",
+      "module": "LSNoCommitment/PathValue.lean"
+    },
+    {
+      "name": "LS.NoCommitment.pv_kink",
+      "kind": "theorem",
+      "module": "LSNoCommitment/PathValue.lean"
+    },
+    {
+      "name": "LS.NoCommitment.eq_22_5_low",
+      "kind": "theorem",
+      "module": "LSNoCommitment/PathValue.lean"
+    },
+    {
+      "name": "LS.NoCommitment.eq_22_5_high",
+      "kind": "theorem",
+      "module": "LSNoCommitment/PathValue.lean"
+    },
+    {
+      "name": "LS.NoCommitment.pv_clampC_symm",
+      "kind": "theorem",
+      "module": "LSNoCommitment/PathValue.lean"
+    },
+    {
+      "name": "LS.NoCommitment.eq_22_9_1d",
+      "kind": "theorem",
+      "module": "LSNoCommitment/PathValue.lean"
+    },
+    {
+      "name": "LS.NoCommitment.eq_22_6_1",
+      "kind": "theorem",
+      "module": "LSNoCommitment/Distribution.lean"
+    },
+    {
+      "name": "LS.NoCommitment.cd_first_best_iff",
+      "kind": "theorem",
+      "module": "LSNoCommitment/Distribution.lean"
+    },
+    {
+      "name": "LS.NoCommitment.eq_22_6_2a",
+      "kind": "theorem",
+      "module": "LSNoCommitment/Distribution.lean"
+    },
+    {
+      "name": "LS.NoCommitment.eq_22_6_2b",
+      "kind": "theorem",
+      "module": "LSNoCommitment/Distribution.lean"
+    },
+    {
+      "name": "LS.NoCommitment.eq_22_6_3a",
+      "kind": "theorem",
+      "module": "LSNoCommitment/Distribution.lean"
+    },
+    {
+      "name": "LS.NoCommitment.eq_22_6_3b",
+      "kind": "theorem",
+      "module": "LSNoCommitment/Distribution.lean"
+    },
+    {
+      "name": "LS.NoCommitment.cpath",
+      "kind": "def",
+      "module": "LSNoCommitment/Distribution.lean"
+    },
+    {
+      "name": "LS.NoCommitment.cd_path_monotone",
+      "kind": "theorem",
+      "module": "LSNoCommitment/Distribution.lean"
+    },
+    {
+      "name": "LS.NoCommitment.cd_absorb",
+      "kind": "theorem",
+      "module": "LSNoCommitment/Distribution.lean"
+    },
+    {
+      "name": "LS.NoCommitment.cd_not_absorbed",
+      "kind": "theorem",
+      "module": "LSNoCommitment/Distribution.lean"
+    },
+    {
+      "name": "LS.NoCommitment.histExt",
+      "kind": "def",
+      "module": "LSNoCommitment/Distribution.lean"
+    },
+    {
+      "name": "LS.NoCommitment.cd_absorb_prob",
+      "kind": "theorem",
+      "module": "LSNoCommitment/Distribution.lean"
+    },
+    {
+      "name": "LS.NoCommitment.cd_absorb_tendsto",
+      "kind": "theorem",
+      "module": "LSNoCommitment/Distribution.lean"
+    },
+    {
+      "name": "LS.NoCommitment.eq_22_6_4",
+      "kind": "theorem",
+      "module": "LSNoCommitment/Distribution.lean"
+    },
+    {
+      "name": "LS.NoCommitment.cd_enter",
+      "kind": "theorem",
+      "module": "LSNoCommitment/Distribution.lean"
+    },
+    {
+      "name": "LS.NoCommitment.cd_last_const",
+      "kind": "theorem",
+      "module": "LSNoCommitment/Distribution.lean"
+    },
+    {
+      "name": "LS.NoCommitment.cd_autarky",
+      "kind": "theorem",
+      "module": "LSNoCommitment/Distribution.lean"
+    },
+    {
+      "name": "LS.NoCommitment.pushK",
+      "kind": "def",
+      "module": "LSNoCommitment/Distribution.lean"
+    },
+    {
+      "name": "LS.NoCommitment.cd_invariant_unique",
+      "kind": "theorem",
+      "module": "LSNoCommitment/Distribution.lean"
+    },
+    {
+      "name": "LS.NoCommitment.twFeas",
+      "kind": "def",
+      "module": "LSNoCommitment/Bellman.lean"
+    },
+    {
+      "name": "LS.NoCommitment.twObj",
+      "kind": "def",
+      "module": "LSNoCommitment/Bellman.lean"
+    },
+    {
+      "name": "LS.NoCommitment.twSet",
+      "kind": "def",
+      "module": "LSNoCommitment/Bellman.lean"
+    },
+    {
+      "name": "LS.NoCommitment.twT",
+      "kind": "def",
+      "module": "LSNoCommitment/Bellman.lean"
+    },
+    {
+      "name": "LS.NoCommitment.eq_22_3_1f",
+      "kind": "theorem",
+      "module": "LSNoCommitment/Bellman.lean"
+    },
+    {
+      "name": "LS.NoCommitment.bm_shift_set",
+      "kind": "theorem",
+      "module": "LSNoCommitment/Bellman.lean"
+    },
+    {
+      "name": "LS.NoCommitment.bm_sSup_add",
+      "kind": "theorem",
+      "module": "LSNoCommitment/Bellman.lean"
+    },
+    {
+      "name": "LS.NoCommitment.bm_shift_operator",
+      "kind": "theorem",
+      "module": "LSNoCommitment/Bellman.lean"
+    },
+    {
+      "name": "LS.NoCommitment.eq_22_4_5",
+      "kind": "theorem",
+      "module": "LSNoCommitment/Bellman.lean"
+    },
+    {
+      "name": "LS.NoCommitment.bm_antitone",
+      "kind": "theorem",
+      "module": "LSNoCommitment/Bellman.lean"
+    },
+    {
+      "name": "LS.NoCommitment.bm_mono_Q",
+      "kind": "theorem",
+      "module": "LSNoCommitment/Bellman.lean"
+    },
+    {
+      "name": "LS.NoCommitment.eq_22_7_w",
+      "kind": "theorem",
+      "module": "LSNoCommitment/Bellman.lean"
+    },
+    {
+      "name": "LS.NoCommitment.eq_22_7_vmax",
+      "kind": "theorem",
+      "module": "LSNoCommitment/Bellman.lean"
+    },
+    {
+      "name": "LS.NoCommitment.bm_linear_fixed_point",
+      "kind": "theorem",
+      "module": "LSNoCommitment/Bellman.lean"
+    },
+    {
+      "name": "LS.NoCommitment.ginv",
+      "kind": "def",
+      "module": "LSNoCommitment/FOC.lean"
+    },
+    {
+      "name": "LS.NoCommitment.eq_22_3_5a",
+      "kind": "theorem",
+      "module": "LSNoCommitment/FOC.lean"
+    },
+    {
+      "name": "LS.NoCommitment.eq_22_3_5b",
+      "kind": "theorem",
+      "module": "LSNoCommitment/FOC.lean"
+    },
+    {
+      "name": "LS.NoCommitment.eq_22_4_2",
+      "kind": "theorem",
+      "module": "LSNoCommitment/FOC.lean"
+    },
+    {
+      "name": "LS.NoCommitment.foc_ginv_strictAnti",
+      "kind": "theorem",
+      "module": "LSNoCommitment/FOC.lean"
+    },
+    {
+      "name": "LS.NoCommitment.foc_ginv_neg",
+      "kind": "theorem",
+      "module": "LSNoCommitment/FOC.lean"
+    },
+    {
+      "name": "LS.NoCommitment.foc_region_1",
+      "kind": "theorem",
+      "module": "LSNoCommitment/FOC.lean"
+    },
+    {
+      "name": "LS.NoCommitment.foc_region_2",
+      "kind": "theorem",
+      "module": "LSNoCommitment/FOC.lean"
+    },
+    {
+      "name": "LS.NoCommitment.foc_region_3",
+      "kind": "theorem",
+      "module": "LSNoCommitment/FOC.lean"
+    },
+    {
+      "name": "LS.NoCommitment.eq_22_4_3_foc",
+      "kind": "theorem",
+      "module": "LSNoCommitment/FOC.lean"
+    },
+    {
+      "name": "LS.NoCommitment.foc_sufficiency",
+      "kind": "theorem",
+      "module": "LSNoCommitment/FOC.lean"
+    },
+    {
+      "name": "LS.NoCommitment.iv_deriv_lt",
+      "kind": "theorem",
+      "module": "LSNoCommitment/Intervals.lean"
+    },
+    {
+      "name": "LS.NoCommitment.eq_22_4_6",
+      "kind": "theorem",
+      "module": "LSNoCommitment/Intervals.lean"
+    },
+    {
+      "name": "LS.NoCommitment.eq_22_4_7",
+      "kind": "theorem",
+      "module": "LSNoCommitment/Intervals.lean"
+    },
+    {
+      "name": "LS.NoCommitment.iv_xbar_gt",
+      "kind": "theorem",
+      "module": "LSNoCommitment/Intervals.lean"
+    },
+    {
+      "name": "LS.NoCommitment.eq_22_4_8",
+      "kind": "theorem",
+      "module": "LSNoCommitment/Intervals.lean"
+    },
+    {
+      "name": "LS.NoCommitment.eq_22_4_4_upper",
+      "kind": "theorem",
+      "module": "LSNoCommitment/Intervals.lean"
+    },
+    {
+      "name": "LS.NoCommitment.eq_22_4_4_lower",
+      "kind": "theorem",
+      "module": "LSNoCommitment/Intervals.lean"
+    },
+    {
+      "name": "LS.NoCommitment.eq_22_4_9_le",
+      "kind": "theorem",
+      "module": "LSNoCommitment/Intervals.lean"
+    },
+    {
+      "name": "LS.NoCommitment.eq_22_4_9_ge",
+      "kind": "theorem",
+      "module": "LSNoCommitment/Intervals.lean"
+    },
+    {
+      "name": "LS.NoCommitment.eq_22_4_9_top",
+      "kind": "theorem",
+      "module": "LSNoCommitment/Intervals.lean"
+    },
+    {
+      "name": "LS.NoCommitment.eq_22_4_9_bottom",
+      "kind": "theorem",
+      "module": "LSNoCommitment/Intervals.lean"
+    },
+    {
+      "name": "LS.NoCommitment.iv_degenerate",
+      "kind": "theorem",
+      "module": "LSNoCommitment/Intervals.lean"
+    },
+    {
+      "name": "LS.NoCommitment.eq_22_9_1c",
+      "kind": "theorem",
+      "module": "LSNoCommitment/Symmetry.lean"
+    },
+    {
+      "name": "LS.NoCommitment.eq_22_9_2",
+      "kind": "theorem",
+      "module": "LSNoCommitment/Symmetry.lean"
+    },
+    {
+      "name": "LS.NoCommitment.eq_22_9_3",
+      "kind": "theorem",
+      "module": "LSNoCommitment/Symmetry.lean"
+    },
+    {
+      "name": "LS.NoCommitment.sy_reflect",
+      "kind": "theorem",
+      "module": "LSNoCommitment/Symmetry.lean"
+    },
+    {
+      "name": "LS.NoCommitment.eq_22_9_5",
+      "kind": "theorem",
+      "module": "LSNoCommitment/Symmetry.lean"
+    },
+    {
+      "name": "LS.NoCommitment.sy_eq_first",
+      "kind": "theorem",
+      "module": "LSNoCommitment/Symmetry.lean"
+    },
+    {
+      "name": "LS.NoCommitment.sy_eq_last",
+      "kind": "theorem",
+      "module": "LSNoCommitment/Symmetry.lean"
+    },
+    {
+      "name": "LS.NoCommitment.eq_22_9_4",
+      "kind": "theorem",
+      "module": "LSNoCommitment/Symmetry.lean"
+    },
+    {
+      "name": "LS.NoCommitment.sy_nondegenerate",
+      "kind": "theorem",
+      "module": "LSNoCommitment/Symmetry.lean"
+    },
+    {
+      "name": "LS.NoCommitment.sy_degenerate_two",
+      "kind": "theorem",
+      "module": "LSNoCommitment/Symmetry.lean"
+    },
+    {
+      "name": "LS.NoCommitment.sy_flat",
+      "kind": "theorem",
+      "module": "LSNoCommitment/Symmetry.lean"
+    },
+    {
+      "name": "LS.NoCommitment.eq_22_10_1",
+      "kind": "theorem",
+      "module": "LSNoCommitment/TwoState.lean"
+    },
+    {
+      "name": "LS.NoCommitment.ts_sum_antitone",
+      "kind": "theorem",
+      "module": "LSNoCommitment/TwoState.lean"
+    },
+    {
+      "name": "LS.NoCommitment.ts_welfare_strictAnti",
+      "kind": "theorem",
+      "module": "LSNoCommitment/TwoState.lean"
+    },
+    {
+      "name": "LS.NoCommitment.eq_22_10_2",
+      "kind": "theorem",
+      "module": "LSNoCommitment/TwoState.lean"
+    },
+    {
+      "name": "LS.NoCommitment.eq_22_10_6",
+      "kind": "theorem",
+      "module": "LSNoCommitment/TwoState.lean"
+    },
+    {
+      "name": "LS.NoCommitment.eq_22_10_7",
+      "kind": "theorem",
+      "module": "LSNoCommitment/TwoState.lean"
+    },
+    {
+      "name": "LS.NoCommitment.ts_dP_dv",
+      "kind": "theorem",
+      "module": "LSNoCommitment/TwoState.lean"
+    },
+    {
+      "name": "LS.NoCommitment.ts_kink",
+      "kind": "theorem",
+      "module": "LSNoCommitment/TwoState.lean"
+    },
+    {
+      "name": "LS.NoCommitment.ts_footnote_11",
+      "kind": "theorem",
+      "module": "LSNoCommitment/TwoState.lean"
+    },
+    {
+      "name": "LS.NoCommitment.eq_22_11_4",
+      "kind": "theorem",
+      "module": "LSNoCommitment/ThreeState.lean"
+    },
+    {
+      "name": "LS.NoCommitment.eq_22_11_5b",
+      "kind": "theorem",
+      "module": "LSNoCommitment/ThreeState.lean"
+    },
+    {
+      "name": "LS.NoCommitment.eq_22_11_5a",
+      "kind": "theorem",
+      "module": "LSNoCommitment/ThreeState.lean"
+    },
+    {
+      "name": "LS.NoCommitment.th_frontier_low",
+      "kind": "theorem",
+      "module": "LSNoCommitment/ThreeState.lean"
+    },
+    {
+      "name": "LS.NoCommitment.th_frontier_high",
+      "kind": "theorem",
+      "module": "LSNoCommitment/ThreeState.lean"
+    },
+    {
+      "name": "LS.NoCommitment.dc_KL_budget_convex",
+      "kind": "theorem",
+      "module": "LSNoCommitment/Decentralization.lean"
+    },
+    {
+      "name": "LS.NoCommitment.eq_22_15_3",
+      "kind": "theorem",
+      "module": "LSNoCommitment/Decentralization.lean"
+    },
+    {
+      "name": "LS.NoCommitment.dc_max_ratio",
+      "kind": "theorem",
+      "module": "LSNoCommitment/Decentralization.lean"
+    },
+    {
+      "name": "LS.NoCommitment.dc_rate_le",
+      "kind": "theorem",
+      "module": "LSNoCommitment/Decentralization.lean"
+    },
+    {
+      "name": "LS.NoCommitment.dc_rate_lt",
+      "kind": "theorem",
+      "module": "LSNoCommitment/Decentralization.lean"
+    },
+    {
+      "name": "LS.NoCommitment.dc_two_state_kernel",
+      "kind": "theorem",
+      "module": "LSNoCommitment/Decentralization.lean"
+    },
+    {
+      "name": "LS.NoCommitment.dc_footnote_14",
+      "kind": "theorem",
+      "module": "LSNoCommitment/Decentralization.lean"
+    },
+    {
+      "name": "LS.NoCommitment.exercise_22_1_a",
+      "kind": "theorem",
+      "module": "LSNoCommitment/Exercises.lean"
+    },
+    {
+      "name": "LS.NoCommitment.exercise_22_1_a_unequal",
+      "kind": "theorem",
+      "module": "LSNoCommitment/Exercises.lean"
+    },
+    {
+      "name": "LS.NoCommitment.exercise_22_1_b",
+      "kind": "theorem",
+      "module": "LSNoCommitment/Exercises.lean"
+    },
+    {
+      "name": "LS.NoCommitment.exercise_22_1_ratio_strictAnti",
+      "kind": "theorem",
+      "module": "LSNoCommitment/Exercises.lean"
+    },
+    {
+      "name": "LS.NoCommitment.exercise_22_1_c",
+      "kind": "theorem",
+      "module": "LSNoCommitment/Exercises.lean"
+    },
+    {
+      "name": "LS.NoCommitment.exercise_22_2_autarky_unique",
+      "kind": "theorem",
+      "module": "LSNoCommitment/Exercises.lean"
+    },
+    {
+      "name": "LS.NoCommitment.dggSet",
+      "kind": "def",
+      "module": "LSNoCommitment/Exercises.lean"
+    },
+    {
+      "name": "LS.NoCommitment.dggT",
+      "kind": "def",
+      "module": "LSNoCommitment/Exercises.lean"
+    },
+    {
+      "name": "LS.NoCommitment.exercise_22_2_mono",
+      "kind": "theorem",
+      "module": "LSNoCommitment/Exercises.lean"
+    },
+    {
+      "name": "LS.NoCommitment.u223",
+      "kind": "def",
+      "module": "LSNoCommitment/Exercises.lean"
+    },
+    {
+      "name": "LS.NoCommitment.exercise_22_3_pc",
+      "kind": "theorem",
+      "module": "LSNoCommitment/Exercises.lean"
+    },
+    {
+      "name": "LS.NoCommitment.exercise_22_3_a",
+      "kind": "theorem",
+      "module": "LSNoCommitment/Exercises.lean"
+    },
+    {
+      "name": "LS.NoCommitment.exercise_22_3_b",
+      "kind": "theorem",
+      "module": "LSNoCommitment/Exercises.lean"
+    },
+    {
+      "name": "LS.NoCommitment.exercise_22_3_c_full",
+      "kind": "theorem",
+      "module": "LSNoCommitment/Exercises.lean"
+    },
+    {
+      "name": "LS.NoCommitment.exercise_22_3_c_autarky",
+      "kind": "theorem",
+      "module": "LSNoCommitment/Exercises.lean"
+    },
+    {
+      "name": "LS.NoCommitment.u224",
+      "kind": "def",
+      "module": "LSNoCommitment/Exercises.lean"
+    },
+    {
+      "name": "LS.NoCommitment.exercise_22_4_periodic",
+      "kind": "theorem",
+      "module": "LSNoCommitment/Exercises.lean"
+    },
+    {
+      "name": "LS.NoCommitment.exercise_22_4_a",
+      "kind": "theorem",
+      "module": "LSNoCommitment/Exercises.lean"
+    },
+    {
+      "name": "LS.NoCommitment.exercise_22_4_b",
+      "kind": "theorem",
+      "module": "LSNoCommitment/Exercises.lean"
+    },
+    {
+      "name": "LS.NoCommitment.exercise_22_4_c",
+      "kind": "theorem",
+      "module": "LSNoCommitment/Exercises.lean"
+    },
+    {
+      "name": "LS.NoCommitment.exercise_22_4_d",
+      "kind": "theorem",
+      "module": "LSNoCommitment/Exercises.lean"
+    },
+    {
+      "name": "LS.NoCommitment.exercise_22_4_d_even_false",
+      "kind": "theorem",
+      "module": "LSNoCommitment/Exercises.lean"
+    },
+    {
+      "name": "LS.NoCommitment.exercise_22_4_f",
+      "kind": "theorem",
+      "module": "LSNoCommitment/Exercises.lean"
+    },
+    {
+      "name": "LS.NoCommitment.exercise_22_4_f_iff",
+      "kind": "theorem",
+      "module": "LSNoCommitment/Exercises.lean"
+    },
+    {
+      "name": "LS.NoCommitment.exercise_22_4_g",
+      "kind": "theorem",
+      "module": "LSNoCommitment/Exercises.lean"
+    },
+    {
+      "name": "LS.NoCommitment.exercise_22_4_h",
+      "kind": "theorem",
+      "module": "LSNoCommitment/Exercises.lean"
+    },
+    {
+      "name": "LS.NoCommitment.exercise_22_5_a",
+      "kind": "theorem",
+      "module": "LSNoCommitment/Exercises.lean"
+    },
+    {
+      "name": "LS.NoCommitment.exercise_22_5_b",
+      "kind": "theorem",
+      "module": "LSNoCommitment/Exercises.lean"
+    },
+    {
+      "name": "LS.NoCommitment.exercise_22_5_c",
+      "kind": "theorem",
+      "module": "LSNoCommitment/Exercises.lean"
+    },
+    {
+      "name": "LS.NoCommitment.exercise_22_5_e",
+      "kind": "theorem",
+      "module": "LSNoCommitment/Exercises.lean"
+    },
+    {
+      "name": "LS.NoCommitment.exercise_22_5_i",
+      "kind": "theorem",
+      "module": "LSNoCommitment/Exercises.lean"
+    }
+  ],
+  "full_build": "passed",
+  "fresh_source_compilation": "passed",
+  "fresh_source_lint_options": [
+    "-Dlinter.mathlibStandardSet=true",
+    "-Dlinter.style.header=false"
+  ],
+  "axioms": {
+    "LS.NoCommitment.vaut": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.env_vaut_tsum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.env_vaut_recursion": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.env_mean_half": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.env_vaut_symm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.clampC": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.avgOp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.avgOp_apply": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.pathVal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.eq_22_4_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.eq_22_8_1a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.eq_22_8_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.pv_clampC_mem": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.pv_clampC_mono": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.pv_clampC_continuous": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.pv_avg_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.pv_iterate_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.pv_summable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.eq_22_8_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.pv_avg_monotone": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.pv_monotone": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.pv_avg_continuous": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.pv_continuous": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.soSet": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.eq_22_8_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.eq_22_8_9": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.pv_gap_clamp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.pv_hasDerivAt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.eq_22_8_8": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.pv_kink": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.eq_22_5_low": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.eq_22_5_high": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.pv_clampC_symm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.eq_22_9_1d": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.eq_22_6_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.cd_first_best_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.eq_22_6_2a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.eq_22_6_2b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.eq_22_6_3a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.eq_22_6_3b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.cpath": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.cd_path_monotone": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.cd_absorb": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.cd_not_absorbed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.histExt": [
+      "propext"
+    ],
+    "LS.NoCommitment.cd_absorb_prob": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.cd_absorb_tendsto": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.eq_22_6_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.cd_enter": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.cd_last_const": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.cd_autarky": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.pushK": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.cd_invariant_unique": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.twFeas": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.twObj": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.twSet": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.twT": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.eq_22_3_1f": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.bm_shift_set": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.bm_sSup_add": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.bm_shift_operator": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.eq_22_4_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.bm_antitone": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.bm_mono_Q": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.eq_22_7_w": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.eq_22_7_vmax": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.bm_linear_fixed_point": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.ginv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.eq_22_3_5a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.eq_22_3_5b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.eq_22_4_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.foc_ginv_strictAnti": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.foc_ginv_neg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.foc_region_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.foc_region_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.foc_region_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.eq_22_4_3_foc": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.foc_sufficiency": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.iv_deriv_lt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.eq_22_4_6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.eq_22_4_7": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.iv_xbar_gt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.eq_22_4_8": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.eq_22_4_4_upper": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.eq_22_4_4_lower": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.eq_22_4_9_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.eq_22_4_9_ge": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.eq_22_4_9_top": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.eq_22_4_9_bottom": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.iv_degenerate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.eq_22_9_1c": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.eq_22_9_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.eq_22_9_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.sy_reflect": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.eq_22_9_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.sy_eq_first": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.sy_eq_last": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.eq_22_9_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.sy_nondegenerate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.sy_degenerate_two": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.sy_flat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.eq_22_10_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.ts_sum_antitone": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.ts_welfare_strictAnti": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.eq_22_10_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.eq_22_10_6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.eq_22_10_7": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.ts_dP_dv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.ts_kink": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.ts_footnote_11": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.eq_22_11_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.eq_22_11_5b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.eq_22_11_5a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.th_frontier_low": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.th_frontier_high": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.dc_KL_budget_convex": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.eq_22_15_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.dc_max_ratio": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.dc_rate_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.dc_rate_lt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.dc_two_state_kernel": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.dc_footnote_14": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.exercise_22_1_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.exercise_22_1_a_unequal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.exercise_22_1_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.exercise_22_1_ratio_strictAnti": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.exercise_22_1_c": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.exercise_22_2_autarky_unique": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.dggSet": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.dggT": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.exercise_22_2_mono": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.u223": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.exercise_22_3_pc": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.exercise_22_3_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.exercise_22_3_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.exercise_22_3_c_full": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.exercise_22_3_c_autarky": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.u224": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.exercise_22_4_periodic": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.exercise_22_4_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.exercise_22_4_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.exercise_22_4_c": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.exercise_22_4_d": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.exercise_22_4_d_even_false": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.exercise_22_4_f": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.exercise_22_4_f_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.exercise_22_4_g": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.exercise_22_4_h": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.exercise_22_5_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.exercise_22_5_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.exercise_22_5_c": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.exercise_22_5_e": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.NoCommitment.exercise_22_5_i": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "source_sha256": {
+    "LSNoCommitment/Environment.lean": "9c076c0fe658281e64b08159351f1c2aa217406999c1b7bcab4407285498f943",
+    "LSNoCommitment/PathValue.lean": "e2a616db50491fe9e5b1e791f45d6d91f38062fccbbf3c27fb327a624b017d1d",
+    "LSNoCommitment/Distribution.lean": "a2ef60b9358bf7dbe0eba70a2d9a292c9b0a42fc34f3553079083ee51d215f1c",
+    "LSNoCommitment/Bellman.lean": "61a8427313c3900b975c3a83278ae77ee0a51b36bdb034168f660887ccac840b",
+    "LSNoCommitment/FOC.lean": "386a6751b8bb8a2a4803a188f0b60f4b2e27d766c3eb7cb4d527ea7cea135e21",
+    "LSNoCommitment/Intervals.lean": "13ef6718b26cc1215d01ea99a9c1812094412f5073688e24d9f195bb1e4e18e7",
+    "LSNoCommitment/Symmetry.lean": "ef87c6bf096840673d6930644d5d2c5b7c30b324c403e8432f05b3abd2537cc2",
+    "LSNoCommitment/TwoState.lean": "eedb7ebd0c88d9bb62f9ef18b0ba796529a945705b0907e277d2a10c0c7e8d8d",
+    "LSNoCommitment/ThreeState.lean": "3bc220f0dd10ada96438059b858577b1794661f1bb4d54e07598ba851222cf12",
+    "LSNoCommitment/Decentralization.lean": "3dfa6c5fb754144ba0c04d09bd68fe6b40807ebb4525c5b949c6a12b396038e7",
+    "LSNoCommitment/Exercises.lean": "8ab0aa83b9d6f5908aee20ac3bdbf9ad7477e8d562bfd26471f68ae96c443a58",
+    "LSNoCommitment.lean": "f3a630d444da24e471818e1140f074d9de90435b019fa55775724f2dca0b4ae2",
+    "lean-toolchain": "8733782dc070a99b312039cda424f601b80f3be6f6f512627da5ba25adc27632",
+    "lakefile.toml": "de0ba27eae98feec41cc8cb95dbd2d6eda661ba082d8d2450d6dcf4fb8352e55",
+    "lake-manifest.json": "a1fee5d11561854113dcced1d270e4ef00b6c54dcb12dedb74900d83360043af",
+    "proof-manifest.json": "0b3179abe6e2b42cda23a726955ce33b6f9df42cd4c3f8183f92872cf097a6d6",
+    "scripts/verify.py": "a70b1fa704dd590f937f8b37682afa88a9d85a9150065acb935c7d2c9589da3b",
+    "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+  },
+  "fresh_audit_sha256": "901d16f853f0e0b91720d58dcb6e968ac428103ec3631a35997b882b7e432448",
+  "lean_toolchain": "leanprover/lean4:v4.34.0",
+  "scope": "Ljungqvist and Sargent, Chapter 22: equilibrium without commitment: two-sided lack of commitment, the Thomas-Worrall conditional Pareto frontiers and the interval rule for consumption, the consumption distribution, Kocherlakota's frontier and its kinks, the two- and three-state examples, and the Kehoe-Levine and Alvarez-Jermann decentralisations.",
+  "source": "Lars Ljungqvist and Thomas J. Sargent, Recursive Macroeconomic Theory, 4th edition (MIT Press, 2018), Chapter 22"
+}
