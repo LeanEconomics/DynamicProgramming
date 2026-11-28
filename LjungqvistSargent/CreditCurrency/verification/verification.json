@@ -1,0 +1,2710 @@
+{
+  "checked_at_utc": "2026-11-28T12:39:46.148863+00:00",
+  "theorems": 211,
+  "module_theorems": {
+    "LSCreditCurrency/Basics.lean": 23,
+    "LSCreditCurrency/Household.lean": 19,
+    "LSCreditCurrency/CompleteMarkets.lean": 18,
+    "LSCreditCurrency/LoanMarkets.lean": 9,
+    "LSCreditCurrency/MonetaryEconomy.lean": 13,
+    "LSCreditCurrency/FriedmanRule.lean": 21,
+    "LSCreditCurrency/InflationaryFinance.lean": 31,
+    "LSCreditCurrency/TwoMoney.lean": 9,
+    "LSCreditCurrency/CommodityMoney.lean": 30,
+    "LSCreditCurrency/Exercises.lean": 38
+  },
+  "audited_declarations": 266,
+  "declarations": [
+    {
+      "name": "LS.CreditCurrency.Utility",
+      "kind": "structure",
+      "module": "LSCreditCurrency/Basics.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.Utility.mk",
+      "kind": "constructor",
+      "module": "LSCreditCurrency/Basics.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.Utility.u",
+      "kind": "projection",
+      "module": "LSCreditCurrency/Basics.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.Utility.du",
+      "kind": "projection",
+      "module": "LSCreditCurrency/Basics.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.Utility.hasDeriv",
+      "kind": "projection",
+      "module": "LSCreditCurrency/Basics.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.Utility.du_pos",
+      "kind": "projection",
+      "module": "LSCreditCurrency/Basics.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.Utility.du_anti",
+      "kind": "projection",
+      "module": "LSCreditCurrency/Basics.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.Utility.du_cont",
+      "kind": "projection",
+      "module": "LSCreditCurrency/Basics.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.Utility.inada",
+      "kind": "projection",
+      "module": "LSCreditCurrency/Basics.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.Utility.strictConcave",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/Basics.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.Utility.tangent",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/Basics.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.Utility.tangent_strict",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/Basics.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.Utility.u_lt",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/Basics.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.Utility.du_lt",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/Basics.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.Utility.du_le",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/Basics.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.Utility.du_lt_iff",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/Basics.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.Utility.du_inj",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/Basics.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.Utility.exists_du_gt",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/Basics.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.Utility.exists_root",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/Basics.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.Utility.root_unique",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/Basics.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.Utility.root_gt_half",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/Basics.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.Utility.root_eq_half",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/Basics.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.Utility.root_lt_half",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/Basics.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.Utility.root_anti",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/Basics.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.Utility.jensen_two",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/Basics.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.logUtility",
+      "kind": "def",
+      "module": "LSCreditCurrency/Basics.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.powerUtility",
+      "kind": "def",
+      "module": "LSCreditCurrency/Basics.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.per2",
+      "kind": "def",
+      "module": "LSCreditCurrency/Basics.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.per2_zero",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/Basics.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.per2_succ",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/Basics.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.per2_two_mul",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/Basics.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.per2_two_mul_add_one",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/Basics.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.yo",
+      "kind": "def",
+      "module": "LSCreditCurrency/Basics.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.ye",
+      "kind": "def",
+      "module": "LSCreditCurrency/Basics.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.yo_add_ye",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/Basics.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.hasSum_per2",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/Basics.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.hasSum_const",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/Basics.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.disc",
+      "kind": "def",
+      "module": "LSCreditCurrency/Household.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.Feasible",
+      "kind": "def",
+      "module": "LSCreditCurrency/Household.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.Optimal",
+      "kind": "def",
+      "module": "LSCreditCurrency/Household.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.disc_per2",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/Household.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.hasSum_disc_per2",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/Household.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.tvc_of_bounded",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/Household.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.hh_partial_bound",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/Household.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.hh_optimal_of_euler",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/Household.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.pertC",
+      "kind": "def",
+      "module": "LSCreditCurrency/Household.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.pertA",
+      "kind": "def",
+      "module": "LSCreditCurrency/Household.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.feasible_pert",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/Household.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.hasSum_disc_pert",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/Household.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.hh_perturb",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/Household.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.hasDerivAt_pert",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/Household.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.hh_euler_le_of_optimal",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/Household.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.hh_euler_eq_of_optimal",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/Household.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.NominalFeasible",
+      "kind": "def",
+      "module": "LSCreditCurrency/Household.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.NominalOptimal",
+      "kind": "def",
+      "module": "LSCreditCurrency/Household.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.nominal_iff_real",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/Household.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.nominalOptimal_iff",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/Household.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.Feasible2",
+      "kind": "def",
+      "module": "LSCreditCurrency/Household.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.Optimal2",
+      "kind": "def",
+      "module": "LSCreditCurrency/Household.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.feasible_of_feasible2",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/Household.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.feasible2_of_feasible",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/Household.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.optimal2_of_optimal",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/Household.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.optimal_of_optimal2",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/Household.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.feasible_of_feasible2_le",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/Household.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.optimal2_of_optimal_le",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/Household.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.ParetoFeasible",
+      "kind": "def",
+      "module": "LSCreditCurrency/CompleteMarkets.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.hasSum_disc_const",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/CompleteMarkets.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.eq_28_3_3_exists",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/CompleteMarkets.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.eq_28_3_3",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/CompleteMarkets.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.pareto_pointwise",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/CompleteMarkets.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.pareto_weighted_max",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/CompleteMarkets.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.pareto_weighted_strict",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/CompleteMarkets.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.pareto_optimal_const",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/CompleteMarkets.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.ADOptimal",
+      "kind": "def",
+      "module": "LSCreditCurrency/CompleteMarkets.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.ad_optimal_of_foc",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/CompleteMarkets.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.ad_strict",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/CompleteMarkets.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.eq_28_3_4",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/CompleteMarkets.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.ad_value_odd",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/CompleteMarkets.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.ad_value_even",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/CompleteMarkets.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.eq_28_3_5",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/CompleteMarkets.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.Definition1",
+      "kind": "def",
+      "module": "LSCreditCurrency/CompleteMarkets.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.definition_1_equilibrium",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/CompleteMarkets.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.ad_unique",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/CompleteMarkets.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.ad_pareto_optimal",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/CompleteMarkets.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.Definition2",
+      "kind": "def",
+      "module": "LSCreditCurrency/CompleteMarkets.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.ricardian_allocation",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/CompleteMarkets.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.ricardian_proposition",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/CompleteMarkets.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.gov_return_eq",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/LoanMarkets.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.gov_debt_identity",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/LoanMarkets.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.gov_pv_iff",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/LoanMarkets.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.gov_debt_eq_pv",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/LoanMarkets.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.LoanFeasible",
+      "kind": "def",
+      "module": "LSCreditCurrency/LoanMarkets.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.NoPonzi",
+      "kind": "def",
+      "module": "LSCreditCurrency/LoanMarkets.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.loan_partial",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/LoanMarkets.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.loan_to_ad",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/LoanMarkets.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.ad_to_loan",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/LoanMarkets.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.LoanOptimal",
+      "kind": "def",
+      "module": "LSCreditCurrency/LoanMarkets.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.loan_optimal_of_ad",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/LoanMarkets.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.ad_implementable",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/LoanMarkets.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.per2_optimal",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/MonetaryEconomy.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.eq_28_4_4",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/MonetaryEconomy.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.eq_28_4_5",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/MonetaryEconomy.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.Definition3",
+      "kind": "def",
+      "module": "LSCreditCurrency/MonetaryEconomy.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.real_income_zero",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/MonetaryEconomy.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.real_return_const",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/MonetaryEconomy.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.definition_3_equilibrium",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/MonetaryEconomy.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.definition_3_necessary",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/MonetaryEconomy.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.fig_28_4_1_slopes",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/MonetaryEconomy.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.periodic_dominated",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/MonetaryEconomy.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.monetary_not_pareto",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/MonetaryEconomy.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.eastEndowment",
+      "kind": "def",
+      "module": "LSCreditCurrency/MonetaryEconomy.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.westEndowment",
+      "kind": "def",
+      "module": "LSCreditCurrency/MonetaryEconomy.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.turnpike_endowment_east",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/MonetaryEconomy.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.turnpike_endowment_west",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/MonetaryEconomy.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.turnpike_never_meet_again",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/MonetaryEconomy.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.eq_28_6_1",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/FriedmanRule.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.eq_28_6_2_exists",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/FriedmanRule.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.friedman_p0",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/FriedmanRule.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.eq_28_6_3_iff",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/FriedmanRule.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.friedmanTransfer",
+      "kind": "def",
+      "module": "LSCreditCurrency/FriedmanRule.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.FriedmanEqm",
+      "kind": "def",
+      "module": "LSCreditCurrency/FriedmanRule.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.friedman_equilibrium",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/FriedmanRule.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.friedman_necessary",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/FriedmanRule.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.welfare_hasSum_odd",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/FriedmanRule.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.welfare_hasSum_even",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/FriedmanRule.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.welfare_deriv_odd",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/FriedmanRule.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.welfare_deriv_even",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/FriedmanRule.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.welfare_strictConcave_odd",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/FriedmanRule.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.welfare_strictConcave_even",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/FriedmanRule.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.welfare_odd_max",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/FriedmanRule.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.welfare_even_max_lt_half",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/FriedmanRule.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.welfare_even_decreasing",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/FriedmanRule.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.prefer_zero_inflation",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/FriedmanRule.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.welfare_veil",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/FriedmanRule.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.welfare_veil_max",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/FriedmanRule.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.friedman_rule",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/FriedmanRule.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.fig_28_6_1_inside",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/FriedmanRule.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.fig_28_6_1_friedman_optimal",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/FriedmanRule.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.eq_28_7_2",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/InflationaryFinance.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.Definition4",
+      "kind": "def",
+      "module": "LSCreditCurrency/InflationaryFinance.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.eq_28_7_5",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/InflationaryFinance.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.eq_28_7_6",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/InflationaryFinance.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.inflation_p0",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/InflationaryFinance.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.definition_4_equilibrium",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/InflationaryFinance.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.mtilde",
+      "kind": "def",
+      "module": "LSCreditCurrency/InflationaryFinance.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.mtilde_x_eq",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/InflationaryFinance.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.mtilde_x_eq'",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/InflationaryFinance.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.eq_28_7_7",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/InflationaryFinance.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.frac_lt",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/InflationaryFinance.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.money_demand_strictMono",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/InflationaryFinance.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.money_demand_const",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/InflationaryFinance.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.money_demand_strictAnti",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/InflationaryFinance.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.money_demand_slope_misprint",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/InflationaryFinance.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.fig_28_7_3_check",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/InflationaryFinance.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.revenue",
+      "kind": "def",
+      "module": "LSCreditCurrency/InflationaryFinance.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.mtilde_pos",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/InflationaryFinance.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.mtilde_lt_one",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/InflationaryFinance.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.revenue_unique",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/InflationaryFinance.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.revenue_root_log",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/InflationaryFinance.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.mtilde_continuousOn",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/InflationaryFinance.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.revenue_continuousOn",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/InflationaryFinance.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.revenue_tendsto_gt_one",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/InflationaryFinance.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.revenue_exists_gt_one",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/InflationaryFinance.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.revenue_tendsto_lt_one",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/InflationaryFinance.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.laffer_two_roots",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/InflationaryFinance.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.eq_28_7_8_of_root",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/InflationaryFinance.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.power_definition_4",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/InflationaryFinance.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.legal_mrs_odd",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/InflationaryFinance.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.legal_mrs_even",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/InflationaryFinance.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.legalUo",
+      "kind": "def",
+      "module": "LSCreditCurrency/InflationaryFinance.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.legalUe",
+      "kind": "def",
+      "module": "LSCreditCurrency/InflationaryFinance.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.legal_pareto_improvement",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/InflationaryFinance.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.legal_scheme_return",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/InflationaryFinance.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.legal_budget_line_misprint",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/InflationaryFinance.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.eq_28_9_2",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/TwoMoney.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.TwoFeasible",
+      "kind": "def",
+      "module": "LSCreditCurrency/TwoMoney.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.TwoOptimal",
+      "kind": "def",
+      "module": "LSCreditCurrency/TwoMoney.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.twoFeasible_iff",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/TwoMoney.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.twoOptimal_iff",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/TwoMoney.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.feasible2_of_agg",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/TwoMoney.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.eq_28_9_3",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/TwoMoney.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.Definition5",
+      "kind": "def",
+      "module": "LSCreditCurrency/TwoMoney.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.moneySupply",
+      "kind": "def",
+      "module": "LSCreditCurrency/TwoMoney.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.moneySupply_budget",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/TwoMoney.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.world_money",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/TwoMoney.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.definition_5_equilibrium",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/TwoMoney.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.exchange_rate_indeterminacy",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/TwoMoney.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.Utility.exists_du_eq",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/CommodityMoney.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.Utility.duInv",
+      "kind": "def",
+      "module": "LSCreditCurrency/CommodityMoney.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.Utility.duInv_spec",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/CommodityMoney.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.Utility.duInv_du",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/CommodityMoney.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.Utility.duInv_continuousAt",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/CommodityMoney.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.Utility.chi",
+      "kind": "def",
+      "module": "LSCreditCurrency/CommodityMoney.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.Utility.chi_spec",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/CommodityMoney.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.Utility.chi_zero",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/CommodityMoney.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.Utility.chi_euler",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/CommodityMoney.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.Utility.chi_succ_lt",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/CommodityMoney.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.Utility.chi_anti",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/CommodityMoney.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.Utility.chi_lt",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/CommodityMoney.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.Utility.chi_continuousOn",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/CommodityMoney.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.eq_28_10_1",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/CommodityMoney.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.commodity_odd_optimal",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/CommodityMoney.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.Definition6",
+      "kind": "def",
+      "module": "LSCreditCurrency/CommodityMoney.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.sum_ye_even",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/CommodityMoney.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.sum_ye",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/CommodityMoney.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.eq_28_10_2",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/CommodityMoney.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.eq_28_10_3",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/CommodityMoney.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.fn_8_zero_holdings_even",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/CommodityMoney.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.commodity_case1",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/CommodityMoney.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.runSum",
+      "kind": "def",
+      "module": "LSCreditCurrency/CommodityMoney.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.runSum_root",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/CommodityMoney.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.runSum_succ",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/CommodityMoney.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.pair_gt",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/CommodityMoney.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.gluedC",
+      "kind": "def",
+      "module": "LSCreditCurrency/CommodityMoney.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.gluedA",
+      "kind": "def",
+      "module": "LSCreditCurrency/CommodityMoney.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.glued_holdings_nonneg",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/CommodityMoney.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.glued_optimal",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/CommodityMoney.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.gluedA_horizon",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/CommodityMoney.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.commodity_case2",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/CommodityMoney.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.even_optimal_exists",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/CommodityMoney.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.definition_6_exists",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/CommodityMoney.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.fiat_virtue",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/CommodityMoney.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.commodity_case1_exports",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/CommodityMoney.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.upd_optimal",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/Exercises.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.hh_budget_binds",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/Exercises.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.feasible2_of_agg'",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/Exercises.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.yo3",
+      "kind": "def",
+      "module": "LSCreditCurrency/Exercises.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.ye3",
+      "kind": "def",
+      "module": "LSCreditCurrency/Exercises.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.hasSum_ye3",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/Exercises.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.hasSum_yo3",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/Exercises.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.exercise_28_1",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/Exercises.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.LoanEquilibrium",
+      "kind": "def",
+      "module": "LSCreditCurrency/Exercises.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.exercise_28_2_b",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/Exercises.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.exercise_28_2_c",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/Exercises.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.StockFeasible",
+      "kind": "def",
+      "module": "LSCreditCurrency/Exercises.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.StockOptimal",
+      "kind": "def",
+      "module": "LSCreditCurrency/Exercises.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.stock_to_ad",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/Exercises.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.exercise_28_3_b",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/Exercises.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.exercise_28_4",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/Exercises.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.exercise_28_5",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/Exercises.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.exercise_28_6",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/Exercises.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.exercise_28_6_alpha_one",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/Exercises.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.split_optimal2",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/Exercises.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.unused_optimal2",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/Exercises.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.log_root",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/Exercises.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.log_pair_lt",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/Exercises.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.exercise_28_7_a",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/Exercises.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.exercise_28_7_b",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/Exercises.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.exercise_28_7_b_dominates",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/Exercises.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.exercise_28_7_c",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/Exercises.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.exercise_28_8",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/Exercises.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.exercise_28_8_iff",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/Exercises.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.exercise_28_8_price_mono",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/Exercises.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.exercise_28_9_b",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/Exercises.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.exercise_28_9_c",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/Exercises.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.exercise_28_9_c_price",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/Exercises.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.exercise_28_9_c_printed",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/Exercises.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.exercise_28_9_ef_eqm",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/Exercises.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.exercise_28_9_f",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/Exercises.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.exercise_28_9_e",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/Exercises.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.exercise_28_9_e_printed",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/Exercises.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.inside_odd_single",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/Exercises.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.inside_even_single",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/Exercises.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.exercise_28_10",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/Exercises.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.exercise_28_11",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/Exercises.lean"
+    },
+    {
+      "name": "LS.CreditCurrency.exercise_28_11_quantity_theory_fails",
+      "kind": "theorem",
+      "module": "LSCreditCurrency/Exercises.lean"
+    }
+  ],
+  "full_build": "passed",
+  "fresh_source_compilation": "passed",
+  "fresh_source_lint_options": [
+    "-Dlinter.mathlibStandardSet=true",
+    "-Dlinter.style.header=false"
+  ],
+  "axioms": {
+    "LS.CreditCurrency.Utility": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.Utility.mk": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.Utility.u": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.Utility.du": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.Utility.hasDeriv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.Utility.du_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.Utility.du_anti": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.Utility.du_cont": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.Utility.inada": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.Utility.strictConcave": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.Utility.tangent": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.Utility.tangent_strict": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.Utility.u_lt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.Utility.du_lt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.Utility.du_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.Utility.du_lt_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.Utility.du_inj": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.Utility.exists_du_gt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.Utility.exists_root": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.Utility.root_unique": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.Utility.root_gt_half": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.Utility.root_eq_half": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.Utility.root_lt_half": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.Utility.root_anti": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.Utility.jensen_two": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.logUtility": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.powerUtility": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.per2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.per2_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.per2_succ": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.per2_two_mul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.per2_two_mul_add_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.yo": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.ye": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.yo_add_ye": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.hasSum_per2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.hasSum_const": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.disc": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.Feasible": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.Optimal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.disc_per2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.hasSum_disc_per2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.tvc_of_bounded": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.hh_partial_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.hh_optimal_of_euler": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.pertC": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.pertA": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.feasible_pert": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.hasSum_disc_pert": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.hh_perturb": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.hasDerivAt_pert": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.hh_euler_le_of_optimal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.hh_euler_eq_of_optimal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.NominalFeasible": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.NominalOptimal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.nominal_iff_real": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.nominalOptimal_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.Feasible2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.Optimal2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.feasible_of_feasible2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.feasible2_of_feasible": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.optimal2_of_optimal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.optimal_of_optimal2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.feasible_of_feasible2_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.optimal2_of_optimal_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.ParetoFeasible": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.hasSum_disc_const": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.eq_28_3_3_exists": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.eq_28_3_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.pareto_pointwise": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.pareto_weighted_max": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.pareto_weighted_strict": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.pareto_optimal_const": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.ADOptimal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.ad_optimal_of_foc": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.ad_strict": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.eq_28_3_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.ad_value_odd": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.ad_value_even": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.eq_28_3_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.Definition1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.definition_1_equilibrium": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.ad_unique": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.ad_pareto_optimal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.Definition2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.ricardian_allocation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.ricardian_proposition": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.gov_return_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.gov_debt_identity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.gov_pv_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.gov_debt_eq_pv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.LoanFeasible": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.NoPonzi": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.loan_partial": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.loan_to_ad": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.ad_to_loan": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.LoanOptimal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.loan_optimal_of_ad": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.ad_implementable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.per2_optimal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.eq_28_4_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.eq_28_4_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.Definition3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.real_income_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.real_return_const": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.definition_3_equilibrium": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.definition_3_necessary": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.fig_28_4_1_slopes": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.periodic_dominated": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.monetary_not_pareto": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.eastEndowment": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.westEndowment": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.turnpike_endowment_east": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.turnpike_endowment_west": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.turnpike_never_meet_again": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.eq_28_6_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.eq_28_6_2_exists": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.friedman_p0": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.eq_28_6_3_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.friedmanTransfer": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.FriedmanEqm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.friedman_equilibrium": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.friedman_necessary": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.welfare_hasSum_odd": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.welfare_hasSum_even": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.welfare_deriv_odd": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.welfare_deriv_even": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.welfare_strictConcave_odd": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.welfare_strictConcave_even": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.welfare_odd_max": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.welfare_even_max_lt_half": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.welfare_even_decreasing": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.prefer_zero_inflation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.welfare_veil": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.welfare_veil_max": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.friedman_rule": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.fig_28_6_1_inside": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.fig_28_6_1_friedman_optimal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.eq_28_7_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.Definition4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.eq_28_7_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.eq_28_7_6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.inflation_p0": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.definition_4_equilibrium": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.mtilde": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.mtilde_x_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.mtilde_x_eq'": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.eq_28_7_7": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.frac_lt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.money_demand_strictMono": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.money_demand_const": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.money_demand_strictAnti": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.money_demand_slope_misprint": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.fig_28_7_3_check": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.revenue": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.mtilde_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.mtilde_lt_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.revenue_unique": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.revenue_root_log": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.mtilde_continuousOn": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.revenue_continuousOn": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.revenue_tendsto_gt_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.revenue_exists_gt_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.revenue_tendsto_lt_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.laffer_two_roots": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.eq_28_7_8_of_root": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.power_definition_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.legal_mrs_odd": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.legal_mrs_even": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.legalUo": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.legalUe": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.legal_pareto_improvement": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.legal_scheme_return": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.legal_budget_line_misprint": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.eq_28_9_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.TwoFeasible": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.TwoOptimal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.twoFeasible_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.twoOptimal_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.feasible2_of_agg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.eq_28_9_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.Definition5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.moneySupply": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.moneySupply_budget": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.world_money": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.definition_5_equilibrium": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.exchange_rate_indeterminacy": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.Utility.exists_du_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.Utility.duInv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.Utility.duInv_spec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.Utility.duInv_du": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.Utility.duInv_continuousAt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.Utility.chi": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.Utility.chi_spec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.Utility.chi_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.Utility.chi_euler": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.Utility.chi_succ_lt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.Utility.chi_anti": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.Utility.chi_lt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.Utility.chi_continuousOn": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.eq_28_10_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.commodity_odd_optimal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.Definition6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.sum_ye_even": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.sum_ye": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.eq_28_10_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.eq_28_10_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.fn_8_zero_holdings_even": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.commodity_case1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.runSum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.runSum_root": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.runSum_succ": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.pair_gt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.gluedC": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.gluedA": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.glued_holdings_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.glued_optimal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.gluedA_horizon": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.commodity_case2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.even_optimal_exists": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.definition_6_exists": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.fiat_virtue": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.commodity_case1_exports": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.upd_optimal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.hh_budget_binds": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.feasible2_of_agg'": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.yo3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.ye3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.hasSum_ye3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.hasSum_yo3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.exercise_28_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.LoanEquilibrium": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.exercise_28_2_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.exercise_28_2_c": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.StockFeasible": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.StockOptimal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.stock_to_ad": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.exercise_28_3_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.exercise_28_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.exercise_28_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.exercise_28_6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.exercise_28_6_alpha_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.split_optimal2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.unused_optimal2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.log_root": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.log_pair_lt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.exercise_28_7_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.exercise_28_7_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.exercise_28_7_b_dominates": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.exercise_28_7_c": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.exercise_28_8": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.exercise_28_8_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.exercise_28_8_price_mono": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.exercise_28_9_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.exercise_28_9_c": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.exercise_28_9_c_price": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.exercise_28_9_c_printed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.exercise_28_9_ef_eqm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.exercise_28_9_f": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.exercise_28_9_e": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.exercise_28_9_e_printed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.inside_odd_single": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.inside_even_single": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.exercise_28_10": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.exercise_28_11": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.CreditCurrency.exercise_28_11_quantity_theory_fails": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "source_sha256": {
+    "LSCreditCurrency/Basics.lean": "1f953d55216d64b61612b97cf8e15671d7bc5b29d9119e37bf763f3195e63dbf",
+    "LSCreditCurrency/Household.lean": "984d95b5902afd3b5ed1393a70deb862059f27064c4178eb2ba158ca921ccc5e",
+    "LSCreditCurrency/CompleteMarkets.lean": "fed7600e39fb69f758c4dd20c6538b600406779c0bbc40d05949d45a5ec9579a",
+    "LSCreditCurrency/LoanMarkets.lean": "8b80aa2819e0a922a12da4651b5f441a6e8e478af1f90451442e6927e325e904",
+    "LSCreditCurrency/MonetaryEconomy.lean": "b61ccfb2510199859769755c5d92d42ae655a558014f74d02cfed8f42edebb2a",
+    "LSCreditCurrency/FriedmanRule.lean": "ea544d173e1026468c5f33001aa382f93f46e042a78d0f7ddaceb26382755961",
+    "LSCreditCurrency/InflationaryFinance.lean": "55764bb7476f39665ed9912e6759971c8a71406276d98281841150828a1560d9",
+    "LSCreditCurrency/TwoMoney.lean": "7059a5061c56b4f1a90be1520946d79941bd526c0002b7a37ff8580e805ed383",
+    "LSCreditCurrency/CommodityMoney.lean": "764d0ad7f57647cb1786d7099582b1ec4c8602c86fcad012a1d7903febf55100",
+    "LSCreditCurrency/Exercises.lean": "5550afe120977caeab11f09547126c47c013d78a5463d7c53c4706c3347bc7e9",
+    "LSCreditCurrency.lean": "0764467326b19d1e270ff376d437de24434262a0c818a6c4c930294e2e528ac6",
+    "lean-toolchain": "8733782dc070a99b312039cda424f601b80f3be6f6f512627da5ba25adc27632",
+    "lakefile.toml": "28aaf63e08d674e07c105e4b758e7fd9f75f0cf1ba68d709573d508014a589c9",
+    "lake-manifest.json": "16c56dd31331e37cac6071526693cddce7b5288510e2faae0643dc069e1196c6",
+    "proof-manifest.json": "057fc0775ae39701e0582da453d03fe3123ed62852d490dbd3ac9f2aa53e40c5",
+    "scripts/verify.py": "a70b1fa704dd590f937f8b37682afa88a9d85a9150065acb935c7d2c9589da3b",
+    "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+  },
+  "fresh_audit_sha256": "7d65e02d00c1208bfbc1656ed7a3ba08eaac1106881ffe0d7f1f64ff8e7d49da",
+  "lean_toolchain": "leanprover/lean4:v4.34.0",
+  "scope": "Ljungqvist and Sargent, Chapter 28: credit and currency: Townsend's turnpike, complete markets and the Ricardian proposition, fiat money with long-lived agents, the Friedman rule, inflationary finance and legal restrictions, two monies and exchange-rate indeterminacy, commodity money, and Exercises 28.1-28.11.",
+  "source": "Lars Ljungqvist and Thomas J. Sargent, Recursive Macroeconomic Theory, 4th edition (MIT Press, 2018), Chapter 28"
+}
