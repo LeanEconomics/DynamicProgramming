@@ -1,0 +1,2518 @@
+{
+  "checked_at_utc": "2026-11-28T13:43:50.447788+00:00",
+  "theorems": 222,
+  "module_theorems": {
+    "LSSearchMatchingLotteries/MarkovChain.lean": 11,
+    "LSSearchMatchingLotteries/Island.lean": 15,
+    "LSSearchMatchingLotteries/IslandErgodic.lean": 13,
+    "LSSearchMatchingLotteries/Matching.lean": 28,
+    "LSSearchMatchingLotteries/Heterogeneous.lean": 19,
+    "LSSearchMatchingLotteries/SeparateMarkets.lean": 14,
+    "LSSearchMatchingLotteries/Lotteries.lean": 14,
+    "LSSearchMatchingLotteries/FirmLotteries.lean": 9,
+    "LSSearchMatchingLotteries/LayoffLottery.lean": 19,
+    "LSSearchMatchingLotteries/LayoffIsland.lean": 9,
+    "LSSearchMatchingLotteries/LayoffMatching.lean": 10,
+    "LSSearchMatchingLotteries/KiyotakiWright.lean": 18,
+    "LSSearchMatchingLotteries/Exercises.lean": 16,
+    "LSSearchMatchingLotteries/Exercises2.lean": 27
+  },
+  "audited_declarations": 246,
+  "declarations": [
+    {
+      "name": "LS.SearchMatchingLotteries.McStochastic",
+      "kind": "def",
+      "module": "LSSearchMatchingLotteries/MarkovChain.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.mcPush",
+      "kind": "def",
+      "module": "LSSearchMatchingLotteries/MarkovChain.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.McStationary",
+      "kind": "def",
+      "module": "LSSearchMatchingLotteries/MarkovChain.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.mcSq",
+      "kind": "def",
+      "module": "LSSearchMatchingLotteries/MarkovChain.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.mc_push_sub",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/MarkovChain.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.mc_push_sum",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/MarkovChain.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.mc_push_prob",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/MarkovChain.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.mc_push_sq",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/MarkovChain.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.mc_sq_stochastic",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/MarkovChain.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.mc_l1_contract",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/MarkovChain.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.mc_doeblin_unique",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/MarkovChain.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.mc_doeblin_exists",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/MarkovChain.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.mc_doeblin_existsUnique",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/MarkovChain.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.mc_stationary_sq",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/MarkovChain.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.mc_twoStep_existsUnique",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/MarkovChain.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.islandT",
+      "kind": "def",
+      "module": "LSSearchMatchingLotteries/Island.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.island_monotone",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/Island.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.island_contracting",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/Island.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.eq_29_2_3",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/Island.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.island_fixedPoint_mem",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/Island.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.island_le_of_le",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/Island.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.island_abel",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/Island.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.island_fosd",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/Island.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.IslandPersistent",
+      "kind": "def",
+      "module": "LSSearchMatchingLotteries/Island.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.island_persistent_mono",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/Island.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.island_mono_theta",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/Island.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.island_antitone_x",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/Island.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.island_case_i",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/Island.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.island_case_ii",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/Island.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.island_thresholds",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/Island.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.eq_29_7_20",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/Island.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.island_antitone_tau",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/Island.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.islandNext",
+      "kind": "def",
+      "module": "LSSearchMatchingLotteries/IslandErgodic.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.island_case_1",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/IslandErgodic.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.island_case_2",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/IslandErgodic.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.island_case_3",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/IslandErgodic.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.island_next_mem",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/IslandErgodic.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.island_next_low",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/IslandErgodic.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.island_next_high",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/IslandErgodic.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.islandX",
+      "kind": "def",
+      "module": "LSSearchMatchingLotteries/IslandErgodic.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.island_X_invariant",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/IslandErgodic.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.island_xp0_mem",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/IslandErgodic.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.islandGamma",
+      "kind": "def",
+      "module": "LSSearchMatchingLotteries/IslandErgodic.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.island_gamma_stochastic",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/IslandErgodic.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.island_gamma_doeblin",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/IslandErgodic.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.island_stationary_unique",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/IslandErgodic.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.island_no_realloc_fixed",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/IslandErgodic.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.island_no_realloc_nonunique",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/IslandErgodic.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.cdM",
+      "kind": "def",
+      "module": "LSSearchMatchingLotteries/Matching.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.cdq",
+      "kind": "def",
+      "module": "LSSearchMatchingLotteries/Matching.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.eq_29_3_1",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/Matching.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.eq_29_3_2",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/Matching.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.eq_29_3_5",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/Matching.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.eq_29_3_6",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/Matching.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.nash_le",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/Matching.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.nash_eq_iff",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/Matching.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.eq_29_3_10",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/Matching.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.eq_29_3_11",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/Matching.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.eq_29_3_12",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/Matching.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.eq_29_3_13",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/Matching.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.eq_29_3_14",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/Matching.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.mp_cd_rhs",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/Matching.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.mp_cd_strictMono",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/Matching.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.mp_cd_existsUnique",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/Matching.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.mp_rhs_strictMono_phi",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/Matching.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.mp_theta_anti_phi",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/Matching.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.mp_theta_mono_y",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/Matching.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.eq_29_3_17",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/Matching.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.eq_29_3_18",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/Matching.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.eq_29_3_19",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/Matching.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.mp_hosios",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/Matching.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.mp_hosios_cd",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/Matching.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.mp_slope_indiff",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/Matching.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.mp_slope_eq",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/Matching.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.eq_29_3_20",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/Matching.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.mp_tangency_hosios",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/Matching.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.eq_29_3_21",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/Matching.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.mp_wtilde",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/Matching.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.het_update_deriv",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/Heterogeneous.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.eq_29_4_5",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/Heterogeneous.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.het_annuity",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/Heterogeneous.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.eq_29_4_6",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/Heterogeneous.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.eq_29_4_7",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/Heterogeneous.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.eq_29_4_8",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/Heterogeneous.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.eq_29_4_9",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/Heterogeneous.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.eq_29_4_11",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/Heterogeneous.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.eq_29_4_12",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/Heterogeneous.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.eq_29_4_13",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/Heterogeneous.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.eq_29_4_14",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/Heterogeneous.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.het_mix_iff",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/Heterogeneous.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.het_mix_compressed",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/Heterogeneous.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.eq_29_4_15",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/Heterogeneous.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.eq_29_4_16",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/Heterogeneous.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.het_total_iff",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/Heterogeneous.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.het_tension",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/Heterogeneous.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.footnote_29_1",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/Heterogeneous.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.footnote_29_2",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/Heterogeneous.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.eq_29_4_18",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/SeparateMarkets.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.eq_29_4_19",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/SeparateMarkets.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.eq_29_4_20",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/SeparateMarkets.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.sep_u_deriv",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/SeparateMarkets.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.eq_29_4_21",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/SeparateMarkets.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.het_separate_hosios",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/SeparateMarkets.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.sep_wage_diff",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/SeparateMarkets.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.eq_29_4_22",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/SeparateMarkets.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.moen_pv",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/SeparateMarkets.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.moen_foc",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/SeparateMarkets.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.eq_29_4_23",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/SeparateMarkets.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.moen_theta_q",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/SeparateMarkets.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.moen_rhs_strictAnti",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/SeparateMarkets.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.moen_unique",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/SeparateMarkets.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.lot_supergrad",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/Lotteries.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.lot_supergrad_le",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/Lotteries.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.lot_strictMono",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/Lotteries.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.lot_objective_equal",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/Lotteries.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.lot_foc_equal",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/Lotteries.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.eq_29_5_2",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/Lotteries.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.lot_h_supergrad",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/Lotteries.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.lot_case_1",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/Lotteries.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.lot_case_3",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/Lotteries.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.lot_case_2",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/Lotteries.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.lot_case_2_example",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/Lotteries.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.lot_g_slope",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/Lotteries.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.lotF",
+      "kind": "def",
+      "module": "LSSearchMatchingLotteries/Lotteries.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.lot_g_concave",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/Lotteries.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.lot_F_eq_min",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/Lotteries.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.lotH",
+      "kind": "def",
+      "module": "LSSearchMatchingLotteries/FirmLotteries.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.lot_H_supergrad",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/FirmLotteries.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.lot_H_supergrad_lt",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/FirmLotteries.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.lot_g_ratio",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/FirmLotteries.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.lot_F_concave",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/FirmLotteries.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.lot_F_max",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/FirmLotteries.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.lot_reject_N0",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/FirmLotteries.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.lot_reject_N1",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/FirmLotteries.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.lot_A0_full",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/FirmLotteries.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.LotWage",
+      "kind": "def",
+      "module": "LSSearchMatchingLotteries/FirmLotteries.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.lot_interior_eq",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/FirmLotteries.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.eq_29_7_1",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/LayoffLottery.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.lay_reservation",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/LayoffLottery.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.eq_29_7_2",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/LayoffLottery.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.eq_29_7_3",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/LayoffLottery.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.eq_29_7_5",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/LayoffLottery.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.eq_29_7_4",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/LayoffLottery.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.eq_29_7_6",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/LayoffLottery.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.eq_29_7_7",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/LayoffLottery.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.eq_29_7_8",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/LayoffLottery.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.eq_29_7_9",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/LayoffLottery.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.eq_29_7_12",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/LayoffLottery.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.eq_29_7_11",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/LayoffLottery.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.layPbar",
+      "kind": "def",
+      "module": "LSSearchMatchingLotteries/LayoffLottery.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.layW",
+      "kind": "def",
+      "module": "LSSearchMatchingLotteries/LayoffLottery.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.layN",
+      "kind": "def",
+      "module": "LSSearchMatchingLotteries/LayoffLottery.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.eq_29_7_13",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/LayoffLottery.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.eq_29_7_14",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/LayoffLottery.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.eq_29_7_15",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/LayoffLottery.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.lay_uniform_verify",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/LayoffLottery.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.lay_N_eq",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/LayoffLottery.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.lay_N_deriv",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/LayoffLottery.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.lay_N_deriv_zero",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/LayoffLottery.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.layIslandT",
+      "kind": "def",
+      "module": "LSSearchMatchingLotteries/LayoffIsland.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.layIsland_monotone",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/LayoffIsland.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.layIsland_contracting",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/LayoffIsland.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.eq_29_7_16",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/LayoffIsland.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.eq_29_7_17",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/LayoffIsland.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.eq_29_7_18",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/LayoffIsland.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.lay_island_T0",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/LayoffIsland.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.eq_29_7_19",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/LayoffIsland.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.eq_29_7_19_strict",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/LayoffIsland.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.lay_island_pbar_anti",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/LayoffIsland.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.eq_29_7_22",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/LayoffMatching.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.eq_29_7_25",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/LayoffMatching.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.eq_29_7_26",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/LayoffMatching.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.eq_29_7_27",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/LayoffMatching.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.eq_29_7_29",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/LayoffMatching.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.eq_29_7_32",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/LayoffMatching.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.mp_two_tier",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/LayoffMatching.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.mp_pv_worker",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/LayoffMatching.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.mp_separation_shares",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/LayoffMatching.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.mp_pv_firm",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/LayoffMatching.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.eq_29_8_1",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/KiyotakiWright.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.kw_max_linear",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/KiyotakiWright.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.kw_argmax",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/KiyotakiWright.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.kw_sign",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/KiyotakiWright.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.kw_br",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/KiyotakiWright.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.kw_three_equilibria",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/KiyotakiWright.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.eq_29_8_4_5",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/KiyotakiWright.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.kw_mixed",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/KiyotakiWright.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.kw_pure",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/KiyotakiWright.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.kwW",
+      "kind": "def",
+      "module": "LSSearchMatchingLotteries/KiyotakiWright.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.eq_29_8_6",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/KiyotakiWright.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.eq_29_8_7",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/KiyotakiWright.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.eq_29_8_8",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/KiyotakiWright.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.kw_W_zero",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/KiyotakiWright.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.kw_W_sub",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/KiyotakiWright.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.kw_welfare_iff",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/KiyotakiWright.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.kw_optimal_money",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/KiyotakiWright.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.kw_Mstar_anti",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/KiyotakiWright.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.kw_Mstar_tendsto",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/KiyotakiWright.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.exercise_29_1_a",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/Exercises.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.ex291pi",
+      "kind": "def",
+      "module": "LSSearchMatchingLotteries/Exercises.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.ex291Gamma",
+      "kind": "def",
+      "module": "LSSearchMatchingLotteries/Exercises.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.exercise_29_1_b",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/Exercises.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.exercise_29_1_c",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/Exercises.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.exercise_29_1_d_eq2",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/Exercises.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.exercise_29_1_d_cond",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/Exercises.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.exercise_29_1_d_exists",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/Exercises.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.exercise_29_1_e",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/Exercises.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.exercise_29_2_a",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/Exercises.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.exercise_29_2_b",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/Exercises.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.exercise_29_2_c",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/Exercises.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.ex292e",
+      "kind": "def",
+      "module": "LSSearchMatchingLotteries/Exercises.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.exercise_29_2_d",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/Exercises.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.exercise_29_2_e",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/Exercises.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.exercise_29_3_b_Q",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/Exercises.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.exercise_29_3_b",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/Exercises.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.exercise_29_4_a",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/Exercises.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.exercise_29_4_c",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/Exercises.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.exercise_29_5_a_surplus",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/Exercises2.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.exercise_29_5_a_reservation",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/Exercises2.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.exercise_29_5_a_U",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/Exercises2.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.exercise_29_5_a_unique",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/Exercises2.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.exercise_29_5_a_u",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/Exercises2.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.exercise_29_6_a_exists",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/Exercises2.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.exercise_29_6_a_mono",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/Exercises2.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.ex297e",
+      "kind": "def",
+      "module": "LSSearchMatchingLotteries/Exercises2.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.exercise_29_7_a",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/Exercises2.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.exercise_29_7_c",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/Exercises2.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.exercise_29_7_b",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/Exercises2.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.exercise_29_7_d",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/Exercises2.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.exercise_29_7_e",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/Exercises2.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.exercise_29_8_ab",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/Exercises2.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.exercise_29_8_c",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/Exercises2.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.exercise_29_8_d",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/Exercises2.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.exercise_29_8_e",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/Exercises2.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.exercise_29_9_a",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/Exercises2.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.exercise_29_9_bc",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/Exercises2.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.exercise_29_9_d",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/Exercises2.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.exercise_29_10_v_mono",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/Exercises2.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.exercise_29_10_a",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/Exercises2.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.exercise_29_10_b",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/Exercises2.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.exercise_29_11_a",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/Exercises2.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.exercise_29_11_b",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/Exercises2.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.ex2911u",
+      "kind": "def",
+      "module": "LSSearchMatchingLotteries/Exercises2.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.exercise_29_11_c",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/Exercises2.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.exercise_29_11_d",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/Exercises2.lean"
+    },
+    {
+      "name": "LS.SearchMatchingLotteries.exercise_29_11_duration",
+      "kind": "theorem",
+      "module": "LSSearchMatchingLotteries/Exercises2.lean"
+    }
+  ],
+  "full_build": "passed",
+  "fresh_source_compilation": "passed",
+  "fresh_source_lint_options": [
+    "-Dlinter.mathlibStandardSet=true",
+    "-Dlinter.style.header=false"
+  ],
+  "axioms": {
+    "LS.SearchMatchingLotteries.McStochastic": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.mcPush": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.McStationary": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.mcSq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.mc_push_sub": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.mc_push_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.mc_push_prob": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.mc_push_sq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.mc_sq_stochastic": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.mc_l1_contract": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.mc_doeblin_unique": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.mc_doeblin_exists": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.mc_doeblin_existsUnique": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.mc_stationary_sq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.mc_twoStep_existsUnique": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.islandT": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.island_monotone": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.island_contracting": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.eq_29_2_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.island_fixedPoint_mem": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.island_le_of_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.island_abel": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.island_fosd": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.IslandPersistent": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.island_persistent_mono": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.island_mono_theta": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.island_antitone_x": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.island_case_i": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.island_case_ii": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.island_thresholds": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.eq_29_7_20": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.island_antitone_tau": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.islandNext": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.island_case_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.island_case_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.island_case_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.island_next_mem": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.island_next_low": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.island_next_high": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.islandX": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.island_X_invariant": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.island_xp0_mem": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.islandGamma": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.island_gamma_stochastic": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.island_gamma_doeblin": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.island_stationary_unique": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.island_no_realloc_fixed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.island_no_realloc_nonunique": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.cdM": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.cdq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.eq_29_3_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.eq_29_3_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.eq_29_3_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.eq_29_3_6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.nash_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.nash_eq_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.eq_29_3_10": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.eq_29_3_11": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.eq_29_3_12": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.eq_29_3_13": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.eq_29_3_14": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.mp_cd_rhs": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.mp_cd_strictMono": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.mp_cd_existsUnique": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.mp_rhs_strictMono_phi": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.mp_theta_anti_phi": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.mp_theta_mono_y": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.eq_29_3_17": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.eq_29_3_18": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.eq_29_3_19": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.mp_hosios": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.mp_hosios_cd": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.mp_slope_indiff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.mp_slope_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.eq_29_3_20": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.mp_tangency_hosios": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.eq_29_3_21": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.mp_wtilde": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.het_update_deriv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.eq_29_4_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.het_annuity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.eq_29_4_6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.eq_29_4_7": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.eq_29_4_8": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.eq_29_4_9": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.eq_29_4_11": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.eq_29_4_12": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.eq_29_4_13": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.eq_29_4_14": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.het_mix_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.het_mix_compressed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.eq_29_4_15": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.eq_29_4_16": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.het_total_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.het_tension": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.footnote_29_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.footnote_29_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.eq_29_4_18": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.eq_29_4_19": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.eq_29_4_20": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.sep_u_deriv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.eq_29_4_21": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.het_separate_hosios": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.sep_wage_diff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.eq_29_4_22": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.moen_pv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.moen_foc": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.eq_29_4_23": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.moen_theta_q": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.moen_rhs_strictAnti": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.moen_unique": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.lot_supergrad": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.lot_supergrad_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.lot_strictMono": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.lot_objective_equal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.lot_foc_equal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.eq_29_5_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.lot_h_supergrad": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.lot_case_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.lot_case_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.lot_case_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.lot_case_2_example": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.lot_g_slope": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.lotF": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.lot_g_concave": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.lot_F_eq_min": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.lotH": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.lot_H_supergrad": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.lot_H_supergrad_lt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.lot_g_ratio": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.lot_F_concave": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.lot_F_max": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.lot_reject_N0": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.lot_reject_N1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.lot_A0_full": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.LotWage": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.lot_interior_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.eq_29_7_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.lay_reservation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.eq_29_7_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.eq_29_7_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.eq_29_7_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.eq_29_7_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.eq_29_7_6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.eq_29_7_7": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.eq_29_7_8": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.eq_29_7_9": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.eq_29_7_12": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.eq_29_7_11": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.layPbar": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.layW": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.layN": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.eq_29_7_13": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.eq_29_7_14": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.eq_29_7_15": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.lay_uniform_verify": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.lay_N_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.lay_N_deriv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.lay_N_deriv_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.layIslandT": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.layIsland_monotone": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.layIsland_contracting": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.eq_29_7_16": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.eq_29_7_17": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.eq_29_7_18": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.lay_island_T0": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.eq_29_7_19": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.eq_29_7_19_strict": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.lay_island_pbar_anti": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.eq_29_7_22": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.eq_29_7_25": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.eq_29_7_26": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.eq_29_7_27": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.eq_29_7_29": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.eq_29_7_32": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.mp_two_tier": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.mp_pv_worker": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.mp_separation_shares": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.mp_pv_firm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.eq_29_8_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.kw_max_linear": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.kw_argmax": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.kw_sign": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.kw_br": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.kw_three_equilibria": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.eq_29_8_4_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.kw_mixed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.kw_pure": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.kwW": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.eq_29_8_6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.eq_29_8_7": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.eq_29_8_8": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.kw_W_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.kw_W_sub": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.kw_welfare_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.kw_optimal_money": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.kw_Mstar_anti": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.kw_Mstar_tendsto": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.exercise_29_1_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.ex291pi": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.ex291Gamma": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.exercise_29_1_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.exercise_29_1_c": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.exercise_29_1_d_eq2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.exercise_29_1_d_cond": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.exercise_29_1_d_exists": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.exercise_29_1_e": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.exercise_29_2_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.exercise_29_2_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.exercise_29_2_c": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.ex292e": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.exercise_29_2_d": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.exercise_29_2_e": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.exercise_29_3_b_Q": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.exercise_29_3_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.exercise_29_4_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.exercise_29_4_c": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.exercise_29_5_a_surplus": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.exercise_29_5_a_reservation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.exercise_29_5_a_U": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.exercise_29_5_a_unique": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.exercise_29_5_a_u": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.exercise_29_6_a_exists": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.exercise_29_6_a_mono": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.ex297e": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.exercise_29_7_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.exercise_29_7_c": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.exercise_29_7_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.exercise_29_7_d": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.exercise_29_7_e": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.exercise_29_8_ab": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.exercise_29_8_c": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.exercise_29_8_d": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.exercise_29_8_e": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.exercise_29_9_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.exercise_29_9_bc": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.exercise_29_9_d": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.exercise_29_10_v_mono": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.exercise_29_10_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.exercise_29_10_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.exercise_29_11_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.exercise_29_11_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.ex2911u": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.exercise_29_11_c": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.exercise_29_11_d": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.SearchMatchingLotteries.exercise_29_11_duration": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "source_sha256": {
+    "LSSearchMatchingLotteries/MarkovChain.lean": "a39f5cf010b58d0456ec7f8993c42c45a3a0afda5a4bd60cb7df5225bd766ed2",
+    "LSSearchMatchingLotteries/Island.lean": "a61c275cce25981c0b0094f4988d1b33448a5dd7e4d6867fc18decd9312ebbcb",
+    "LSSearchMatchingLotteries/IslandErgodic.lean": "349753737198b1385bb1346a828d4e3f4b643bc8387fbdd115810d606a9c083b",
+    "LSSearchMatchingLotteries/Matching.lean": "d5ee1d2d2a38bc58a351609832ebdcb7cc3ff60bda250731450c06df4702d1fc",
+    "LSSearchMatchingLotteries/Heterogeneous.lean": "bb58b2299293beabcafbdc3ff70950da22c13d1d2e10193ff6436ea13d6c3fe8",
+    "LSSearchMatchingLotteries/SeparateMarkets.lean": "c145a9749163ad963719ecd558d395951a3b15b905a34ff8c50ae012b923de10",
+    "LSSearchMatchingLotteries/Lotteries.lean": "b42917f778945b894dc8358b34c09c7d74b159f2c840f6b9da0d2e80934aecff",
+    "LSSearchMatchingLotteries/FirmLotteries.lean": "db38bbfce2a0b274f065f2c5d4f3696885177694f5e27a22f78ea84d63096ad0",
+    "LSSearchMatchingLotteries/LayoffLottery.lean": "ccf7c9277f0edf1c3cdc81cfa889dcb15f46c19ae20b01cc5906f13bf283815c",
+    "LSSearchMatchingLotteries/LayoffIsland.lean": "f6bf78afa0bee841fc4fe2db186d3cd656d284789b8ea57024e43f8f3774eac6",
+    "LSSearchMatchingLotteries/LayoffMatching.lean": "810f1a6d4a2be0836f625de005f1cbef27abbf9fcff746da893758ad279c15bf",
+    "LSSearchMatchingLotteries/KiyotakiWright.lean": "491e68cb09aeaacc284b540870ee69001a965536e76d10efa81d37153600db93",
+    "LSSearchMatchingLotteries/Exercises.lean": "ddbba156374b00e378aa8ac50767631baa5d8a8fd16830ae47b329f45202ada6",
+    "LSSearchMatchingLotteries/Exercises2.lean": "570c764ef65b38aec886620ed821214f7d6171ceeee04aadea02ff9fb76955b0",
+    "LSSearchMatchingLotteries.lean": "5bdfb367e5ab0ce9004483137d760edfb2504dd4503cc8cd91060ac3fd56e400",
+    "lean-toolchain": "8733782dc070a99b312039cda424f601b80f3be6f6f512627da5ba25adc27632",
+    "lakefile.toml": "52f9a5ae61d3e9316f948ed6ad75f958d26031c99a0c548973f0a6499011aa4e",
+    "lake-manifest.json": "279ee734cc4bf1a9e537fd4339371978941bf13583188c52016c22a08da48ab9",
+    "proof-manifest.json": "bfd4d3ef2674408fd5663586a1d1ed1b05ecaa432807fb5206e1d727aa535f86",
+    "scripts/verify.py": "a70b1fa704dd590f937f8b37682afa88a9d85a9150065acb935c7d2c9589da3b",
+    "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+  },
+  "fresh_audit_sha256": "829757ab96a022e52b4ba50739664d162e69e3cd2cad453f604cc752f006528e",
+  "lean_toolchain": "leanprover/lean4:v4.34.0",
+  "scope": "Chapter 29 of Ljungqvist and Sargent: the Lucas-Prescott island model (functional equation, monotonicity, thresholds, unique stationary distribution), the DMP matching model and Hosios, heterogeneous jobs, separate markets and Moen, employment lotteries for households and firms, layoff taxes in three models, Kiyotaki-Wright money, and the analytic parts of Exercises 29.1-29.11.",
+  "source": "Lars Ljungqvist and Thomas J. Sargent, Recursive Macroeconomic Theory, 4th edition (MIT Press, 2018), Chapter 29"
+}
