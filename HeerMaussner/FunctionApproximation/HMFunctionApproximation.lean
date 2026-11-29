@@ -1,0 +1,13 @@
+import HMFunctionApproximation.FunctionSpaces
+import HMFunctionApproximation.Taylor
+import HMFunctionApproximation.ImplicitFunction
+import HMFunctionApproximation.Lagrange
+import HMFunctionApproximation.Splines
+import HMFunctionApproximation.Orthogonal
+import HMFunctionApproximation.Hermite
+import HMFunctionApproximation.Chebyshev
+import HMFunctionApproximation.ChebyshevRegression
+import HMFunctionApproximation.ChebyshevEvaluation
+import HMFunctionApproximation.Multivariate
+import HMFunctionApproximation.Smolyak
+import HMFunctionApproximation.NeuralNetworks

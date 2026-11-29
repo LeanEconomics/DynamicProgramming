@@ -1,0 +1,35 @@
+name = "HMSimulationMethods"
+version = "0.1.0"
+keywords = ["math", "economics", "macroeconomics", "computational economics"]
+defaultTargets = ["HMSimulationMethods"]
+
+[leanOptions]
+pp.unicode.fun = true # pretty-prints `fun a ↦ b`
+autoImplicit = false
+relaxedAutoImplicit = false
+weak.linter.mathlibStandardSet = true
+maxSynthPendingDepth = 3
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "v4.34.0"
+
+[[require]]
+name = "HMWeightedResiduals"
+path = "../../HeerMaussner/WeightedResiduals"
+
+[[require]]
+name = "HMNonlinearEquations"
+path = "../../HeerMaussner/NonlinearEquations"
+
+[[require]]
+name = "HMDifferenceEquations"
+path = "../../HeerMaussner/DifferenceEquations"
+
+[[require]]
+name = "LimitTheorems"
+path = "../../StochasticStability/LimitTheorems"
+
+[[lean_lib]]
+name = "HMSimulationMethods"

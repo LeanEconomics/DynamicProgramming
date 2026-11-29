@@ -1,0 +1,31 @@
+name = "LSSearchMatchingLotteries"
+version = "0.1.0"
+keywords = ["math", "economics", "macroeconomics", "recursive methods"]
+defaultTargets = ["LSSearchMatchingLotteries"]
+
+[leanOptions]
+pp.unicode.fun = true # pretty-prints `fun a ↦ b`
+autoImplicit = false
+relaxedAutoImplicit = false
+weak.linter.mathlibStandardSet = true
+maxSynthPendingDepth = 3
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "v4.34.0"
+
+[[require]]
+name = "AKMMFrictionalLaborMarkets"
+path = "../../AKMM/FrictionalLaborMarkets"
+
+[[require]]
+name = "AKMMLaborSupply"
+path = "../../AKMM/LaborSupply"
+
+[[require]]
+name = "LSSearchUnemployment"
+path = "../../LjungqvistSargent/SearchUnemployment"
+
+[[lean_lib]]
+name = "LSSearchMatchingLotteries"

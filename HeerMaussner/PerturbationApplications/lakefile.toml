@@ -1,0 +1,35 @@
+name = "HMPerturbationApplications"
+version = "0.1.0"
+keywords = ["math", "economics", "macroeconomics", "computational economics"]
+defaultTargets = ["HMPerturbationApplications"]
+
+[leanOptions]
+pp.unicode.fun = true # pretty-prints `fun a ↦ b`
+autoImplicit = false
+relaxedAutoImplicit = false
+weak.linter.mathlibStandardSet = true
+maxSynthPendingDepth = 3
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "v4.34.0"
+
+[[require]]
+name = "HMDifferenceEquations"
+path = "../../HeerMaussner/DifferenceEquations"
+
+[[require]]
+name = "AKMMRealBusinessCycles"
+path = "../../AKMM/RealBusinessCycles"
+
+[[require]]
+name = "AKMMNominalFrictions"
+path = "../../AKMM/NominalFrictions"
+
+[[require]]
+name = "RationalExpectations"
+path = "../../EconomicDynamics/RationalExpectations"
+
+[[lean_lib]]
+name = "HMPerturbationApplications"

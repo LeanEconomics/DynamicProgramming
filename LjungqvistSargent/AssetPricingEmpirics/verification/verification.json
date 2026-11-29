@@ -1,0 +1,4386 @@
+{
+  "checked_at_utc": "2026-11-28T15:33:59.245716+00:00",
+  "theorems": 371,
+  "module_theorems": {
+    "LSAssetPricingEmpirics/Lognormal.lean": 13,
+    "LSAssetPricingEmpirics/Pratt.lean": 19,
+    "LSAssetPricingEmpirics/EquityPremium.lean": 10,
+    "LSAssetPricingEmpirics/MarketPriceOfRisk.lean": 5,
+    "LSAssetPricingEmpirics/HansenJagannathan.lean": 23,
+    "LSAssetPricingEmpirics/CRRAFailure.lean": 15,
+    "LSAssetPricingEmpirics/Tallarini.lean": 27,
+    "LSAssetPricingEmpirics/ResolutionTrees.lean": 6,
+    "LSAssetPricingEmpirics/Robustness.lean": 20,
+    "LSAssetPricingEmpirics/Fluctuations.lean": 4,
+    "LSAssetPricingEmpirics/ConstantinidesDuffie.lean": 11,
+    "LSAssetPricingEmpirics/AffineRiskPrices.lean": 10,
+    "LSAssetPricingEmpirics/RiskNeutral.lean": 11,
+    "LSAssetPricingEmpirics/Riesz.lean": 12,
+    "LSAssetPricingEmpirics/ComputingSDF.lean": 5,
+    "LSAssetPricingEmpirics/BackusZin.lean": 33,
+    "LSAssetPricingEmpirics/Exercises1.lean": 18,
+    "LSAssetPricingEmpirics/Exercises2.lean": 18,
+    "LSAssetPricingEmpirics/Exercises3.lean": 9,
+    "LSAssetPricingEmpirics/Exercises4.lean": 12,
+    "LSAssetPricingEmpirics/Exercises5.lean": 12,
+    "LSAssetPricingEmpirics/Exercises6.lean": 7,
+    "LSAssetPricingEmpirics/Exercises7.lean": 11,
+    "LSAssetPricingEmpirics/Exercises8.lean": 14,
+    "LSAssetPricingEmpirics/Exercises9.lean": 9,
+    "LSAssetPricingEmpirics/Exercises10.lean": 12,
+    "LSAssetPricingEmpirics/Exercises11.lean": 15,
+    "LSAssetPricingEmpirics/Exercises12.lean": 10
+  },
+  "audited_declarations": 430,
+  "declarations": [
+    {
+      "name": "LS.AssetPricingEmpirics.lognormal_integral_exp",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Lognormal.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.lognormal_integral_exp_affine",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Lognormal.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.lognormal_hasLaw_affine",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Lognormal.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.lognormal_memLp_exp",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Lognormal.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.lognormal_variance",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Lognormal.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.lognormal_std",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Lognormal.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.lognormal_sqrt_approx",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Lognormal.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.lognormal_integral_exp_shocks",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Lognormal.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.lognormal_cov_shocks",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Lognormal.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.lognormal_lr",
+      "kind": "def",
+      "module": "LSAssetPricingEmpirics/Lognormal.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.lognormal_twist",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Lognormal.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.lognormal_integral_twist",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Lognormal.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.lognormal_sq_cov_le",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Lognormal.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.lognormal_cov_ge_neg_sd",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Lognormal.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.pratt_crra",
+      "kind": "def",
+      "module": "LSAssetPricingEmpirics/Pratt.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.pratt_crra_hasDerivAt",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Pratt.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.pratt_crra_hasDerivAt\u2082",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Pratt.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.pratt_crra_rra",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Pratt.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.pratt_p560_printed_utility",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Pratt.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.eq_14_2_2",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Pratt.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.eq_14_2_4",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Pratt.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.pratt_premium_tendsto",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Pratt.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.pratt_premium",
+      "kind": "def",
+      "module": "LSAssetPricingEmpirics/Pratt.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.eq_14_2_1",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Pratt.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.pratt_crra_strictMonoOn",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Pratt.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.pratt_premium_unique",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Pratt.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.eq_14_2_5",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Pratt.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.pratt_premium_gamma_two",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Pratt.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.table_14_2_1_gamma_two",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Pratt.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.pratt_crra_nat",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Pratt.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.pratt_premium_nat_eq",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Pratt.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.pratt_premium_bracket",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Pratt.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.table_14_2_1_g5_y10",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Pratt.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.table_14_2_1_g10_y10",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Pratt.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.table_14_2_1_g5_y100",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Pratt.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.equity_quad_two",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/EquityPremium.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.equity_integral_exp",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/EquityPremium.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.equity_mean_growth",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/EquityPremium.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.eq_14_3_4",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/EquityPremium.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.eq_14_3_5",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/EquityPremium.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.equity_risk_neutral",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/EquityPremium.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.equity_fn3_eventually_decreasing",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/EquityPremium.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.eq_14_3_6",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/EquityPremium.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.eq_14_3_7",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/EquityPremium.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.equity_gamma_27",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/EquityPremium.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.eq_14_4_1",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/MarketPriceOfRisk.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.eq_14_4_2",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/MarketPriceOfRisk.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.eq_14_4_3",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/MarketPriceOfRisk.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.mpr_sharpe_le",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/MarketPriceOfRisk.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.mpr_bound_attained",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/MarketPriceOfRisk.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.hj_payoff",
+      "kind": "def",
+      "module": "LSAssetPricingEmpirics/HansenJagannathan.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.hj_loop_iff",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/HansenJagannathan.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.eq_14_5_1",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/HansenJagannathan.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.hj_returns_price",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/HansenJagannathan.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.hj_IsSDF",
+      "kind": "def",
+      "module": "LSAssetPricingEmpirics/HansenJagannathan.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.hj_gram",
+      "kind": "def",
+      "module": "LSAssetPricingEmpirics/HansenJagannathan.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.hj_ystar",
+      "kind": "def",
+      "module": "LSAssetPricingEmpirics/HansenJagannathan.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.hj_integral_payoff_mul",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/HansenJagannathan.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.hj_ystar_isSDF",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/HansenJagannathan.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.eq_14_5_2",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/HansenJagannathan.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.hj_sdf_add_orth",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/HansenJagannathan.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.hj_sdf_sub_orth",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/HansenJagannathan.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.hj_sdf_unique_in_payoffs",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/HansenJagannathan.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.hj_price_cov",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/HansenJagannathan.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.hj_price_one",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/HansenJagannathan.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.hj_cov",
+      "kind": "def",
+      "module": "LSAssetPricingEmpirics/HansenJagannathan.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.hj_b",
+      "kind": "def",
+      "module": "LSAssetPricingEmpirics/HansenJagannathan.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.hj_cov_xy",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/HansenJagannathan.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.hj_cov_payoff_left",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/HansenJagannathan.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.hj_payoff_memLp",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/HansenJagannathan.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.eq_14_5_5",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/HansenJagannathan.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.eq_14_5_6",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/HansenJagannathan.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.hj_variance_decomposition",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/HansenJagannathan.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.eq_14_5_7",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/HansenJagannathan.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.hj_var_payoff",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/HansenJagannathan.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.eq_14_5_9",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/HansenJagannathan.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.eq_14_5_8",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/HansenJagannathan.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.hj_bound_parabola",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/HansenJagannathan.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.hj_fn13",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/HansenJagannathan.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.eq_14_6_4",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/CRRAFailure.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.eq_14_6_5",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/CRRAFailure.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.eq_14_6_6",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/CRRAFailure.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.eq_14_6_7",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/CRRAFailure.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.crra_market_price",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/CRRAFailure.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.crra_gaussian_integrableExpSet",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/CRRAFailure.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.crra_fn14",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/CRRAFailure.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.eq_14_6_8",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/CRRAFailure.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.crra_short_rate",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/CRRAFailure.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.crra_market_price_strictMono",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/CRRAFailure.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.crra_Em_terms",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/CRRAFailure.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.crra_Em_strictAnti",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/CRRAFailure.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.crra_Em_strictMono",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/CRRAFailure.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.crra_table_14_6_1",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/CRRAFailure.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.crra_fn15",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/CRRAFailure.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.tallarini_W",
+      "kind": "def",
+      "module": "LSAssetPricingEmpirics/Tallarini.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.tallarini_ce",
+      "kind": "def",
+      "module": "LSAssetPricingEmpirics/Tallarini.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.tallarini_ez_additive",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Tallarini.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.tallarini_ce_rescale",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Tallarini.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.tallarini_f_concave_small",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Tallarini.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.tallarini_f_not_concave",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Tallarini.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.tallarini_f_scaled_concave_two",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Tallarini.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.tallarini_theta",
+      "kind": "def",
+      "module": "LSAssetPricingEmpirics/Tallarini.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.tallarini_inv_theta",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Tallarini.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.eq_14_7_4",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Tallarini.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.eq_14_7_6",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Tallarini.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.tallarini_rs",
+      "kind": "def",
+      "module": "LSAssetPricingEmpirics/Tallarini.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.tallarini_rs_gaussian",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Tallarini.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.tallarini_rs_tendsto",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Tallarini.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.eq_14_7_9",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Tallarini.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.tallarini_linear_unique",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Tallarini.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.eq_14_7_10",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Tallarini.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.eq_14_7_11",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Tallarini.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.eq_14_7_13",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Tallarini.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.eq_14_7_14",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Tallarini.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.eq_14_7_16",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Tallarini.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.eq_14_7_17",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Tallarini.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.eq_14_7_18",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Tallarini.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.eq_14_7_19",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Tallarini.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.eq_14_7_20",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Tallarini.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.eq_14_7_21",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Tallarini.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.eq_14_7_22",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Tallarini.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.eq_14_7_23",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Tallarini.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.tallarini_rate_slope",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Tallarini.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.eq_14_7_24",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Tallarini.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.eq_14_7_25",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Tallarini.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.trees_T",
+      "kind": "def",
+      "module": "LSAssetPricingEmpirics/ResolutionTrees.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.trees_E",
+      "kind": "def",
+      "module": "LSAssetPricingEmpirics/ResolutionTrees.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.trees_T_const",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/ResolutionTrees.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.trees_T_add",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/ResolutionTrees.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.trees_planA",
+      "kind": "def",
+      "module": "LSAssetPricingEmpirics/ResolutionTrees.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.trees_planB",
+      "kind": "def",
+      "module": "LSAssetPricingEmpirics/ResolutionTrees.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.fig_14_7_1",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/ResolutionTrees.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.fig_14_7_1_eu",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/ResolutionTrees.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.trees_planC",
+      "kind": "def",
+      "module": "LSAssetPricingEmpirics/ResolutionTrees.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.trees_planD",
+      "kind": "def",
+      "module": "LSAssetPricingEmpirics/ResolutionTrees.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.fig_14_7_2",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/ResolutionTrees.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.fig_14_7_2_eu",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/ResolutionTrees.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.robust_F",
+      "kind": "def",
+      "module": "LSAssetPricingEmpirics/Robustness.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.eq_14_8_2",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Robustness.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.robust_lr_mean_one",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Robustness.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.eq_14_8_3",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Robustness.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.robust_ent",
+      "kind": "def",
+      "module": "LSAssetPricingEmpirics/Robustness.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.robust_ent_eq_klDiv",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Robustness.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.robust_ent_nonneg",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Robustness.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.robust_ent_one",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Robustness.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.eq_14_8_7",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Robustness.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.eq_14_8_6",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Robustness.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.robust_fn27",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Robustness.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.robust_theta_infinity",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Robustness.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.robust_gaussian_minimiser",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Robustness.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.robust_integral_affine_gaussian",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Robustness.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.robust_ent_gaussian",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Robustness.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.robust_gaussian_value",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Robustness.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.eq_14_8_8",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Robustness.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.robust_gamma_of_theta",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Robustness.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.eq_14_8_10",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Robustness.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.robust_fn30",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Robustness.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.eq_14_8_11",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Robustness.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.robust_w_zero",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Robustness.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.eq_14_9_1",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Fluctuations.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.eq_14_9_2",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Fluctuations.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.fluct_deterministic_value",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Fluctuations.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.eq_14_9_3",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Fluctuations.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.eq_14_10_3",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/ConstantinidesDuffie.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.cd_share_mean",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/ConstantinidesDuffie.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.cd_gaussian_identity",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/ConstantinidesDuffie.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.eq_14_10_7",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/ConstantinidesDuffie.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.cd_fn39",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/ConstantinidesDuffie.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.cd_cross_section_mean",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/ConstantinidesDuffie.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.eq_14_10_5",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/ConstantinidesDuffie.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.eq_14_10_10",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/ConstantinidesDuffie.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.eq_14_10_9",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/ConstantinidesDuffie.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.cd_gamma_hat_gt",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/ConstantinidesDuffie.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.cd_fn40",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/ConstantinidesDuffie.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.affine_logm",
+      "kind": "def",
+      "module": "LSAssetPricingEmpirics/AffineRiskPrices.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.affine_integral_exp",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/AffineRiskPrices.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.eq_14_11_5",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/AffineRiskPrices.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.eq_14_11_6",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/AffineRiskPrices.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.eq_14_11_8",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/AffineRiskPrices.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.eq_14_11_10",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/AffineRiskPrices.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.eq_14_11_11",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/AffineRiskPrices.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.affine_Abar",
+      "kind": "def",
+      "module": "LSAssetPricingEmpirics/AffineRiskPrices.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.eq_14_11_12",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/AffineRiskPrices.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.affine_next",
+      "kind": "def",
+      "module": "LSAssetPricingEmpirics/AffineRiskPrices.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.affine_price_step",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/AffineRiskPrices.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.affine_price",
+      "kind": "def",
+      "module": "LSAssetPricingEmpirics/AffineRiskPrices.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.eq_14_11_13",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/AffineRiskPrices.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.eq_14_11_17",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/AffineRiskPrices.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.rn_lr",
+      "kind": "def",
+      "module": "LSAssetPricingEmpirics/RiskNeutral.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.eq_14_12_1",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/RiskNeutral.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.rn_twist_mgf",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/RiskNeutral.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.rn_physical_mgf",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/RiskNeutral.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.rn_mean_shift",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/RiskNeutral.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.eq_14_12_2",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/RiskNeutral.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.rn_sdf_factor",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/RiskNeutral.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.rn_nutshell",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/RiskNeutral.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.eq_14_13_2",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/RiskNeutral.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.eq_14_13_4",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/RiskNeutral.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.rn_econometrician",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/RiskNeutral.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.rn_fn47",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/RiskNeutral.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.theorem_14_A_1",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Riesz.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.theorem_14_A_1_L2",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Riesz.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.riesz_ker_closed",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Riesz.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.riesz_exists_x1",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Riesz.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.riesz_phi_x1_ne",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Riesz.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.riesz_orth_one_dim",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Riesz.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.eq_14_A_2",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Riesz.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.eq_14_A_3",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Riesz.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.riesz_book_proof",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Riesz.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.riesz_printed_counterexample",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Riesz.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.riesz_remark",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Riesz.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.riesz_remark_many",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Riesz.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.appB_ts_deriv_now",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/ComputingSDF.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.appB_ts_deriv_next",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/ComputingSDF.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.appB_ts_sdf",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/ComputingSDF.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.appB_rs_deriv_next",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/ComputingSDF.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.appB_rs_sdf",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/ComputingSDF.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.bz_dot_mulVec",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/BackusZin.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.bz_norm_sq",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/BackusZin.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.eq_14_C_2",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/BackusZin.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.bz_mapping",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/BackusZin.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.bz_S",
+      "kind": "def",
+      "module": "LSAssetPricingEmpirics/BackusZin.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.bz_path",
+      "kind": "def",
+      "module": "LSAssetPricingEmpirics/BackusZin.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.bz_path_eq",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/BackusZin.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.eq_14_C_3",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/BackusZin.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.bz_u",
+      "kind": "def",
+      "module": "LSAssetPricingEmpirics/BackusZin.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.bz_sigma2",
+      "kind": "def",
+      "module": "LSAssetPricingEmpirics/BackusZin.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.bz_u_sq",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/BackusZin.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.eq_14_C_4b",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/BackusZin.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.eq_14_C_4c",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/BackusZin.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.bz_W",
+      "kind": "def",
+      "module": "LSAssetPricingEmpirics/BackusZin.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.eq_14_C_4",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/BackusZin.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.eq_14_C_5",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/BackusZin.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.bz_W_mean",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/BackusZin.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.bz_expected_logm",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/BackusZin.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.bz_expected_short_yield",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/BackusZin.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.eq_14_C_6",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/BackusZin.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.bz_short_yield_printed_counterexample",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/BackusZin.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.bz_mean_yield",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/BackusZin.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.bz_slope",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/BackusZin.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.bz_sigma2_two",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/BackusZin.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.bz_cov_affine",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/BackusZin.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.bz_logm_two",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/BackusZin.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.bz_cov_logm",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/BackusZin.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.eq_14_C_8",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/BackusZin.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.bz_upward_slope_neg_cov",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/BackusZin.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.bz_Ao",
+      "kind": "def",
+      "module": "LSAssetPricingEmpirics/BackusZin.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.bz_X",
+      "kind": "def",
+      "module": "LSAssetPricingEmpirics/BackusZin.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.bz_C",
+      "kind": "def",
+      "module": "LSAssetPricingEmpirics/BackusZin.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.eq_14_C_7",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/BackusZin.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.bz_Ao_eigenvalue_one",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/BackusZin.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.bz_Az",
+      "kind": "def",
+      "module": "LSAssetPricingEmpirics/BackusZin.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.bz_charpoly",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/BackusZin.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.bz_eigenvalues_lt_one",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/BackusZin.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.bz_phi_zeros",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/BackusZin.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.bz_theta_real_zeros",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/BackusZin.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.bz_state_label_printed",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/BackusZin.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.bz_arma_state",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/BackusZin.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.bz_Az_rows",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/BackusZin.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.ex142_integral_exp",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises1.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.ex142_q1",
+      "kind": "def",
+      "module": "LSAssetPricingEmpirics/Exercises1.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.exercise_14_2_a",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises1.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.ex142_P",
+      "kind": "def",
+      "module": "LSAssetPricingEmpirics/Exercises1.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.ex142_q2",
+      "kind": "def",
+      "module": "LSAssetPricingEmpirics/Exercises1.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.exercise_14_2_b",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises1.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.ex142_q2_zero",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises1.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.ex142_q2_one",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises1.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.exercise_14_2_d",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises1.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.exercise_14_2_e",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises1.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.exercise_14_2_e_amplitude",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises1.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.exercise_14_2_e_permanence",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises1.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.exercise_14_3_stopped",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises1.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.exercise_14_3_stopped_sum",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises1.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.ex143_k",
+      "kind": "def",
+      "module": "LSAssetPricingEmpirics/Exercises1.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.ex143_rpow",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises1.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.exercise_14_3_b",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises1.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.exercise_14_3_b_unique",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises1.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.ex143_k_sub",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises1.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.exercise_14_3_b_not_markov",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises1.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.exercise_14_3_c",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises1.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.exercise_14_3_c_rise",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises1.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.ex144_shock_mean",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises2.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.ex144_shock_variance",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises2.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.ex144_path",
+      "kind": "def",
+      "module": "LSAssetPricingEmpirics/Exercises2.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.ex144_path_closed",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises2.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.exercise_14_4_b",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises2.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.ex144_b",
+      "kind": "def",
+      "module": "LSAssetPricingEmpirics/Exercises2.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.exercise_14_4_b_yield",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises2.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.ex144_b_eq",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises2.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.ex144_avg_strictAnti",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises2.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.ex144_b_sq_strictAnti",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises2.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.exercise_14_4_c",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises2.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.exercise_14_4_d",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises2.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.exercise_14_4_e",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises2.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.exercise_14_4_f",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises2.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.exercise_14_5_a",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises2.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.exercise_14_5_b",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises2.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.exercise_14_5_c_now",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises2.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.exercise_14_5_c_next",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises2.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.exercise_14_5_c_density",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises2.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.exercise_14_5_d",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises2.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.exercise_14_6_a",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises3.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.exercise_14_6_b",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises3.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.exercise_14_6_d",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises3.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.ex147_path",
+      "kind": "def",
+      "module": "LSAssetPricingEmpirics/Exercises3.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.ex147_path_closed",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises3.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.ex147_moment",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises3.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.exercise_14_7_a_summable_iff",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises3.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.exercise_14_7_a",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises3.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.exercise_14_7_b",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises3.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.exercise_14_14",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises3.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.ex148_m",
+      "kind": "def",
+      "module": "LSAssetPricingEmpirics/Exercises4.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.exercise_14_8_a",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises4.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.exercise_14_8_a_riskfree",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises4.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.exercise_14_8_b",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises4.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.ex148_homog_zero",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises4.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.ex148_pricing_unique",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises4.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.exercise_14_8_b_unique",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises4.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.exercise_14_8_c",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises4.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.ex148_D",
+      "kind": "def",
+      "module": "LSAssetPricingEmpirics/Exercises4.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.ex148_det_pos",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises4.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.ex148_xL",
+      "kind": "def",
+      "module": "LSAssetPricingEmpirics/Exercises4.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.ex148_xH",
+      "kind": "def",
+      "module": "LSAssetPricingEmpirics/Exercises4.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.ex148_B",
+      "kind": "def",
+      "module": "LSAssetPricingEmpirics/Exercises4.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.exercise_14_8_d",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises4.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.exercise_14_8_d_unique",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises4.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.exercise_14_8_e",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises4.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.exercise_14_8_f",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises4.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.exercise_14_9_a",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises5.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.exercise_14_9_b",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises5.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.exercise_14_9_c",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises5.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.exercise_14_9_d",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises5.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.ex149_z",
+      "kind": "def",
+      "module": "LSAssetPricingEmpirics/Exercises5.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.ex149_c",
+      "kind": "def",
+      "module": "LSAssetPricingEmpirics/Exercises5.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.ex149_z_closed",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises5.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.ex149_c_closed",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises5.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.ex149_moment",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises5.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.ex149_geom_bound",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises5.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.exercise_14_9_e",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises5.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.exercise_14_10_a",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises5.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.exercise_14_10_a_unique",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises5.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.exercise_14_10_b",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises5.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.ex1411_q1",
+      "kind": "def",
+      "module": "LSAssetPricingEmpirics/Exercises6.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.exercise_14_11_b",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises6.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.exercise_14_11_c",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises6.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.exercise_14_11_c_vol",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises6.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.ex1411_q2",
+      "kind": "def",
+      "module": "LSAssetPricingEmpirics/Exercises6.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.exercise_14_11_d",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises6.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.exercise_14_11_e",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises6.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.exercise_14_11_f_price",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises6.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.ex1411_filter",
+      "kind": "def",
+      "module": "LSAssetPricingEmpirics/Exercises6.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.exercise_14_11_f_filter",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises6.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.exercise_14_12_conjugate",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises7.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.ex1412_mean",
+      "kind": "def",
+      "module": "LSAssetPricingEmpirics/Exercises7.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.ex1412_mean_eq",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises7.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.ex1412_Sigma_strictAnti",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises7.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.exercise_14_12_a",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises7.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.exercise_14_12_b",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises7.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.ex1412_integral_affine",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises7.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.exercise_14_12_b_martingale",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises7.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.exercise_14_12_b_drift",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises7.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.ex1413_Omega",
+      "kind": "def",
+      "module": "LSAssetPricingEmpirics/Exercises7.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.ex1413_cov",
+      "kind": "def",
+      "module": "LSAssetPricingEmpirics/Exercises7.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.ex1413_K",
+      "kind": "def",
+      "module": "LSAssetPricingEmpirics/Exercises7.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.ex1413_err",
+      "kind": "def",
+      "module": "LSAssetPricingEmpirics/Exercises7.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.exercise_14_13_orth",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises7.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.exercise_14_13_riccati",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises7.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.exercise_14_13_a",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises7.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.exercise_14_15_a",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises8.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.exercise_14_15_b",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises8.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.exercise_14_15_c",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises8.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.exercise_14_15_d",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises8.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.exercise_14_15_e",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises8.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.exercise_14_16_a",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises8.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.exercise_14_16_a_differ",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises8.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.ex1416_Em",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises8.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.exercise_14_16_b",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises8.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.exercise_14_16_c",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises8.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.exercise_14_17_a",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises8.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.exercise_14_17_b",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises8.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.exercise_14_18_a",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises8.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.exercise_14_18_b",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises8.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.ex1419_hasLaw_of_mgf",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises9.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.exercise_14_19_a",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises9.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.exercise_14_19_b",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises9.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.exercise_14_19_c",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises9.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.exercise_14_19_d",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises9.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.exercise_14_19_e_twist",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises9.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.ex1419_mgf",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises9.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.ex1419_integral_mul_exp",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises9.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.exercise_14_19_e",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises9.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.ex1420_xi",
+      "kind": "def",
+      "module": "LSAssetPricingEmpirics/Exercises10.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.exercise_14_20_a",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises10.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.ex1420_mgf",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises10.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.ex1420_aemeasurable",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises10.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.exercise_14_20_a_law",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises10.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.exercise_14_20_a_mean",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises10.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.exercise_14_20_b",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises10.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.exercise_14_20_c_variance",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises10.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.ex1420_gaussian_median",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises10.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.exercise_14_20_c_median",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises10.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.ex1420_lognormal_mode",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises10.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.exercise_14_20_c_skewness",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises10.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.exercise_14_20_d",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises10.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.exercise_14_21_b",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises11.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.exercise_14_21_c",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises11.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.exercise_14_21_c_pessimism",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises11.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.exercise_14_21_a",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises11.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.ex1422_hasLaw",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises11.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.exercise_14_22_a",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises11.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.exercise_14_22_b",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises11.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.exercise_14_22_c",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises11.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.exercise_14_22_d",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises11.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.exercise_14_22_e",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises11.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.exercise_14_22_de_mono",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises11.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.ex1422_det_value",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises11.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.exercise_14_22_f",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises11.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.exercise_14_22_g",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises11.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.exercise_14_22_h",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises11.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.ex1423_Q",
+      "kind": "def",
+      "module": "LSAssetPricingEmpirics/Exercises12.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.exercise_14_23_printed_not_integrable",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises12.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.exercise_14_23_a",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises12.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.exercise_14_23_c",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises12.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.exercise_14_23_d",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises12.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.exercise_14_23_d_not_unique",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises12.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.exercise_14_23_e",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises12.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.ex1424_dot",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises12.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.exercise_14_24_a",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises12.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.exercise_14_24_b",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises12.lean"
+    },
+    {
+      "name": "LS.AssetPricingEmpirics.exercise_14_24_d",
+      "kind": "theorem",
+      "module": "LSAssetPricingEmpirics/Exercises12.lean"
+    }
+  ],
+  "full_build": "passed",
+  "fresh_source_compilation": "passed",
+  "fresh_source_lint_options": [
+    "-Dlinter.mathlibStandardSet=true",
+    "-Dlinter.style.header=false"
+  ],
+  "axioms": {
+    "LS.AssetPricingEmpirics.lognormal_integral_exp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.lognormal_integral_exp_affine": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.lognormal_hasLaw_affine": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.lognormal_memLp_exp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.lognormal_variance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.lognormal_std": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.lognormal_sqrt_approx": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.lognormal_integral_exp_shocks": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.lognormal_cov_shocks": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.lognormal_lr": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.lognormal_twist": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.lognormal_integral_twist": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.lognormal_sq_cov_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.lognormal_cov_ge_neg_sd": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.pratt_crra": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.pratt_crra_hasDerivAt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.pratt_crra_hasDerivAt\u2082": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.pratt_crra_rra": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.pratt_p560_printed_utility": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.eq_14_2_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.eq_14_2_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.pratt_premium_tendsto": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.pratt_premium": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.eq_14_2_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.pratt_crra_strictMonoOn": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.pratt_premium_unique": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.eq_14_2_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.pratt_premium_gamma_two": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.table_14_2_1_gamma_two": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.pratt_crra_nat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.pratt_premium_nat_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.pratt_premium_bracket": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.table_14_2_1_g5_y10": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.table_14_2_1_g10_y10": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.table_14_2_1_g5_y100": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.equity_quad_two": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.equity_integral_exp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.equity_mean_growth": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.eq_14_3_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.eq_14_3_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.equity_risk_neutral": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.equity_fn3_eventually_decreasing": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.eq_14_3_6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.eq_14_3_7": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.equity_gamma_27": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.eq_14_4_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.eq_14_4_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.eq_14_4_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.mpr_sharpe_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.mpr_bound_attained": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.hj_payoff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.hj_loop_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.eq_14_5_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.hj_returns_price": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.hj_IsSDF": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.hj_gram": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.hj_ystar": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.hj_integral_payoff_mul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.hj_ystar_isSDF": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.eq_14_5_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.hj_sdf_add_orth": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.hj_sdf_sub_orth": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.hj_sdf_unique_in_payoffs": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.hj_price_cov": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.hj_price_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.hj_cov": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.hj_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.hj_cov_xy": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.hj_cov_payoff_left": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.hj_payoff_memLp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.eq_14_5_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.eq_14_5_6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.hj_variance_decomposition": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.eq_14_5_7": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.hj_var_payoff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.eq_14_5_9": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.eq_14_5_8": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.hj_bound_parabola": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.hj_fn13": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.eq_14_6_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.eq_14_6_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.eq_14_6_6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.eq_14_6_7": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.crra_market_price": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.crra_gaussian_integrableExpSet": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.crra_fn14": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.eq_14_6_8": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.crra_short_rate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.crra_market_price_strictMono": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.crra_Em_terms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.crra_Em_strictAnti": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.crra_Em_strictMono": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.crra_table_14_6_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.crra_fn15": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.tallarini_W": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.tallarini_ce": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.tallarini_ez_additive": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.tallarini_ce_rescale": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.tallarini_f_concave_small": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.tallarini_f_not_concave": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.tallarini_f_scaled_concave_two": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.tallarini_theta": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.tallarini_inv_theta": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.eq_14_7_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.eq_14_7_6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.tallarini_rs": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.tallarini_rs_gaussian": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.tallarini_rs_tendsto": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.eq_14_7_9": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.tallarini_linear_unique": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.eq_14_7_10": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.eq_14_7_11": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.eq_14_7_13": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.eq_14_7_14": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.eq_14_7_16": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.eq_14_7_17": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.eq_14_7_18": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.eq_14_7_19": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.eq_14_7_20": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.eq_14_7_21": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.eq_14_7_22": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.eq_14_7_23": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.tallarini_rate_slope": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.eq_14_7_24": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.eq_14_7_25": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.trees_T": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.trees_E": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.trees_T_const": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.trees_T_add": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.trees_planA": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.trees_planB": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.fig_14_7_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.fig_14_7_1_eu": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.trees_planC": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.trees_planD": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.fig_14_7_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.fig_14_7_2_eu": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.robust_F": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.eq_14_8_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.robust_lr_mean_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.eq_14_8_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.robust_ent": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.robust_ent_eq_klDiv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.robust_ent_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.robust_ent_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.eq_14_8_7": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.eq_14_8_6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.robust_fn27": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.robust_theta_infinity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.robust_gaussian_minimiser": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.robust_integral_affine_gaussian": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.robust_ent_gaussian": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.robust_gaussian_value": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.eq_14_8_8": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.robust_gamma_of_theta": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.eq_14_8_10": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.robust_fn30": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.eq_14_8_11": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.robust_w_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.eq_14_9_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.eq_14_9_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.fluct_deterministic_value": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.eq_14_9_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.eq_14_10_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.cd_share_mean": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.cd_gaussian_identity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.eq_14_10_7": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.cd_fn39": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.cd_cross_section_mean": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.eq_14_10_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.eq_14_10_10": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.eq_14_10_9": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.cd_gamma_hat_gt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.cd_fn40": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.affine_logm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.affine_integral_exp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.eq_14_11_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.eq_14_11_6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.eq_14_11_8": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.eq_14_11_10": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.eq_14_11_11": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.affine_Abar": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.eq_14_11_12": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.affine_next": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.affine_price_step": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.affine_price": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.eq_14_11_13": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.eq_14_11_17": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.rn_lr": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.eq_14_12_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.rn_twist_mgf": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.rn_physical_mgf": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.rn_mean_shift": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.eq_14_12_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.rn_sdf_factor": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.rn_nutshell": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.eq_14_13_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.eq_14_13_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.rn_econometrician": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.rn_fn47": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.theorem_14_A_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.theorem_14_A_1_L2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.riesz_ker_closed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.riesz_exists_x1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.riesz_phi_x1_ne": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.riesz_orth_one_dim": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.eq_14_A_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.eq_14_A_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.riesz_book_proof": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.riesz_printed_counterexample": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.riesz_remark": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.riesz_remark_many": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.appB_ts_deriv_now": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.appB_ts_deriv_next": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.appB_ts_sdf": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.appB_rs_deriv_next": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.appB_rs_sdf": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.bz_dot_mulVec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.bz_norm_sq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.eq_14_C_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.bz_mapping": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.bz_S": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.bz_path": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.bz_path_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.eq_14_C_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.bz_u": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.bz_sigma2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.bz_u_sq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.eq_14_C_4b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.eq_14_C_4c": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.bz_W": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.eq_14_C_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.eq_14_C_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.bz_W_mean": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.bz_expected_logm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.bz_expected_short_yield": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.eq_14_C_6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.bz_short_yield_printed_counterexample": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.bz_mean_yield": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.bz_slope": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.bz_sigma2_two": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.bz_cov_affine": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.bz_logm_two": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.bz_cov_logm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.eq_14_C_8": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.bz_upward_slope_neg_cov": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.bz_Ao": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.bz_X": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.bz_C": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.eq_14_C_7": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.bz_Ao_eigenvalue_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.bz_Az": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.bz_charpoly": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.bz_eigenvalues_lt_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.bz_phi_zeros": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.bz_theta_real_zeros": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.bz_state_label_printed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.bz_arma_state": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.bz_Az_rows": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.ex142_integral_exp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.ex142_q1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.exercise_14_2_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.ex142_P": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.ex142_q2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.exercise_14_2_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.ex142_q2_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.ex142_q2_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.exercise_14_2_d": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.exercise_14_2_e": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.exercise_14_2_e_amplitude": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.exercise_14_2_e_permanence": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.exercise_14_3_stopped": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.exercise_14_3_stopped_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.ex143_k": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.ex143_rpow": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.exercise_14_3_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.exercise_14_3_b_unique": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.ex143_k_sub": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.exercise_14_3_b_not_markov": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.exercise_14_3_c": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.exercise_14_3_c_rise": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.ex144_shock_mean": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.ex144_shock_variance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.ex144_path": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.ex144_path_closed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.exercise_14_4_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.ex144_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.exercise_14_4_b_yield": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.ex144_b_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.ex144_avg_strictAnti": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.ex144_b_sq_strictAnti": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.exercise_14_4_c": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.exercise_14_4_d": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.exercise_14_4_e": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.exercise_14_4_f": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.exercise_14_5_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.exercise_14_5_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.exercise_14_5_c_now": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.exercise_14_5_c_next": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.exercise_14_5_c_density": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.exercise_14_5_d": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.exercise_14_6_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.exercise_14_6_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.exercise_14_6_d": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.ex147_path": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.ex147_path_closed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.ex147_moment": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.exercise_14_7_a_summable_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.exercise_14_7_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.exercise_14_7_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.exercise_14_14": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.ex148_m": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.exercise_14_8_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.exercise_14_8_a_riskfree": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.exercise_14_8_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.ex148_homog_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.ex148_pricing_unique": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.exercise_14_8_b_unique": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.exercise_14_8_c": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.ex148_D": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.ex148_det_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.ex148_xL": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.ex148_xH": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.ex148_B": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.exercise_14_8_d": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.exercise_14_8_d_unique": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.exercise_14_8_e": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.exercise_14_8_f": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.exercise_14_9_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.exercise_14_9_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.exercise_14_9_c": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.exercise_14_9_d": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.ex149_z": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.ex149_c": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.ex149_z_closed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.ex149_c_closed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.ex149_moment": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.ex149_geom_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.exercise_14_9_e": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.exercise_14_10_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.exercise_14_10_a_unique": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.exercise_14_10_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.ex1411_q1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.exercise_14_11_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.exercise_14_11_c": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.exercise_14_11_c_vol": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.ex1411_q2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.exercise_14_11_d": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.exercise_14_11_e": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.exercise_14_11_f_price": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.ex1411_filter": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.exercise_14_11_f_filter": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.exercise_14_12_conjugate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.ex1412_mean": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.ex1412_mean_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.ex1412_Sigma_strictAnti": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.exercise_14_12_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.exercise_14_12_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.ex1412_integral_affine": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.exercise_14_12_b_martingale": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.exercise_14_12_b_drift": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.ex1413_Omega": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.ex1413_cov": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.ex1413_K": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.ex1413_err": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.exercise_14_13_orth": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.exercise_14_13_riccati": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.exercise_14_13_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.exercise_14_15_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.exercise_14_15_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.exercise_14_15_c": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.exercise_14_15_d": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.exercise_14_15_e": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.exercise_14_16_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.exercise_14_16_a_differ": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.ex1416_Em": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.exercise_14_16_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.exercise_14_16_c": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.exercise_14_17_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.exercise_14_17_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.exercise_14_18_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.exercise_14_18_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.ex1419_hasLaw_of_mgf": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.exercise_14_19_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.exercise_14_19_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.exercise_14_19_c": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.exercise_14_19_d": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.exercise_14_19_e_twist": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.ex1419_mgf": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.ex1419_integral_mul_exp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.exercise_14_19_e": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.ex1420_xi": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.exercise_14_20_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.ex1420_mgf": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.ex1420_aemeasurable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.exercise_14_20_a_law": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.exercise_14_20_a_mean": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.exercise_14_20_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.exercise_14_20_c_variance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.ex1420_gaussian_median": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.exercise_14_20_c_median": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.ex1420_lognormal_mode": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.exercise_14_20_c_skewness": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.exercise_14_20_d": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.exercise_14_21_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.exercise_14_21_c": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.exercise_14_21_c_pessimism": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.exercise_14_21_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.ex1422_hasLaw": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.exercise_14_22_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.exercise_14_22_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.exercise_14_22_c": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.exercise_14_22_d": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.exercise_14_22_e": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.exercise_14_22_de_mono": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.ex1422_det_value": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.exercise_14_22_f": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.exercise_14_22_g": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.exercise_14_22_h": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.ex1423_Q": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.exercise_14_23_printed_not_integrable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.exercise_14_23_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.exercise_14_23_c": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.exercise_14_23_d": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.exercise_14_23_d_not_unique": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.exercise_14_23_e": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.ex1424_dot": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.exercise_14_24_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.exercise_14_24_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.AssetPricingEmpirics.exercise_14_24_d": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "source_sha256": {
+    "LSAssetPricingEmpirics/Lognormal.lean": "3bf886ad3c97decf654683f4aa0ce0198a00865401223977997355881971cde7",
+    "LSAssetPricingEmpirics/Pratt.lean": "4236a315b093b32bddd9062fb530ce1733ff1dc7c9677eedb6901a3c0440a2f3",
+    "LSAssetPricingEmpirics/EquityPremium.lean": "c549571d8223319b66c40ef5db8ed5d6d1936628e2200cbc0f4641d0071208c3",
+    "LSAssetPricingEmpirics/MarketPriceOfRisk.lean": "82c7cf4677f9cee1d2e6a901976724e8ee9c25ce93dfc44fa4aef2cef7072dc8",
+    "LSAssetPricingEmpirics/HansenJagannathan.lean": "9c3eb2d694860b42de4ab548e634d2f705d593f173148ccfe8cbb9c95ecbecd8",
+    "LSAssetPricingEmpirics/CRRAFailure.lean": "65580761beab7ba01b89b633dc7024e6c47b717372b2d7860c3df433660e7a79",
+    "LSAssetPricingEmpirics/Tallarini.lean": "1c9adf2afa23dd8e3035788ef73a46dfd880b50958a18afaf48f5c99bd1514d8",
+    "LSAssetPricingEmpirics/ResolutionTrees.lean": "3620e363f0f70ef0f870e5f4d5cd5c4da940bdaf0c7e607cd95722aaa78c8435",
+    "LSAssetPricingEmpirics/Robustness.lean": "c7d1a0a190681eef6c2de2679e4ab97ae723bbb46bc2a6b9213a0b7448728f67",
+    "LSAssetPricingEmpirics/Fluctuations.lean": "113f610c040a780b7bc9bdb5ac02a904aefb03376b8ab9713ff54580a90ad54c",
+    "LSAssetPricingEmpirics/ConstantinidesDuffie.lean": "77102c69fca67f313cb37d025f28e20911bf1a361589a43c3a0ebdbea5169a94",
+    "LSAssetPricingEmpirics/AffineRiskPrices.lean": "2c557de2526183c05cf9f8d1b6712412098164559e50f68162787c1554e5073e",
+    "LSAssetPricingEmpirics/RiskNeutral.lean": "ed6c42d1bc2e979e6b0635c9bc400c55e37888e8f30c64aaf9530999a9f0b874",
+    "LSAssetPricingEmpirics/Riesz.lean": "d489d6ae071e0eacc1306df35662244f3efe946801f4e7ffe15ffecc64cffa97",
+    "LSAssetPricingEmpirics/ComputingSDF.lean": "733fbf3872ee9bbf8ae53adf54f06bdd0cc089ad9018d7785ce58c89ee4eac88",
+    "LSAssetPricingEmpirics/BackusZin.lean": "a22797176597fba0dad8b616f73ebbc07411335822eb8e8c5261129d51be1e47",
+    "LSAssetPricingEmpirics/Exercises1.lean": "96a61eaa45fdb9d73baaa2b283cca118283fa7e100dca936529cc91632e4dd9b",
+    "LSAssetPricingEmpirics/Exercises2.lean": "9a441cf7a937cd50eb0d67128e4ea041c232e0f6bc8c4d10b9244174505311dc",
+    "LSAssetPricingEmpirics/Exercises3.lean": "bd3dc55d537db953fe685f8fcb8a53ce7882dc2c904db03037b6f785443cd589",
+    "LSAssetPricingEmpirics/Exercises4.lean": "e043446743f2a50f1b333bf36ad9d0920c1a3649f6d51e2644c67d54a6a4b2cc",
+    "LSAssetPricingEmpirics/Exercises5.lean": "f468fb07761f805adec849d89fd4035bf28cbcc68f86376253a380a2f794f457",
+    "LSAssetPricingEmpirics/Exercises6.lean": "dce657b563a174d8dc03b610caee0fa4518b8301e15508392b255c253db5eef3",
+    "LSAssetPricingEmpirics/Exercises7.lean": "50582e3aa86336a8493cac5cb35260956ed26dbaeaf176bf7b5ca5f3378117c0",
+    "LSAssetPricingEmpirics/Exercises8.lean": "c2e80334403a584dc6322513840398d1ec7d3481509d4a9c6ed6e0e2d068538e",
+    "LSAssetPricingEmpirics/Exercises9.lean": "d78a3dae755e3f8a4b92249c7d943bb4063b978acf3f2c35212e4f93be779f7f",
+    "LSAssetPricingEmpirics/Exercises10.lean": "9b3d12c974741d4de45541ac78feeda548e2759c8a490abbf3d5895a1d8f0ee0",
+    "LSAssetPricingEmpirics/Exercises11.lean": "aed37efc55d1f6d86ebe320c4c478c7750d79b215ebc30fd2e77aeb957638ba9",
+    "LSAssetPricingEmpirics/Exercises12.lean": "89c9742c66eab12be30bc732e7d56f092f8b8222b5258c78cb8d973631375738",
+    "LSAssetPricingEmpirics.lean": "ef3393bbf881266a9540a4f57840a6c0f5dcb2a9049526c4e599db5042bc7112",
+    "lean-toolchain": "8733782dc070a99b312039cda424f601b80f3be6f6f512627da5ba25adc27632",
+    "lakefile.toml": "28ad6a08788ee4e94916bfb21234c87e93bd16840cad856f50745913395e32c9",
+    "lake-manifest.json": "1879d61058a52b42dbb8192c21abdae6632d6140945be2d98e70a5c795fe9a05",
+    "proof-manifest.json": "c46c766bbe734fafbbc7ab152c0b0ae927ca44e6a27d26ad1326d4cced1a3f2b",
+    "scripts/verify.py": "a70b1fa704dd590f937f8b37682afa88a9d85a9150065acb935c7d2c9589da3b",
+    "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+  },
+  "fresh_audit_sha256": "00cbd61dd728b6472ef88d7427de99edeb1e2d2848fc6ac1dc26726a5b25e15d",
+  "lean_toolchain": "leanprover/lean4:v4.34.0",
+  "scope": "Ljungqvist and Sargent, Chapter 14 (text and appendices): Pratt's risk premium, the lognormal equity premium, the market price of risk, Hansen-Jagannathan bounds, CRRA and Tallarini's risk-sensitive discount factors, timing and persistence of risk, robustness and entropy, costs of fluctuations, Constantinides-Duffie heterogeneity, affine risk prices and term structure, risk-neutral and distorted beliefs, the Riesz representation theorem, computing SDFs, and the Backus-Zin lognormal bond model, and the analytic parts of Exercises 14.1-14.24.",
+  "source": "Lars Ljungqvist and Thomas J. Sargent, Recursive Macroeconomic Theory, 4th edition (MIT Press, 2018), Chapter 14"
+}

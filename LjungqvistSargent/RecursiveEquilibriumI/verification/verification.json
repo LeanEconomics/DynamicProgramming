@@ -1,0 +1,2470 @@
+{
+  "checked_at_utc": "2026-11-28T15:32:24.847132+00:00",
+  "theorems": 155,
+  "module_theorems": {
+    "LSRecursiveEquilibriumI/QuadraticAdjustment.lean": 23,
+    "LSRecursiveEquilibriumI/FirmProblem.lean": 19,
+    "LSRecursiveEquilibriumI/REE.lean": 17,
+    "LSRecursiveEquilibriumI/Planner.lean": 16,
+    "LSRecursiveEquilibriumI/GeneralRCE.lean": 3,
+    "LSRecursiveEquilibriumI/TimeToBuild.lean": 15,
+    "LSRecursiveEquilibriumI/OccupationalChoice.lean": 8,
+    "LSRecursiveEquilibriumI/MarkovPerfect.lean": 4,
+    "LSRecursiveEquilibriumI/LQGame.lean": 15,
+    "LSRecursiveEquilibriumI/Exercises.lean": 35
+  },
+  "audited_declarations": 242,
+  "declarations": [
+    {
+      "name": "LS.RecursiveEquilibriumI.qaR",
+      "kind": "def",
+      "module": "LSRecursiveEquilibriumI/QuadraticAdjustment.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.qaPartial",
+      "kind": "def",
+      "module": "LSRecursiveEquilibriumI/QuadraticAdjustment.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.qaShadow",
+      "kind": "def",
+      "module": "LSRecursiveEquilibriumI/QuadraticAdjustment.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.qaEuler",
+      "kind": "def",
+      "module": "LSRecursiveEquilibriumI/QuadraticAdjustment.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.qaAdmissible",
+      "kind": "def",
+      "module": "LSRecursiveEquilibriumI/QuadraticAdjustment.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.qaOptimal",
+      "kind": "def",
+      "module": "LSRecursiveEquilibriumI/QuadraticAdjustment.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.qa_step",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/QuadraticAdjustment.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.qa_bound",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/QuadraticAdjustment.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.qa_tvc",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/QuadraticAdjustment.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.qa_sufficient",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/QuadraticAdjustment.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.qa_euler_necessary",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/QuadraticAdjustment.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.PolyBounded",
+      "kind": "def",
+      "module": "LSRecursiveEquilibriumI/QuadraticAdjustment.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.qa_pb_C_nonneg",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/QuadraticAdjustment.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.qa_one_le_pow",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/QuadraticAdjustment.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.qa_pow_le_pow",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/QuadraticAdjustment.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.qa_pb_const",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/QuadraticAdjustment.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.qa_pb_add",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/QuadraticAdjustment.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.qa_pb_neg",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/QuadraticAdjustment.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.qa_pb_sub",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/QuadraticAdjustment.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.qa_pb_mul",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/QuadraticAdjustment.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.qa_pb_rec",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/QuadraticAdjustment.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.qa_succ_pow_le",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/QuadraticAdjustment.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.qa_weight_summable",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/QuadraticAdjustment.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.qa_pb_summable",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/QuadraticAdjustment.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.qa_pb_sq_tendsto",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/QuadraticAdjustment.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.qa_pb_shift",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/QuadraticAdjustment.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.qa_pb_qaR",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/QuadraticAdjustment.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.qaPath",
+      "kind": "def",
+      "module": "LSRecursiveEquilibriumI/QuadraticAdjustment.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.qaF",
+      "kind": "def",
+      "module": "LSRecursiveEquilibriumI/QuadraticAdjustment.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.qaValue",
+      "kind": "def",
+      "module": "LSRecursiveEquilibriumI/QuadraticAdjustment.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.qaPath_succ",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/QuadraticAdjustment.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.qaR_shift",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/QuadraticAdjustment.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.qa_bellman",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/QuadraticAdjustment.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.lawH",
+      "kind": "def",
+      "module": "LSRecursiveEquilibriumI/FirmProblem.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.firmF",
+      "kind": "def",
+      "module": "LSRecursiveEquilibriumI/FirmProblem.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.firmK2",
+      "kind": "def",
+      "module": "LSRecursiveEquilibriumI/FirmProblem.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.firmK0",
+      "kind": "def",
+      "module": "LSRecursiveEquilibriumI/FirmProblem.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.firmH",
+      "kind": "def",
+      "module": "LSRecursiveEquilibriumI/FirmProblem.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.firmPol",
+      "kind": "def",
+      "module": "LSRecursiveEquilibriumI/FirmProblem.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.firmPath",
+      "kind": "def",
+      "module": "LSRecursiveEquilibriumI/FirmProblem.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.firmV",
+      "kind": "def",
+      "module": "LSRecursiveEquilibriumI/FirmProblem.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.firmReturn",
+      "kind": "def",
+      "module": "LSRecursiveEquilibriumI/FirmProblem.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.firm_one_sub_ne",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/FirmProblem.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.firm_euler_alg",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/FirmProblem.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.firm_Y_pb",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/FirmProblem.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.firmPath_succ",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/FirmProblem.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.firm_path_pb",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/FirmProblem.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.firmPrice",
+      "kind": "def",
+      "module": "LSRecursiveEquilibriumI/FirmProblem.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.firm_price_pb",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/FirmProblem.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.firm_qaF",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/FirmProblem.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.firm_R_pb",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/FirmProblem.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.firm_qaEuler",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/FirmProblem.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.eq_7_2_7",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/FirmProblem.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.firm_growth",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/FirmProblem.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.eq_7_2_8",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/FirmProblem.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.firm_optimal",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/FirmProblem.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.eq_7_2_5",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/FirmProblem.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.firmPath_add",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/FirmProblem.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.firmV_affine",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/FirmProblem.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.firm_tsum_Y",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/FirmProblem.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.firm_envelope",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/FirmProblem.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.eq_7_2_6",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/FirmProblem.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.mapM",
+      "kind": "def",
+      "module": "LSRecursiveEquilibriumI/REE.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.eq_7_2_10",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/REE.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.IsRCE",
+      "kind": "def",
+      "module": "LSRecursiveEquilibriumI/REE.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.rce_of_fixed",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/REE.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.rce_fixed_point",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/REE.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.reeQuad",
+      "kind": "def",
+      "module": "LSRecursiveEquilibriumI/REE.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.ree_H1_iff",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/REE.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.ree_iff",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/REE.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.ree_quad_unique",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/REE.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.ree_quad_continuous",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/REE.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.ree_root_bracket",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/REE.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.ree_exists_unique",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/REE.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.rce_exists",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/REE.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.ree_steady_state",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/REE.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.ree_example_M",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/REE.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.mapM_snd",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/REE.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.ree_example_iterate",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/REE.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.ree_iteration_diverges",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/REE.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.ree_not_contraction",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/REE.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.footnote_7_5",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/REE.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.eq_7_2_11",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/Planner.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.plannerF",
+      "kind": "def",
+      "module": "LSRecursiveEquilibriumI/Planner.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.plannerPol",
+      "kind": "def",
+      "module": "LSRecursiveEquilibriumI/Planner.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.plannerV",
+      "kind": "def",
+      "module": "LSRecursiveEquilibriumI/Planner.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.planner_path",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/Planner.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.planner_qaF",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/Planner.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.planner_iterate",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/Planner.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.planner_euler_alg",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/Planner.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.eq_7_2_16",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/Planner.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.planner_firm_euler",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/Planner.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.planner_pb",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/Planner.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.planner_R_pb",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/Planner.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.planner_sufficient",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/Planner.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.planner_optimal",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/Planner.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.eq_7_2_13",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/Planner.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.planner_value",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/Planner.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.eq_7_2_15",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/Planner.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.eq_7_2_14",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/Planner.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.planner_iff_ree",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/Planner.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.RCEModel",
+      "kind": "structure",
+      "module": "LSRecursiveEquilibriumI/GeneralRCE.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.RCEModel.mk",
+      "kind": "constructor",
+      "module": "LSRecursiveEquilibriumI/GeneralRCE.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.RCEModel.R",
+      "kind": "projection",
+      "module": "LSRecursiveEquilibriumI/GeneralRCE.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.RCEModel.g",
+      "kind": "projection",
+      "module": "LSRecursiveEquilibriumI/GeneralRCE.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.RCEModel.\u03b6",
+      "kind": "projection",
+      "module": "LSRecursiveEquilibriumI/GeneralRCE.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.RCEModel.\u03b2",
+      "kind": "projection",
+      "module": "LSRecursiveEquilibriumI/GeneralRCE.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.RCEModel.SolvesBellman",
+      "kind": "def",
+      "module": "LSRecursiveEquilibriumI/GeneralRCE.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.RCEModel.actualLaw",
+      "kind": "def",
+      "module": "LSRecursiveEquilibriumI/GeneralRCE.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.RCEModel.IsRCE",
+      "kind": "def",
+      "module": "LSRecursiveEquilibriumI/GeneralRCE.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.rce_G_outcome",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/GeneralRCE.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.firmModel",
+      "kind": "def",
+      "module": "LSRecursiveEquilibriumI/GeneralRCE.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.firmModel_isRCE",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/GeneralRCE.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.firmModel_rce_exists",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/GeneralRCE.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.stock",
+      "kind": "def",
+      "module": "LSRecursiveEquilibriumI/TimeToBuild.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.inflow",
+      "kind": "def",
+      "module": "LSRecursiveEquilibriumI/TimeToBuild.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.ttbStock",
+      "kind": "def",
+      "module": "LSRecursiveEquilibriumI/TimeToBuild.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.stock_shift",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/TimeToBuild.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.eq_7_4_1",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/TimeToBuild.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.eq_7_4_1_theta",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/TimeToBuild.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.eq_7_4_5",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/TimeToBuild.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.eq_7_4_5_printed_false",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/TimeToBuild.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.stock_perturb",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/TimeToBuild.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.inflow_update",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/TimeToBuild.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.ttb_perturb",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/TimeToBuild.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.eq_7_4_5_coeff",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/TimeToBuild.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.ttb_pv_perturb",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/TimeToBuild.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.eq_7_4_5_deriv",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/TimeToBuild.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.eq_7_4_3",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/TimeToBuild.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.hhObj",
+      "kind": "def",
+      "module": "LSRecursiveEquilibriumI/TimeToBuild.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.HHOptimal",
+      "kind": "def",
+      "module": "LSRecursiveEquilibriumI/TimeToBuild.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.eq_7_4_6",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/TimeToBuild.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.hh_optimal_zero_wage",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/TimeToBuild.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.eq_7_4_2_shadow_affine",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/TimeToBuild.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.occ_neumann_hasSum",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/OccupationalChoice.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.eq_7_5_pv_unskilled",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/OccupationalChoice.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.eq_7_5_pv_skilled",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/OccupationalChoice.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.eq_7_5_8",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/OccupationalChoice.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.famObj",
+      "kind": "def",
+      "module": "LSRecursiveEquilibriumI/OccupationalChoice.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.FamOptimal",
+      "kind": "def",
+      "module": "LSRecursiveEquilibriumI/OccupationalChoice.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.eq_7_5_foc",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/OccupationalChoice.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.eq_7_5_11",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/OccupationalChoice.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.fam_optimal_zero_wage",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/OccupationalChoice.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.eq_7_5_11_printed_false",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/OccupationalChoice.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.duoR",
+      "kind": "def",
+      "module": "LSRecursiveEquilibriumI/MarkovPerfect.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.eq_7_6_3",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/MarkovPerfect.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.MPEBellman",
+      "kind": "def",
+      "module": "LSRecursiveEquilibriumI/MarkovPerfect.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.IsMPE",
+      "kind": "def",
+      "module": "LSRecursiveEquilibriumI/MarkovPerfect.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.mpe_euler",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/MarkovPerfect.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.MPEStep",
+      "kind": "def",
+      "module": "LSRecursiveEquilibriumI/MarkovPerfect.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.mpe_iff_fixed",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/MarkovPerfect.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.mpe_instance",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/MarkovPerfect.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.LQGame",
+      "kind": "structure",
+      "module": "LSRecursiveEquilibriumI/LQGame.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.LQGame.mk",
+      "kind": "constructor",
+      "module": "LSRecursiveEquilibriumI/LQGame.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.LQGame.A",
+      "kind": "projection",
+      "module": "LSRecursiveEquilibriumI/LQGame.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.LQGame.B1",
+      "kind": "projection",
+      "module": "LSRecursiveEquilibriumI/LQGame.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.LQGame.B2",
+      "kind": "projection",
+      "module": "LSRecursiveEquilibriumI/LQGame.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.LQGame.R1",
+      "kind": "projection",
+      "module": "LSRecursiveEquilibriumI/LQGame.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.LQGame.Q1",
+      "kind": "projection",
+      "module": "LSRecursiveEquilibriumI/LQGame.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.LQGame.S1",
+      "kind": "projection",
+      "module": "LSRecursiveEquilibriumI/LQGame.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.LQGame.R2",
+      "kind": "projection",
+      "module": "LSRecursiveEquilibriumI/LQGame.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.LQGame.Q2",
+      "kind": "projection",
+      "module": "LSRecursiveEquilibriumI/LQGame.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.LQGame.S2",
+      "kind": "projection",
+      "module": "LSRecursiveEquilibriumI/LQGame.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.LQGame.\u03b2",
+      "kind": "projection",
+      "module": "LSRecursiveEquilibriumI/LQGame.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.LQGame.hor",
+      "kind": "projection",
+      "module": "LSRecursiveEquilibriumI/LQGame.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.LQGame.loss1",
+      "kind": "def",
+      "module": "LSRecursiveEquilibriumI/LQGame.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.LQGame.loss2",
+      "kind": "def",
+      "module": "LSRecursiveEquilibriumI/LQGame.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.LQGame.IsPath",
+      "kind": "def",
+      "module": "LSRecursiveEquilibriumI/LQGame.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.LQGame.Best1",
+      "kind": "def",
+      "module": "LSRecursiveEquilibriumI/LQGame.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.LQGame.Best2",
+      "kind": "def",
+      "module": "LSRecursiveEquilibriumI/LQGame.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.LQGame.IsMPE",
+      "kind": "def",
+      "module": "LSRecursiveEquilibriumI/LQGame.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.LQGame.prob1",
+      "kind": "def",
+      "module": "LSRecursiveEquilibriumI/LQGame.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.LQGame.prob2",
+      "kind": "def",
+      "module": "LSRecursiveEquilibriumI/LQGame.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.LQGame.lq_quad_neg",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/LQGame.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.LQGame.lq_loss1",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/LQGame.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.LQGame.lq_loss2",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/LQGame.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.LQGame.lq_path1",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/LQGame.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.LQGame.lq_path2",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/LQGame.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.LQGame.lq_best1",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/LQGame.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.LQGame.lq_best2",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/LQGame.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.LQGame.lq_mpe",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/LQGame.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.LQGame.eq_7_7_4",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/LQGame.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.LQGame.eq_7_7_5",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/LQGame.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.LQGame.eq_7_7_6",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/LQGame.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.LQGame.eq_7_7_7",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/LQGame.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.LQGame.lq_mpe_exists_B2_zero",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/LQGame.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.lq_inv_mul_iff",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/LQGame.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.eq_7_7_linear",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/LQGame.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.exercise_7_1_a",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/Exercises.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.ex71R",
+      "kind": "def",
+      "module": "LSRecursiveEquilibriumI/Exercises.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.ex71A",
+      "kind": "def",
+      "module": "LSRecursiveEquilibriumI/Exercises.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.ex71x",
+      "kind": "def",
+      "module": "LSRecursiveEquilibriumI/Exercises.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.exercise_7_1_b",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/Exercises.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.exercise_7_1_c",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/Exercises.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.exercise_7_1_d",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/Exercises.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.exercise_7_1_e",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/Exercises.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.exercise_7_2_def",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/Exercises.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.exercise_7_2_a",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/Exercises.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.exercise_7_2_b",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/Exercises.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.exercise_7_3_a",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/Exercises.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.ex73R",
+      "kind": "def",
+      "module": "LSRecursiveEquilibriumI/Exercises.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.ex73x",
+      "kind": "def",
+      "module": "LSRecursiveEquilibriumI/Exercises.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.exercise_7_3_b",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/Exercises.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.exercise_7_3_c",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/Exercises.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.exercise_7_4_return",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/Exercises.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.monopoly_law_exists",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/Exercises.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.exercise_7_4_a",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/Exercises.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.exercise_7_4_c",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/Exercises.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.exercise_7_5_a",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/Exercises.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.exercise_7_5_b",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/Exercises.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.scW",
+      "kind": "def",
+      "module": "LSRecursiveEquilibriumI/Exercises.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.scV",
+      "kind": "def",
+      "module": "LSRecursiveEquilibriumI/Exercises.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.SCIsMPE",
+      "kind": "def",
+      "module": "LSRecursiveEquilibriumI/Exercises.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.exercise_7_6_b",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/Exercises.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.scPath",
+      "kind": "def",
+      "module": "LSRecursiveEquilibriumI/Exercises.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.scCons",
+      "kind": "def",
+      "module": "LSRecursiveEquilibriumI/Exercises.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.scPath_succ",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/Exercises.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.exercise_7_6_b_sum",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/Exercises.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.exercise_7_6_b_printed_false",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/Exercises.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.exercise_7_6_delta_one",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/Exercises.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.sc_log_max",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/Exercises.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.scB",
+      "kind": "def",
+      "module": "LSRecursiveEquilibriumI/Exercises.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.scLogRule",
+      "kind": "def",
+      "module": "LSRecursiveEquilibriumI/Exercises.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.scB_pos",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/Exercises.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.scB_succ",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/Exercises.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.sc_log_W",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/Exercises.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.exercise_7_6_log",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/Exercises.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.planVal",
+      "kind": "def",
+      "module": "LSRecursiveEquilibriumI/Exercises.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.PlanFeasible",
+      "kind": "def",
+      "module": "LSRecursiveEquilibriumI/Exercises.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.exercise_7_6_c",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/Exercises.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.greedyPlan",
+      "kind": "def",
+      "module": "LSRecursiveEquilibriumI/Exercises.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.exercise_7_6_c_attain",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/Exercises.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.cU",
+      "kind": "def",
+      "module": "LSRecursiveEquilibriumI/Exercises.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.searchLaw",
+      "kind": "def",
+      "module": "LSRecursiveEquilibriumI/Exercises.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.SearchBellman",
+      "kind": "def",
+      "module": "LSRecursiveEquilibriumI/Exercises.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.exercise_7_7_a",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/Exercises.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.exercise_7_7_b",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/Exercises.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.exercise_7_7_c",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/Exercises.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.SearchRCE",
+      "kind": "def",
+      "module": "LSRecursiveEquilibriumI/Exercises.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.cU_le",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/Exercises.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.exercise_7_7_d",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/Exercises.lean"
+    },
+    {
+      "name": "LS.RecursiveEquilibriumI.exercise_7_7_law",
+      "kind": "theorem",
+      "module": "LSRecursiveEquilibriumI/Exercises.lean"
+    }
+  ],
+  "full_build": "passed",
+  "fresh_source_compilation": "passed",
+  "fresh_source_lint_options": [
+    "-Dlinter.mathlibStandardSet=true",
+    "-Dlinter.style.header=false"
+  ],
+  "axioms": {
+    "LS.RecursiveEquilibriumI.qaR": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.qaPartial": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.qaShadow": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.qaEuler": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.qaAdmissible": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.qaOptimal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.qa_step": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.qa_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.qa_tvc": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.qa_sufficient": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.qa_euler_necessary": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.PolyBounded": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.qa_pb_C_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.qa_one_le_pow": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.qa_pow_le_pow": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.qa_pb_const": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.qa_pb_add": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.qa_pb_neg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.qa_pb_sub": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.qa_pb_mul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.qa_pb_rec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.qa_succ_pow_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.qa_weight_summable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.qa_pb_summable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.qa_pb_sq_tendsto": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.qa_pb_shift": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.qa_pb_qaR": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.qaPath": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.qaF": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.qaValue": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.qaPath_succ": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.qaR_shift": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.qa_bellman": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.lawH": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.firmF": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.firmK2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.firmK0": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.firmH": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.firmPol": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.firmPath": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.firmV": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.firmReturn": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.firm_one_sub_ne": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.firm_euler_alg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.firm_Y_pb": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.firmPath_succ": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.firm_path_pb": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.firmPrice": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.firm_price_pb": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.firm_qaF": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.firm_R_pb": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.firm_qaEuler": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.eq_7_2_7": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.firm_growth": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.eq_7_2_8": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.firm_optimal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.eq_7_2_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.firmPath_add": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.firmV_affine": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.firm_tsum_Y": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.firm_envelope": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.eq_7_2_6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.mapM": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.eq_7_2_10": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.IsRCE": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.rce_of_fixed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.rce_fixed_point": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.reeQuad": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.ree_H1_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.ree_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.ree_quad_unique": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.ree_quad_continuous": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.ree_root_bracket": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.ree_exists_unique": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.rce_exists": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.ree_steady_state": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.ree_example_M": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.mapM_snd": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.ree_example_iterate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.ree_iteration_diverges": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.ree_not_contraction": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.footnote_7_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.eq_7_2_11": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.plannerF": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.plannerPol": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.plannerV": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.planner_path": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.planner_qaF": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.planner_iterate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.planner_euler_alg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.eq_7_2_16": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.planner_firm_euler": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.planner_pb": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.planner_R_pb": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.planner_sufficient": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.planner_optimal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.eq_7_2_13": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.planner_value": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.eq_7_2_15": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.eq_7_2_14": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.planner_iff_ree": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.RCEModel": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.RCEModel.mk": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.RCEModel.R": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.RCEModel.g": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.RCEModel.\u03b6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.RCEModel.\u03b2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.RCEModel.SolvesBellman": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.RCEModel.actualLaw": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.RCEModel.IsRCE": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.rce_G_outcome": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.firmModel": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.firmModel_isRCE": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.firmModel_rce_exists": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.stock": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.inflow": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.ttbStock": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.stock_shift": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.eq_7_4_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.eq_7_4_1_theta": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.eq_7_4_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.eq_7_4_5_printed_false": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.stock_perturb": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.inflow_update": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.ttb_perturb": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.eq_7_4_5_coeff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.ttb_pv_perturb": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.eq_7_4_5_deriv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.eq_7_4_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.hhObj": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.HHOptimal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.eq_7_4_6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.hh_optimal_zero_wage": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.eq_7_4_2_shadow_affine": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.occ_neumann_hasSum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.eq_7_5_pv_unskilled": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.eq_7_5_pv_skilled": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.eq_7_5_8": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.famObj": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.FamOptimal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.eq_7_5_foc": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.eq_7_5_11": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.fam_optimal_zero_wage": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.eq_7_5_11_printed_false": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.duoR": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.eq_7_6_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.MPEBellman": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.IsMPE": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.mpe_euler": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.MPEStep": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.mpe_iff_fixed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.mpe_instance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.LQGame": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.LQGame.mk": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.LQGame.A": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.LQGame.B1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.LQGame.B2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.LQGame.R1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.LQGame.Q1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.LQGame.S1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.LQGame.R2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.LQGame.Q2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.LQGame.S2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.LQGame.\u03b2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.LQGame.hor": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.LQGame.loss1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.LQGame.loss2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.LQGame.IsPath": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.LQGame.Best1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.LQGame.Best2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.LQGame.IsMPE": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.LQGame.prob1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.LQGame.prob2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.LQGame.lq_quad_neg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.LQGame.lq_loss1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.LQGame.lq_loss2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.LQGame.lq_path1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.LQGame.lq_path2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.LQGame.lq_best1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.LQGame.lq_best2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.LQGame.lq_mpe": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.LQGame.eq_7_7_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.LQGame.eq_7_7_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.LQGame.eq_7_7_6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.LQGame.eq_7_7_7": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.LQGame.lq_mpe_exists_B2_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.lq_inv_mul_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.eq_7_7_linear": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.exercise_7_1_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.ex71R": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.ex71A": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.ex71x": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.exercise_7_1_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.exercise_7_1_c": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.exercise_7_1_d": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.exercise_7_1_e": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.exercise_7_2_def": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.exercise_7_2_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.exercise_7_2_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.exercise_7_3_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.ex73R": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.ex73x": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.exercise_7_3_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.exercise_7_3_c": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.exercise_7_4_return": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.monopoly_law_exists": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.exercise_7_4_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.exercise_7_4_c": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.exercise_7_5_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.exercise_7_5_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.scW": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.scV": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.SCIsMPE": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.exercise_7_6_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.scPath": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.scCons": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.scPath_succ": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.exercise_7_6_b_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.exercise_7_6_b_printed_false": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.exercise_7_6_delta_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.sc_log_max": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.scB": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.scLogRule": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.scB_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.scB_succ": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.sc_log_W": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.exercise_7_6_log": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.planVal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.PlanFeasible": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.exercise_7_6_c": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.greedyPlan": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.exercise_7_6_c_attain": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.cU": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.searchLaw": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.SearchBellman": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.exercise_7_7_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.exercise_7_7_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.exercise_7_7_c": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.SearchRCE": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.cU_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.exercise_7_7_d": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.RecursiveEquilibriumI.exercise_7_7_law": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "source_sha256": {
+    "LSRecursiveEquilibriumI/QuadraticAdjustment.lean": "b72a9a68d4f76d476847dc6526f1426dbbdb3bae292f9036cb67017ed54c9090",
+    "LSRecursiveEquilibriumI/FirmProblem.lean": "57c579f9714f056cbac79b231e14ab51494697fb048ea399d43c5ceeda8b96e6",
+    "LSRecursiveEquilibriumI/REE.lean": "791634f52653882687a91b09833399996918a6d029a1586fe3952330578025bd",
+    "LSRecursiveEquilibriumI/Planner.lean": "059729bee6da91a186fb95695fb929bdaae6ad8fee598732b4db6ddd65aa3ca2",
+    "LSRecursiveEquilibriumI/GeneralRCE.lean": "36e1eb25f2db4a6d5ae77ca20ba7b5804171f1c3bc0d1bc9cd8829283405cf6f",
+    "LSRecursiveEquilibriumI/TimeToBuild.lean": "3361b43558b6adf137623cf4ddf08494340f01c548cf694ee03b633d0a9c5024",
+    "LSRecursiveEquilibriumI/OccupationalChoice.lean": "d1dabcf5f90c65fcdd030a1dfe0a371228e2829f79f06f038c387d9bc741ebca",
+    "LSRecursiveEquilibriumI/MarkovPerfect.lean": "6a570ba1e3e9608b149a15b0b59d05414e764c503bff59f78a81130c3dbcf7d9",
+    "LSRecursiveEquilibriumI/LQGame.lean": "1eabbb9a6923ccafdc7d5b35cc11c17983b872e8bf03db01751f093bdbaa28b7",
+    "LSRecursiveEquilibriumI/Exercises.lean": "15c7368c91d72fcd6b4863ada4291aabce951deac73b782bd1ebca582abc272e",
+    "LSRecursiveEquilibriumI.lean": "8468ce58dfdd1da10100089d5c6ce7fc940f21a141f162dc3ef0b80ea8279858",
+    "lean-toolchain": "8733782dc070a99b312039cda424f601b80f3be6f6f512627da5ba25adc27632",
+    "lakefile.toml": "44b9bed16b3782ab836d7df5ada11b30ee83338767f09bf72a198f202baf0285",
+    "lake-manifest.json": "95af3cb6ed85284fb4a915e21c8611306827a804b7e4c2b78de1ddb65aa95750",
+    "proof-manifest.json": "2bd5dc60c09a4fea79ca3a9af17dab3c6e0e3c51baddd36f85ea335289a2b7c7",
+    "scripts/verify.py": "a70b1fa704dd590f937f8b37682afa88a9d85a9150065acb935c7d2c9589da3b",
+    "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+  },
+  "fresh_audit_sha256": "9a2c535391c563ef158e03746f39a4c51d1cc3680fba18204d469be11c5f80f0",
+  "lean_toolchain": "leanprover/lean4:v4.34.0",
+  "scope": "Ljungqvist and Sargent, Chapter 7: recursive competitive equilibrium I: the adjustment-cost industry (firm problem, Euler and transversality with unbounded quadratic returns, the operator M, rational expectations equilibrium and its planning problem), the general recursive competitive equilibrium, time-to-build schooling and occupational choice, Markov perfect equilibrium and linear quadratic dynamic games, and Exercises 7.1-7.7.",
+  "source": "Lars Ljungqvist and Thomas J. Sargent, Recursive Macroeconomic Theory, 4th edition (MIT Press, 2018), Chapter 7"
+}

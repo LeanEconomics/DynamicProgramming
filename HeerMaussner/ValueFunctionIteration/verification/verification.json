@@ -1,0 +1,1878 @@
+{
+  "checked_at_utc": "2026-11-24T19:39:14.482168+00:00",
+  "theorems": 152,
+  "module_theorems": {
+    "HMValueFunctionIteration/Grids.lean": 19,
+    "HMValueFunctionIteration/StoppingRule.lean": 6,
+    "HMValueFunctionIteration/GridSearch.lean": 17,
+    "HMValueFunctionIteration/BinarySearch.lean": 17,
+    "HMValueFunctionIteration/PolicyIteration.lean": 18,
+    "HMValueFunctionIteration/Stochastic.lean": 32,
+    "HMValueFunctionIteration/LinearProgramming.lean": 13,
+    "HMValueFunctionIteration/Irreversible.lean": 7,
+    "HMValueFunctionIteration/Benchmark.lean": 8,
+    "HMValueFunctionIteration/Problems.lean": 15
+  },
+  "audited_declarations": 183,
+  "declarations": [
+    {
+      "name": "HM.ValueFunctionIteration.grids_curse_of_dimensionality",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/Grids.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.unevenGrid",
+      "kind": "def",
+      "module": "HMValueFunctionIteration/Grids.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.grids_uneven_first",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/Grids.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.grids_uneven_last",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/Grids.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.grids_uneven_strictMono",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/Grids.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.grids_uneven_spacing",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/Grids.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.logGrid",
+      "kind": "def",
+      "module": "HMValueFunctionIteration/Grids.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.grids_log_last",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/Grids.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.grids_log_spacing",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/Grids.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.ramseyMDP",
+      "kind": "def",
+      "module": "HMValueFunctionIteration/Grids.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.grids_mem_\u0393",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/Grids.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.grids_B_apply",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/Grids.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.grids_T_apply",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/Grids.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.grids_bellman",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/Grids.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.grids_contraction",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/Grids.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.grids_vfi_converges",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/Grids.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.grids_vfi_linear_rate",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/Grids.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.grids_vfi_geometric",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/Grids.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.grids_T_zero",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/Grids.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.grids_initial_zero_continuation",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/Grids.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.grids_stationary_value",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/Grids.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.grids_stationary_value_tsum",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/Grids.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.stopping_rule_aposteriori",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/StoppingRule.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.stopping_rule_value",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/StoppingRule.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.stopping_rule_next",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/StoppingRule.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.stopping_rule_greedy_loss",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/StoppingRule.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.stopping_rule_policy",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/StoppingRule.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.stoppingExample",
+      "kind": "def",
+      "module": "HMValueFunctionIteration/StoppingRule.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.stopping_rule_policy_counterexample",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/StoppingRule.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.gridsearch_four_point",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/GridSearch.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.gridsearch_monotone_argmax",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/GridSearch.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.gridsearch_search_restriction",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/GridSearch.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.IsConcaveSeq",
+      "kind": "def",
+      "module": "HMValueFunctionIteration/GridSearch.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.HasPeak",
+      "kind": "def",
+      "module": "HMValueFunctionIteration/GridSearch.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.gridsearch_peak_increasing",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/GridSearch.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.gridsearch_peak_decreasing",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/GridSearch.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.gridsearch_peak_max",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/GridSearch.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.gridsearch_concave_hasPeak",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/GridSearch.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.gridsearch_phi_concave",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/GridSearch.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.gridsearch_bracket_right",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/GridSearch.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.gridsearch_bracket_left",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/GridSearch.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.gridsearch_bracket",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/GridSearch.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.gridsearch_bracket_strict",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/GridSearch.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.linInterp",
+      "kind": "def",
+      "module": "HMValueFunctionIteration/GridSearch.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.gridsearch_linInterp_left",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/GridSearch.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.gridsearch_linInterp_right",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/GridSearch.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.gridsearch_linInterp_continuous",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/GridSearch.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.gridsearch_linInterp_convex",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/GridSearch.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.gridsearch_linInterp_nonexpansive",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/GridSearch.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.bsStep",
+      "kind": "def",
+      "module": "HMValueFunctionIteration/BinarySearch.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.bsStep_cases",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/BinarySearch.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.bsStep_gap",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/BinarySearch.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.bsStep_peak",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/BinarySearch.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.best3",
+      "kind": "def",
+      "module": "HMValueFunctionIteration/BinarySearch.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.best3_spec",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/BinarySearch.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.bestOf",
+      "kind": "def",
+      "module": "HMValueFunctionIteration/BinarySearch.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.bestOf_spec",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/BinarySearch.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.bsSearch",
+      "kind": "def",
+      "module": "HMValueFunctionIteration/BinarySearch.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.bsSteps",
+      "kind": "def",
+      "module": "HMValueFunctionIteration/BinarySearch.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.bsSearch_spec",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/BinarySearch.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.algorithm_7_2_1_correct",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/BinarySearch.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.bsSteps_le",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/BinarySearch.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.bsSteps_ge",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/BinarySearch.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.bsSteps_printed",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/BinarySearch.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.algorithm_7_2_1_printed_correct",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/BinarySearch.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.algorithm_7_2_1_printed_loops_two",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/BinarySearch.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.algorithm_7_2_1_printed_loops_three",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/BinarySearch.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.algorithm_7_2_1_printed_loops_three_concave",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/BinarySearch.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.algorithm_7_2_1_kremer_counterexample",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/BinarySearch.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.algorithm_7_2_1_log_bound",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/BinarySearch.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.algorithm_7_2_1_thousand",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/BinarySearch.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.policyQ",
+      "kind": "def",
+      "module": "HMValueFunctionIteration/PolicyIteration.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.pi_policyQ_isMarkov",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/PolicyIteration.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.pi_policyQ_mulVec",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/PolicyIteration.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.pi_isUnit",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/PolicyIteration.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.eq_7_3",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/PolicyIteration.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.pi_printed_v1_counterexample",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/PolicyIteration.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.pi_row_nonzero",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/PolicyIteration.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.pi_nonzeros",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/PolicyIteration.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.pi_nonzeros_le",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/PolicyIteration.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.pi_nonzeros_eq",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/PolicyIteration.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.pi_memory_figures",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/PolicyIteration.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.pi_improvement",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/PolicyIteration.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.pi_stops_optimal",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/PolicyIteration.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.pi_newton",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/PolicyIteration.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.toFiniteMDP",
+      "kind": "def",
+      "module": "HMValueFunctionIteration/PolicyIteration.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.pi_vstar_eq",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/PolicyIteration.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.pi_terminates",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/PolicyIteration.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.mpiInner",
+      "kind": "def",
+      "module": "HMValueFunctionIteration/PolicyIteration.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.eq_7_4",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/PolicyIteration.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.mpi_rate_settled",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/PolicyIteration.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.mpiExample",
+      "kind": "def",
+      "module": "HMValueFunctionIteration/PolicyIteration.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.mpi_rate_counterexample",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/PolicyIteration.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.stochMDP",
+      "kind": "def",
+      "module": "HMValueFunctionIteration/Stochastic.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.stoch_B_apply",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/Stochastic.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.eq_7_7",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/Stochastic.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.eq_7_9",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/Stochastic.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.algorithm_7_3_1_stop",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/Stochastic.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.stoch_growth_feasible_nonempty",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/Stochastic.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.employmentP",
+      "kind": "def",
+      "module": "HMValueFunctionIteration/Stochastic.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.stoch_employment_isMarkov_iff",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/Stochastic.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.stoch_employment_unique",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/Stochastic.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.stoch_gh_grid_condition",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/Stochastic.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.stoch_gh_width_printed",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/Stochastic.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.ghMu",
+      "kind": "def",
+      "module": "HMValueFunctionIteration/Stochastic.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.stoch_gh_mu",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/Stochastic.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.stoch_gh_mu_sq",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/Stochastic.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.stoch_gh_mu_strictMonoOn",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/Stochastic.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.stoch_gh_mu_value",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/Stochastic.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.stoch_gh_mu_printed_value",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/Stochastic.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.eq_7_10_unique",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/Stochastic.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.eq_7_10_monotone",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/Stochastic.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.steadyK",
+      "kind": "def",
+      "module": "HMValueFunctionIteration/Stochastic.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.stoch_steadyK_spec",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/Stochastic.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.stoch_steadyK_unique",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/Stochastic.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.stoch_steadyK_strictMono",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/Stochastic.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.eq_V0",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/Stochastic.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.V0_printed_counterexample",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/Stochastic.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.stochQ",
+      "kind": "def",
+      "module": "HMValueFunctionIteration/Stochastic.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.stoch_Q_eq_P\u03c3",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/Stochastic.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.stoch_Q_isMarkov",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/Stochastic.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.stoch_vec_eq",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/Stochastic.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.stoch_vec_index",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/Stochastic.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.eq_7_12",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/Stochastic.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.interpStep",
+      "kind": "def",
+      "module": "HMValueFunctionIteration/Stochastic.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.interpKernel",
+      "kind": "def",
+      "module": "HMValueFunctionIteration/Stochastic.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.stoch_interpKernel_isMarkov",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/Stochastic.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.eq_7_13_contraction",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/Stochastic.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.eq_7_13_converges",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/Stochastic.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.stoch_kronecker_isMarkov",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/Stochastic.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.table_7_3_mpi_factors",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/Stochastic.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.table_7_4_cubic_factor",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/Stochastic.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.IsLPFeasible",
+      "kind": "def",
+      "module": "HMValueFunctionIteration/LinearProgramming.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.lp_feasible_iff",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/LinearProgramming.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.lp_vstar_feasible",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/LinearProgramming.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.lp_feasible_ge_vstar",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/LinearProgramming.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.lp_vstar_unique_min",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/LinearProgramming.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.lpA",
+      "kind": "def",
+      "module": "HMValueFunctionIteration/LinearProgramming.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.lp_A_entries",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/LinearProgramming.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.vecCM",
+      "kind": "def",
+      "module": "HMValueFunctionIteration/LinearProgramming.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.eq_7_14_A",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/LinearProgramming.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.eq_7_14_feasible_iff",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/LinearProgramming.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.lp_row_index",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/LinearProgramming.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.eq_7_14_solution",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/LinearProgramming.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.lp_spline_variables",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/LinearProgramming.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.lp_spline_continuity_iff",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/LinearProgramming.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.lp_spline_printed_forces_equal",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/LinearProgramming.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.lp_spline_printed_counterexample",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/LinearProgramming.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.irr_feasible_set",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/Irreversible.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.irr_search_start",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/Irreversible.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.cappedC",
+      "kind": "def",
+      "module": "HMValueFunctionIteration/Irreversible.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.irr_cappedC_eq_min",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/Irreversible.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.irr_capped_eq_on_feasible",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/Irreversible.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.irr_capped_correct",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/Irreversible.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.irr_capped_counterexample",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/Irreversible.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.irr_capped_zero_value",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/Irreversible.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.bm_utility_scaling",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/Benchmark.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.bm_discount",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/Benchmark.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.bm_resource",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/Benchmark.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.bmCons",
+      "kind": "def",
+      "module": "HMValueFunctionIteration/Benchmark.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.bm_hasDerivAt",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/Benchmark.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.eq_7_17",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/Benchmark.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.bmPhi",
+      "kind": "def",
+      "module": "HMValueFunctionIteration/Benchmark.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.bm_phi_strictMonoOn",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/Benchmark.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.eq_7_17_unique",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/Benchmark.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.eq_7_17_infeasible",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/Benchmark.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.problem_7_1_kkt",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/Problems.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.problem_7_1_touching",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/Problems.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.problem_7_1_envelope_binding",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/Problems.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.problem_7_1_envelope_slack",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/Problems.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.problem_7_1_W_deriv",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/Problems.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.problem_7_1_euler",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/Problems.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.problem_7_2_recursive",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/Problems.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.utilNoConst",
+      "kind": "def",
+      "module": "HMValueFunctionIteration/Problems.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.problem_7_2_scaling",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/Problems.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.problem_7_2_printed_counterexample",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/Problems.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.problem_7_3_firm_foc",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/Problems.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.problem_7_3_euler_theorem",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/Problems.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.problem_7_3_steady_rate",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/Problems.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.creditCost",
+      "kind": "def",
+      "module": "HMValueFunctionIteration/Problems.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.problem_7_3_cutoff",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/Problems.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.problem_7_3_leibniz",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/Problems.lean"
+    },
+    {
+      "name": "HM.ValueFunctionIteration.problem_7_3_walras",
+      "kind": "theorem",
+      "module": "HMValueFunctionIteration/Problems.lean"
+    }
+  ],
+  "full_build": "passed",
+  "fresh_source_compilation": "passed",
+  "fresh_source_lint_options": [
+    "-Dlinter.mathlibStandardSet=true",
+    "-Dlinter.style.header=false"
+  ],
+  "axioms": {
+    "HM.ValueFunctionIteration.grids_curse_of_dimensionality": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.unevenGrid": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.grids_uneven_first": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.grids_uneven_last": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.grids_uneven_strictMono": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.grids_uneven_spacing": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.logGrid": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.grids_log_last": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.grids_log_spacing": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.ramseyMDP": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.grids_mem_\u0393": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.grids_B_apply": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.grids_T_apply": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.grids_bellman": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.grids_contraction": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.grids_vfi_converges": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.grids_vfi_linear_rate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.grids_vfi_geometric": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.grids_T_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.grids_initial_zero_continuation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.grids_stationary_value": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.grids_stationary_value_tsum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.stopping_rule_aposteriori": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.stopping_rule_value": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.stopping_rule_next": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.stopping_rule_greedy_loss": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.stopping_rule_policy": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.stoppingExample": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.stopping_rule_policy_counterexample": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.gridsearch_four_point": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.gridsearch_monotone_argmax": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.gridsearch_search_restriction": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.IsConcaveSeq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.HasPeak": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.gridsearch_peak_increasing": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.gridsearch_peak_decreasing": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.gridsearch_peak_max": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.gridsearch_concave_hasPeak": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.gridsearch_phi_concave": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.gridsearch_bracket_right": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.gridsearch_bracket_left": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.gridsearch_bracket": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.gridsearch_bracket_strict": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.linInterp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.gridsearch_linInterp_left": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.gridsearch_linInterp_right": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.gridsearch_linInterp_continuous": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.gridsearch_linInterp_convex": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.gridsearch_linInterp_nonexpansive": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.bsStep": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.bsStep_cases": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.bsStep_gap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.bsStep_peak": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.best3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.best3_spec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.bestOf": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.bestOf_spec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.bsSearch": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.bsSteps": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.bsSearch_spec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.algorithm_7_2_1_correct": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.bsSteps_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.bsSteps_ge": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.bsSteps_printed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.algorithm_7_2_1_printed_correct": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.algorithm_7_2_1_printed_loops_two": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.algorithm_7_2_1_printed_loops_three": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.algorithm_7_2_1_printed_loops_three_concave": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.algorithm_7_2_1_kremer_counterexample": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.algorithm_7_2_1_log_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.algorithm_7_2_1_thousand": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.policyQ": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.pi_policyQ_isMarkov": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.pi_policyQ_mulVec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.pi_isUnit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.eq_7_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.pi_printed_v1_counterexample": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.pi_row_nonzero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.pi_nonzeros": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.pi_nonzeros_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.pi_nonzeros_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.pi_memory_figures": [
+      "propext"
+    ],
+    "HM.ValueFunctionIteration.pi_improvement": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.pi_stops_optimal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.pi_newton": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.toFiniteMDP": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.pi_vstar_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.pi_terminates": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.mpiInner": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.eq_7_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.mpi_rate_settled": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.mpiExample": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.mpi_rate_counterexample": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.stochMDP": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.stoch_B_apply": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.eq_7_7": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.eq_7_9": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.algorithm_7_3_1_stop": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.stoch_growth_feasible_nonempty": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.employmentP": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.stoch_employment_isMarkov_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.stoch_employment_unique": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.stoch_gh_grid_condition": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.stoch_gh_width_printed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.ghMu": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.stoch_gh_mu": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.stoch_gh_mu_sq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.stoch_gh_mu_strictMonoOn": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.stoch_gh_mu_value": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.stoch_gh_mu_printed_value": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.eq_7_10_unique": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.eq_7_10_monotone": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.steadyK": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.stoch_steadyK_spec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.stoch_steadyK_unique": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.stoch_steadyK_strictMono": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.eq_V0": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.V0_printed_counterexample": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.stochQ": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.stoch_Q_eq_P\u03c3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.stoch_Q_isMarkov": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.stoch_vec_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.stoch_vec_index": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.eq_7_12": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.interpStep": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.interpKernel": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.stoch_interpKernel_isMarkov": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.eq_7_13_contraction": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.eq_7_13_converges": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.stoch_kronecker_isMarkov": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.table_7_3_mpi_factors": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.table_7_4_cubic_factor": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.IsLPFeasible": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.lp_feasible_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.lp_vstar_feasible": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.lp_feasible_ge_vstar": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.lp_vstar_unique_min": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.lpA": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.lp_A_entries": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.vecCM": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.eq_7_14_A": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.eq_7_14_feasible_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.lp_row_index": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.eq_7_14_solution": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.lp_spline_variables": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.lp_spline_continuity_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.lp_spline_printed_forces_equal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.lp_spline_printed_counterexample": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.irr_feasible_set": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.irr_search_start": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.cappedC": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.irr_cappedC_eq_min": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.irr_capped_eq_on_feasible": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.irr_capped_correct": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.irr_capped_counterexample": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.irr_capped_zero_value": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.bm_utility_scaling": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.bm_discount": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.bm_resource": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.bmCons": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.bm_hasDerivAt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.eq_7_17": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.bmPhi": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.bm_phi_strictMonoOn": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.eq_7_17_unique": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.eq_7_17_infeasible": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.problem_7_1_kkt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.problem_7_1_touching": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.problem_7_1_envelope_binding": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.problem_7_1_envelope_slack": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.problem_7_1_W_deriv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.problem_7_1_euler": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.problem_7_2_recursive": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.utilNoConst": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.problem_7_2_scaling": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.problem_7_2_printed_counterexample": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.problem_7_3_firm_foc": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.problem_7_3_euler_theorem": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.problem_7_3_steady_rate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.creditCost": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.problem_7_3_cutoff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.problem_7_3_leibniz": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HM.ValueFunctionIteration.problem_7_3_walras": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "source_sha256": {
+    "HMValueFunctionIteration/Grids.lean": "76ac2c56174abe626d8dc2778d54aa2aa05b5d14c9ba337f95df334a9cf51202",
+    "HMValueFunctionIteration/StoppingRule.lean": "60e04320fd57169871d632656b1f6177e1fbc9791445c7485c71bcad6a0376d3",
+    "HMValueFunctionIteration/GridSearch.lean": "b11fc194167f646e20a6f7d0b63851703ecf811866e97ff9b96fdf88e0dade2f",
+    "HMValueFunctionIteration/BinarySearch.lean": "377e886fdd4c8d0b12f326b88120eb14e7d5b0dc9f27ae94651261e16f7e153f",
+    "HMValueFunctionIteration/PolicyIteration.lean": "049fce0f902953eb05172ced83ffd6b2ff835084097389679e46675cd478bd2e",
+    "HMValueFunctionIteration/Stochastic.lean": "49f265fe3c5a533af20a87d6e0ba99414cc27a3f459f94ec30fda616f2ff1456",
+    "HMValueFunctionIteration/LinearProgramming.lean": "f00d0b91ac47e10e4a154a4be687393e591564c3c4ab38230e3cb209b90e673c",
+    "HMValueFunctionIteration/Irreversible.lean": "2f25e646d2356c2eabf6367f3a63525ca68824a2c1c14cb21d7ed9efc61cc724",
+    "HMValueFunctionIteration/Benchmark.lean": "0d1df456c98e46bbab9d87d5785717ee883eb1dc9726985ebcd0ed7f2adf53b6",
+    "HMValueFunctionIteration/Problems.lean": "d8ea8b0cadbaaa3bacae025891708e97052294db4fe5573fd3b85fa206c048e7",
+    "HMValueFunctionIteration.lean": "0ef129dc661600e6ec3532d186cbba5a025f30fbd664115a94830a50340861f8",
+    "lean-toolchain": "8733782dc070a99b312039cda424f601b80f3be6f6f512627da5ba25adc27632",
+    "lakefile.toml": "351bb4c4a69b09a8009f32b159e12786ad533f607e3c3a773890120d4ba07b7c",
+    "lake-manifest.json": "73b63db5e60e3c6eadcf9bb80a32a83edb5bf73bda5ffbcf50f3f104d9f926ec",
+    "proof-manifest.json": "c43a5515a2c5d29ecb54d4881c10caee742011cb933faaaded03fb637e87d8ff",
+    "scripts/verify.py": "a70b1fa704dd590f937f8b37682afa88a9d85a9150065acb935c7d2c9589da3b",
+    "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+  },
+  "fresh_audit_sha256": "58a5e5cea9204d3759baf5bf372176d777941e9ecbdd1afb3860dbd055e8696f",
+  "lean_toolchain": "leanprover/lean4:v4.34.0",
+  "scope": "Heer and Maussner, Chapter 7: discrete state space value function iteration for deterministic and stochastic models: grids, contraction and stopping rules, monotone and binary search, policy and modified policy iteration, the Trick-Zin linear programme, interpolation, irreversible investment, the benchmark model and the Problems.",
+  "source": "Burkhard Heer and Alfred Maussner, Dynamic General Equilibrium Modeling: Computational Methods and Applications, 3rd edition (Springer, 2024), Chapter 7"
+}

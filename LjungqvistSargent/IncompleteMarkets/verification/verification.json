@@ -1,0 +1,3326 @@
+{
+  "checked_at_utc": "2026-11-28T15:34:55.723310+00:00",
+  "theorems": 156,
+  "module_theorems": {
+    "LSIncompleteMarkets/Basics.lean": 10,
+    "LSIncompleteMarkets/SavingsGrid.lean": 20,
+    "LSIncompleteMarkets/Deterministic.lean": 11,
+    "LSIncompleteMarkets/BorrowingLimits.lean": 11,
+    "LSIncompleteMarkets/Supermartingale.lean": 9,
+    "LSIncompleteMarkets/EaCurve.lean": 20,
+    "LSIncompleteMarkets/ExchangeRates.lean": 9,
+    "LSIncompleteMarkets/InterestOnCurrency.lean": 16,
+    "LSIncompleteMarkets/Precautionary.lean": 9,
+    "LSIncompleteMarkets/KrusellSmith.lean": 8,
+    "LSIncompleteMarkets/Exercises.lean": 33
+  },
+  "audited_declarations": 328,
+  "declarations": [
+    {
+      "name": "LS.IncompleteMarkets.fbBellman",
+      "kind": "def",
+      "module": "LSIncompleteMarkets/Basics.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.fb_sup'_le_add",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/Basics.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.fb_weighted_le",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/Basics.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.fb_dist_le",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/Basics.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.fb_contracting",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/Basics.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.fb_exists_unique",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/Basics.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.fb_value_iteration",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/Basics.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.fb_attained",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/Basics.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.fb_grid_kern_sum",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/Basics.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.fb_grid_kern_mass",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/Basics.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.fb_grid_kern_nonneg",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/Basics.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.SGProblem",
+      "kind": "structure",
+      "module": "LSIncompleteMarkets/SavingsGrid.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.SGProblem.mk",
+      "kind": "constructor",
+      "module": "LSIncompleteMarkets/SavingsGrid.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.SGProblem.A",
+      "kind": "projection",
+      "module": "LSIncompleteMarkets/SavingsGrid.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.SGProblem.sbar",
+      "kind": "projection",
+      "module": "LSIncompleteMarkets/SavingsGrid.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.SGProblem.P",
+      "kind": "projection",
+      "module": "LSIncompleteMarkets/SavingsGrid.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.SGProblem.\u03b2",
+      "kind": "projection",
+      "module": "LSIncompleteMarkets/SavingsGrid.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.SGProblem.u",
+      "kind": "projection",
+      "module": "LSIncompleteMarkets/SavingsGrid.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.SGProblem.w",
+      "kind": "projection",
+      "module": "LSIncompleteMarkets/SavingsGrid.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.SGProblem.r",
+      "kind": "projection",
+      "module": "LSIncompleteMarkets/SavingsGrid.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.SGProblem.feas",
+      "kind": "def",
+      "module": "LSIncompleteMarkets/SavingsGrid.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.SGProblem.ret",
+      "kind": "def",
+      "module": "LSIncompleteMarkets/SavingsGrid.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.SGProblem.kern",
+      "kind": "def",
+      "module": "LSIncompleteMarkets/SavingsGrid.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.sg_mem_feas",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/SavingsGrid.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.sgStochastic",
+      "kind": "def",
+      "module": "LSIncompleteMarkets/SavingsGrid.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.sg_kern_sum",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/SavingsGrid.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.sgBellman",
+      "kind": "def",
+      "module": "LSIncompleteMarkets/SavingsGrid.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.sg_bellman_apply",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/SavingsGrid.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.eq_18_2_3",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/SavingsGrid.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.sg_policy_exists",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/SavingsGrid.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.sgChain",
+      "kind": "def",
+      "module": "LSIncompleteMarkets/SavingsGrid.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.sgLawStep",
+      "kind": "def",
+      "module": "LSIncompleteMarkets/SavingsGrid.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.eq_18_2_4",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/SavingsGrid.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.sg_chain_nonneg",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/SavingsGrid.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.sg_chain_rowsum",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/SavingsGrid.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.sg_stationary_iff",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/SavingsGrid.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.sg_index",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/SavingsGrid.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.sgStacked",
+      "kind": "def",
+      "module": "LSIncompleteMarkets/SavingsGrid.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.sg_stacked_stationary_iff",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/SavingsGrid.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.sgMeanAssets",
+      "kind": "def",
+      "module": "LSIncompleteMarkets/SavingsGrid.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.sgProb",
+      "kind": "def",
+      "module": "LSIncompleteMarkets/SavingsGrid.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.SGHuggettEqm",
+      "kind": "structure",
+      "module": "LSIncompleteMarkets/SavingsGrid.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.SGHuggettEqm.mk",
+      "kind": "constructor",
+      "module": "LSIncompleteMarkets/SavingsGrid.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.SGHuggettEqm.v",
+      "kind": "projection",
+      "module": "LSIncompleteMarkets/SavingsGrid.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.SGHuggettEqm.g",
+      "kind": "projection",
+      "module": "LSIncompleteMarkets/SavingsGrid.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.SGHuggettEqm.lam",
+      "kind": "projection",
+      "module": "LSIncompleteMarkets/SavingsGrid.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.SGHuggettEqm.bellman",
+      "kind": "projection",
+      "module": "LSIncompleteMarkets/SavingsGrid.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.SGHuggettEqm.feasible",
+      "kind": "projection",
+      "module": "LSIncompleteMarkets/SavingsGrid.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.SGHuggettEqm.attains",
+      "kind": "projection",
+      "module": "LSIncompleteMarkets/SavingsGrid.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.SGHuggettEqm.prob",
+      "kind": "projection",
+      "module": "LSIncompleteMarkets/SavingsGrid.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.SGHuggettEqm.stationary",
+      "kind": "projection",
+      "module": "LSIncompleteMarkets/SavingsGrid.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.SGHuggettEqm.clear",
+      "kind": "projection",
+      "module": "LSIncompleteMarkets/SavingsGrid.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.sgOnePoint",
+      "kind": "def",
+      "module": "LSIncompleteMarkets/SavingsGrid.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.sg_onePoint_stochastic",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/SavingsGrid.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.sg_onePoint_feas",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/SavingsGrid.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.sg_onePoint_solution",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/SavingsGrid.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.sg_huggett_example",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/SavingsGrid.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.sg_aiyagari_budget",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/SavingsGrid.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.eq_18_2_5",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/SavingsGrid.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.SGAiyagariEqm",
+      "kind": "structure",
+      "module": "LSIncompleteMarkets/SavingsGrid.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.SGAiyagariEqm.mk",
+      "kind": "constructor",
+      "module": "LSIncompleteMarkets/SavingsGrid.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.SGAiyagariEqm.K",
+      "kind": "projection",
+      "module": "LSIncompleteMarkets/SavingsGrid.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.SGAiyagariEqm.N",
+      "kind": "projection",
+      "module": "LSIncompleteMarkets/SavingsGrid.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.SGAiyagariEqm.xi",
+      "kind": "projection",
+      "module": "LSIncompleteMarkets/SavingsGrid.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.SGAiyagariEqm.v",
+      "kind": "projection",
+      "module": "LSIncompleteMarkets/SavingsGrid.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.SGAiyagariEqm.g",
+      "kind": "projection",
+      "module": "LSIncompleteMarkets/SavingsGrid.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.SGAiyagariEqm.lam",
+      "kind": "projection",
+      "module": "LSIncompleteMarkets/SavingsGrid.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.SGAiyagariEqm.K_pos",
+      "kind": "projection",
+      "module": "LSIncompleteMarkets/SavingsGrid.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.SGAiyagariEqm.r_pos",
+      "kind": "projection",
+      "module": "LSIncompleteMarkets/SavingsGrid.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.SGAiyagariEqm.w_pos",
+      "kind": "projection",
+      "module": "LSIncompleteMarkets/SavingsGrid.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.SGAiyagariEqm.xi_prob",
+      "kind": "projection",
+      "module": "LSIncompleteMarkets/SavingsGrid.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.SGAiyagariEqm.xi_stat",
+      "kind": "projection",
+      "module": "LSIncompleteMarkets/SavingsGrid.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.SGAiyagariEqm.N_eq",
+      "kind": "projection",
+      "module": "LSIncompleteMarkets/SavingsGrid.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.SGAiyagariEqm.wage",
+      "kind": "projection",
+      "module": "LSIncompleteMarkets/SavingsGrid.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.SGAiyagariEqm.rate",
+      "kind": "projection",
+      "module": "LSIncompleteMarkets/SavingsGrid.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.SGAiyagariEqm.bellman",
+      "kind": "projection",
+      "module": "LSIncompleteMarkets/SavingsGrid.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.SGAiyagariEqm.feasible",
+      "kind": "projection",
+      "module": "LSIncompleteMarkets/SavingsGrid.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.SGAiyagariEqm.attains",
+      "kind": "projection",
+      "module": "LSIncompleteMarkets/SavingsGrid.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.SGAiyagariEqm.prob",
+      "kind": "projection",
+      "module": "LSIncompleteMarkets/SavingsGrid.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.SGAiyagariEqm.stationary",
+      "kind": "projection",
+      "module": "LSIncompleteMarkets/SavingsGrid.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.SGAiyagariEqm.capital",
+      "kind": "projection",
+      "module": "LSIncompleteMarkets/SavingsGrid.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.sg_aiyagari_example",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/SavingsGrid.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.sgRelax",
+      "kind": "def",
+      "module": "LSIncompleteMarkets/SavingsGrid.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.sg_relax_fixed_iff",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/SavingsGrid.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.sg_relax_lipschitz",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/SavingsGrid.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.ds_rate_iff",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/Deterministic.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.eq_18_4_3",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/Deterministic.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.ds_cons_converges",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/Deterministic.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.eq_18_4_4",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/Deterministic.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.ds_budget_finite",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/Deterministic.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.eq_18_4_5",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/Deterministic.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.eq_18_4_6",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/Deterministic.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.ds_natural_iff",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/Deterministic.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.ds_steady_state_lt",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/Deterministic.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.ds_rollover",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/Deterministic.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.ds_rollover_stationary",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/Deterministic.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.bl_budget_finite",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/BorrowingLimits.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.eq_18_5_1",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/BorrowingLimits.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.bl_pv_const",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/BorrowingLimits.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.eq_18_5_2",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/BorrowingLimits.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.bl_natural_iff",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/BorrowingLimits.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.eq_18_5_4",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/BorrowingLimits.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.bl_bellman_natural",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/BorrowingLimits.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.bl_cash_on_hand",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/BorrowingLimits.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.eq_18_5_5",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/BorrowingLimits.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.blObjective",
+      "kind": "def",
+      "module": "LSIncompleteMarkets/BorrowingLimits.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.eq_18_5_6",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/BorrowingLimits.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.bl_iid_value",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/BorrowingLimits.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.sm_increment",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/Supermartingale.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.eq_18_5_9",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/Supermartingale.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.sm_converges",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/Supermartingale.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.sm_tendsto_zero_of_scaled",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/Supermartingale.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.sm_cons_tendsto_top",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/Supermartingale.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.sm_case1",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/Supermartingale.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.sm_case2_example",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/Supermartingale.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.sm_zmax_contradiction",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/Supermartingale.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.sm_case3_divergence",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/Supermartingale.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.proposition_1",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/EaCurve.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.proposition_1_policy",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/EaCurve.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.proposition_1_mem",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/EaCurve.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.ea_hat_mean",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/EaCurve.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.proposition_2_lt",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/EaCurve.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.proposition_2_rho",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/EaCurve.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.proposition_2_highest",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/EaCurve.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.ea_highest_example",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/EaCurve.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.eq_18_8_1",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/EaCurve.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.eq_18_9_1",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/EaCurve.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.eq_18_10_1",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/EaCurve.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.ea_natural_zero",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/EaCurve.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.eq_18_10_2",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/EaCurve.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.ea_fiat_family",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/EaCurve.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.ea_fiat_none",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/EaCurve.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.eq_18_11_1",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/EaCurve.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.eq_18_11_2",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/EaCurve.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.ea_seign_initial_price",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/EaCurve.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.ea_seign_hyperbola_mono",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/EaCurve.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.ea_seign_selection",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/EaCurve.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.xr_equal_returns",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/ExchangeRates.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.eq_18_12_1",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/ExchangeRates.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.eq_18_12_3",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/ExchangeRates.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.xr_summed",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/ExchangeRates.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.xr_summed_indeterminate",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/ExchangeRates.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.xr_determinate",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/ExchangeRates.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.xr_book_claim_false",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/ExchangeRates.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.xr_indeterminate",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/ExchangeRates.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.xr_indeterminate_zero_deficit",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/ExchangeRates.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.ic_tau",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/InterestOnCurrency.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.ic_budget",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/InterestOnCurrency.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.ic_mapping",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/InterestOnCurrency.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.ic_clearing",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/InterestOnCurrency.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.proposition_3",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/InterestOnCurrency.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.ic_backsolving",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/InterestOnCurrency.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.ic_tax_le",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/InterestOnCurrency.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.ic_real_balances_le",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/InterestOnCurrency.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.ic_rates",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/InterestOnCurrency.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.proposition_4",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/InterestOnCurrency.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.ic_friedman",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/InterestOnCurrency.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.ic_implicit_money",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/InterestOnCurrency.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.ic_implicit_rate",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/InterestOnCurrency.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.ic_implicit_tax",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/InterestOnCurrency.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.eq_18_13_1",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/InterestOnCurrency.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.ic_implicit_deflation",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/InterestOnCurrency.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.ps_strictConvex_of_third",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/Precautionary.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.ps_two_period",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/Precautionary.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.ps_quadratic_no_precaution",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/Precautionary.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.ps_footnote_17",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/Precautionary.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.ps_hara_quadratic",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/Precautionary.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.ps_cara_derivs",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/Precautionary.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.ps_hara_cara",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/Precautionary.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.ps_crra_derivs",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/Precautionary.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.ps_hara_crra",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/Precautionary.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.eq_18_15_2",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/KrusellSmith.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.eq_18_15_3",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/KrusellSmith.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.ks_product_exhaustion",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/KrusellSmith.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.eq_18_15_7",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/KrusellSmith.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.ks_labour_constant",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/KrusellSmith.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.ks_rce_example",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/KrusellSmith.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.ks_first_moment",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/KrusellSmith.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.ks_consistent_of_exact",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/KrusellSmith.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.Ex181",
+      "kind": "structure",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.Ex181.mk",
+      "kind": "constructor",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.Ex181.A",
+      "kind": "projection",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.Ex181.\u03b2bar",
+      "kind": "projection",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.Ex181.P\u03b2",
+      "kind": "projection",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.Ex181.sbar",
+      "kind": "projection",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.Ex181.P",
+      "kind": "projection",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.Ex181.u",
+      "kind": "projection",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.Ex181.w",
+      "kind": "projection",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.Ex181.r",
+      "kind": "projection",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.Ex181.feas",
+      "kind": "def",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.Ex181.ret",
+      "kind": "def",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.Ex181.kern",
+      "kind": "def",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.ex181Bellman",
+      "kind": "def",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.ex181_prod_rowsum",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.exercise_18_1_a",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.exercise_18_1_b",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.Ex182",
+      "kind": "structure",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.Ex182.mk",
+      "kind": "constructor",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.Ex182.A",
+      "kind": "projection",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.Ex182.R",
+      "kind": "projection",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.Ex182.wg",
+      "kind": "projection",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.Ex182.wb",
+      "kind": "projection",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.Ex182.p",
+      "kind": "projection",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.Ex182.mc",
+      "kind": "projection",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.Ex182.\u03b2",
+      "kind": "projection",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.Ex182.u",
+      "kind": "projection",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.Ex182.wage",
+      "kind": "def",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.Ex182.income",
+      "kind": "def",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.Ex182.source",
+      "kind": "def",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.Ex182.trans",
+      "kind": "def",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.Ex182.feas",
+      "kind": "def",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.Ex182.ret",
+      "kind": "def",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.Ex182.kern",
+      "kind": "def",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.ex182Bellman",
+      "kind": "def",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.exercise_18_2_a",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.exercise_18_2_a_good",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.exercise_18_3_a_ve",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.exercise_18_3_a",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.ex183Next",
+      "kind": "def",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.exercise_18_3_b",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.exercise_18_3_b_unit",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.ex183Vu",
+      "kind": "def",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.Ex183Eqm",
+      "kind": "structure",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.Ex183Eqm.mk",
+      "kind": "constructor",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.Ex183Eqm.U",
+      "kind": "projection",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.Ex183Eqm.Vu",
+      "kind": "projection",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.Ex183Eqm.wbar",
+      "kind": "projection",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.Ex183Eqm.U_mem",
+      "kind": "projection",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.Ex183Eqm.value",
+      "kind": "projection",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.Ex183Eqm.reservation",
+      "kind": "projection",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.Ex183Eqm.stationary",
+      "kind": "projection",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.exercise_18_3_c",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.Ex184",
+      "kind": "structure",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.Ex184.mk",
+      "kind": "constructor",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.Ex184.K",
+      "kind": "projection",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.Ex184.y",
+      "kind": "projection",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.Ex184.\u03b1",
+      "kind": "projection",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.Ex184.\u03c4",
+      "kind": "projection",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.Ex184.g",
+      "kind": "projection",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.Ex184.xbar",
+      "kind": "projection",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.Ex184.P",
+      "kind": "projection",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.Ex184.\u03b2",
+      "kind": "projection",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.Ex184.u",
+      "kind": "projection",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.Ex184.res",
+      "kind": "def",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.Ex184.feas",
+      "kind": "def",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.Ex184.ret",
+      "kind": "def",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.Ex184.kern",
+      "kind": "def",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.Ex184.output",
+      "kind": "def",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.Ex184.nu",
+      "kind": "def",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.Ex184.payout",
+      "kind": "def",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.ex184Bellman",
+      "kind": "def",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.exercise_18_4_bellman",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.exercise_18_4_printed",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.exercise_18_4_budget",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.Ex184Eqm",
+      "kind": "structure",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.Ex184Eqm.mk",
+      "kind": "constructor",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.Ex184Eqm.v",
+      "kind": "projection",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.Ex184Eqm.G",
+      "kind": "projection",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.Ex184Eqm.lam",
+      "kind": "projection",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.Ex184Eqm.bellman",
+      "kind": "projection",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.Ex184Eqm.feasible",
+      "kind": "projection",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.Ex184Eqm.attains",
+      "kind": "projection",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.Ex184Eqm.prob",
+      "kind": "projection",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.Ex184Eqm.stationary",
+      "kind": "projection",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.Ex184Eqm.budget",
+      "kind": "projection",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.ex184OnePoint",
+      "kind": "def",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.ex184_onePoint_feas",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.exercise_18_4_example",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.Ex185",
+      "kind": "structure",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.Ex185.mk",
+      "kind": "constructor",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.Ex185.A",
+      "kind": "projection",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.Ex185.hv",
+      "kind": "projection",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.Ex185.R",
+      "kind": "projection",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.Ex185.\u03b2",
+      "kind": "projection",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.Ex185.wg",
+      "kind": "projection",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.Ex185.wb",
+      "kind": "projection",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.Ex185.b",
+      "kind": "projection",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.Ex185.\u03c4",
+      "kind": "projection",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.Ex185.\u03b4g",
+      "kind": "projection",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.Ex185.\u03b4b",
+      "kind": "projection",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.Ex185.\u03b4up",
+      "kind": "projection",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.Ex185.\u03c6",
+      "kind": "projection",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.Ex185.mg",
+      "kind": "projection",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.Ex185.mb",
+      "kind": "projection",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.Ex185.U",
+      "kind": "projection",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.Ex185.Act",
+      "kind": "abbrev",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.Ex185.income",
+      "kind": "def",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.Ex185.earnings",
+      "kind": "def",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.Ex185.arrival",
+      "kind": "def",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.Ex185.jobVec",
+      "kind": "def",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.Ex185.trans",
+      "kind": "def",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.Ex185.feas",
+      "kind": "def",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.Ex185.ret",
+      "kind": "def",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.Ex185.kern",
+      "kind": "def",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.Ex185.Valid",
+      "kind": "def",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.ex185_trans_sum",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.ex185_trans_nonneg",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.ex185Bellman",
+      "kind": "def",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.exercise_18_5_a",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.exercise_18_5_c",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.ex185Chain",
+      "kind": "def",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.Ex185Eqm",
+      "kind": "structure",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.Ex185Eqm.mk",
+      "kind": "constructor",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.Ex185Eqm.v",
+      "kind": "projection",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.Ex185Eqm.pol",
+      "kind": "projection",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.Ex185Eqm.lam",
+      "kind": "projection",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.Ex185Eqm.bellman",
+      "kind": "projection",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.Ex185Eqm.feasible",
+      "kind": "projection",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.Ex185Eqm.attains",
+      "kind": "projection",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.Ex185Eqm.prob",
+      "kind": "projection",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.Ex185Eqm.stationary",
+      "kind": "projection",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.Ex185Eqm.budget",
+      "kind": "projection",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.ex185OnePoint",
+      "kind": "def",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.ex185_onePoint_feas",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.exercise_18_5_b",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.exercise_18_6_a",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.exercise_18_6_b",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.exercise_18_6_e",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.exQuantile",
+      "kind": "def",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.exercise_18_6_galois",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.ex186_quantile_mono",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.exercise_18_6_f_quantile",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.exercise_18_6_f",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.exercise_18_6_f_printed_false",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.exercise_18_6_f_corrected",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.exercise_18_7_a",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.exercise_18_7_b",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    },
+    {
+      "name": "LS.IncompleteMarkets.exercise_18_7_c",
+      "kind": "theorem",
+      "module": "LSIncompleteMarkets/Exercises.lean"
+    }
+  ],
+  "full_build": "passed",
+  "fresh_source_compilation": "passed",
+  "fresh_source_lint_options": [
+    "-Dlinter.mathlibStandardSet=true",
+    "-Dlinter.style.header=false"
+  ],
+  "axioms": {
+    "LS.IncompleteMarkets.fbBellman": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.fb_sup'_le_add": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.fb_weighted_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.fb_dist_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.fb_contracting": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.fb_exists_unique": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.fb_value_iteration": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.fb_attained": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.fb_grid_kern_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.fb_grid_kern_mass": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.fb_grid_kern_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.SGProblem": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.SGProblem.mk": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.SGProblem.A": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.SGProblem.sbar": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.SGProblem.P": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.SGProblem.\u03b2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.SGProblem.u": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.SGProblem.w": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.SGProblem.r": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.SGProblem.feas": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.SGProblem.ret": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.SGProblem.kern": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.sg_mem_feas": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.sgStochastic": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.sg_kern_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.sgBellman": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.sg_bellman_apply": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.eq_18_2_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.sg_policy_exists": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.sgChain": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.sgLawStep": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.eq_18_2_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.sg_chain_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.sg_chain_rowsum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.sg_stationary_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.sg_index": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.sgStacked": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.sg_stacked_stationary_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.sgMeanAssets": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.sgProb": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.SGHuggettEqm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.SGHuggettEqm.mk": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.SGHuggettEqm.v": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.SGHuggettEqm.g": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.SGHuggettEqm.lam": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.SGHuggettEqm.bellman": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.SGHuggettEqm.feasible": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.SGHuggettEqm.attains": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.SGHuggettEqm.prob": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.SGHuggettEqm.stationary": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.SGHuggettEqm.clear": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.sgOnePoint": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.sg_onePoint_stochastic": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.sg_onePoint_feas": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.sg_onePoint_solution": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.sg_huggett_example": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.sg_aiyagari_budget": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.eq_18_2_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.SGAiyagariEqm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.SGAiyagariEqm.mk": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.SGAiyagariEqm.K": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.SGAiyagariEqm.N": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.SGAiyagariEqm.xi": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.SGAiyagariEqm.v": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.SGAiyagariEqm.g": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.SGAiyagariEqm.lam": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.SGAiyagariEqm.K_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.SGAiyagariEqm.r_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.SGAiyagariEqm.w_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.SGAiyagariEqm.xi_prob": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.SGAiyagariEqm.xi_stat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.SGAiyagariEqm.N_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.SGAiyagariEqm.wage": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.SGAiyagariEqm.rate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.SGAiyagariEqm.bellman": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.SGAiyagariEqm.feasible": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.SGAiyagariEqm.attains": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.SGAiyagariEqm.prob": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.SGAiyagariEqm.stationary": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.SGAiyagariEqm.capital": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.sg_aiyagari_example": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.sgRelax": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.sg_relax_fixed_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.sg_relax_lipschitz": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.ds_rate_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.eq_18_4_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.ds_cons_converges": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.eq_18_4_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.ds_budget_finite": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.eq_18_4_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.eq_18_4_6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.ds_natural_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.ds_steady_state_lt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.ds_rollover": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.ds_rollover_stationary": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.bl_budget_finite": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.eq_18_5_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.bl_pv_const": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.eq_18_5_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.bl_natural_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.eq_18_5_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.bl_bellman_natural": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.bl_cash_on_hand": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.eq_18_5_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.blObjective": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.eq_18_5_6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.bl_iid_value": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.sm_increment": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.eq_18_5_9": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.sm_converges": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.sm_tendsto_zero_of_scaled": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.sm_cons_tendsto_top": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.sm_case1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.sm_case2_example": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.sm_zmax_contradiction": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.sm_case3_divergence": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.proposition_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.proposition_1_policy": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.proposition_1_mem": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.ea_hat_mean": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.proposition_2_lt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.proposition_2_rho": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.proposition_2_highest": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.ea_highest_example": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.eq_18_8_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.eq_18_9_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.eq_18_10_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.ea_natural_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.eq_18_10_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.ea_fiat_family": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.ea_fiat_none": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.eq_18_11_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.eq_18_11_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.ea_seign_initial_price": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.ea_seign_hyperbola_mono": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.ea_seign_selection": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.xr_equal_returns": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.eq_18_12_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.eq_18_12_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.xr_summed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.xr_summed_indeterminate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.xr_determinate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.xr_book_claim_false": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.xr_indeterminate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.xr_indeterminate_zero_deficit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.ic_tau": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.ic_budget": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.ic_mapping": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.ic_clearing": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.proposition_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.ic_backsolving": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.ic_tax_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.ic_real_balances_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.ic_rates": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.proposition_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.ic_friedman": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.ic_implicit_money": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.ic_implicit_rate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.ic_implicit_tax": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.eq_18_13_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.ic_implicit_deflation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.ps_strictConvex_of_third": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.ps_two_period": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.ps_quadratic_no_precaution": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.ps_footnote_17": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.ps_hara_quadratic": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.ps_cara_derivs": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.ps_hara_cara": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.ps_crra_derivs": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.ps_hara_crra": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.eq_18_15_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.eq_18_15_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.ks_product_exhaustion": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.eq_18_15_7": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.ks_labour_constant": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.ks_rce_example": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.ks_first_moment": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.ks_consistent_of_exact": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.Ex181": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.Ex181.mk": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.Ex181.A": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.Ex181.\u03b2bar": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.Ex181.P\u03b2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.Ex181.sbar": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.Ex181.P": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.Ex181.u": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.Ex181.w": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.Ex181.r": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.Ex181.feas": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.Ex181.ret": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.Ex181.kern": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.ex181Bellman": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.ex181_prod_rowsum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.exercise_18_1_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.exercise_18_1_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.Ex182": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.Ex182.mk": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.Ex182.A": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.Ex182.R": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.Ex182.wg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.Ex182.wb": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.Ex182.p": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.Ex182.mc": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.Ex182.\u03b2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.Ex182.u": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.Ex182.wage": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.Ex182.income": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.Ex182.source": [
+      "propext"
+    ],
+    "LS.IncompleteMarkets.Ex182.trans": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.Ex182.feas": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.Ex182.ret": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.Ex182.kern": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.ex182Bellman": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.exercise_18_2_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.exercise_18_2_a_good": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.exercise_18_3_a_ve": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.exercise_18_3_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.ex183Next": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.exercise_18_3_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.exercise_18_3_b_unit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.ex183Vu": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.Ex183Eqm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.Ex183Eqm.mk": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.Ex183Eqm.U": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.Ex183Eqm.Vu": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.Ex183Eqm.wbar": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.Ex183Eqm.U_mem": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.Ex183Eqm.value": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.Ex183Eqm.reservation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.Ex183Eqm.stationary": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.exercise_18_3_c": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.Ex184": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.Ex184.mk": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.Ex184.K": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.Ex184.y": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.Ex184.\u03b1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.Ex184.\u03c4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.Ex184.g": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.Ex184.xbar": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.Ex184.P": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.Ex184.\u03b2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.Ex184.u": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.Ex184.res": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.Ex184.feas": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.Ex184.ret": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.Ex184.kern": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.Ex184.output": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.Ex184.nu": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.Ex184.payout": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.ex184Bellman": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.exercise_18_4_bellman": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.exercise_18_4_printed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.exercise_18_4_budget": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.Ex184Eqm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.Ex184Eqm.mk": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.Ex184Eqm.v": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.Ex184Eqm.G": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.Ex184Eqm.lam": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.Ex184Eqm.bellman": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.Ex184Eqm.feasible": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.Ex184Eqm.attains": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.Ex184Eqm.prob": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.Ex184Eqm.stationary": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.Ex184Eqm.budget": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.ex184OnePoint": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.ex184_onePoint_feas": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.exercise_18_4_example": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.Ex185": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.Ex185.mk": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.Ex185.A": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.Ex185.hv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.Ex185.R": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.Ex185.\u03b2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.Ex185.wg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.Ex185.wb": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.Ex185.b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.Ex185.\u03c4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.Ex185.\u03b4g": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.Ex185.\u03b4b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.Ex185.\u03b4up": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.Ex185.\u03c6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.Ex185.mg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.Ex185.mb": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.Ex185.U": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.Ex185.Act": [],
+    "LS.IncompleteMarkets.Ex185.income": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.Ex185.earnings": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.Ex185.arrival": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.Ex185.jobVec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.Ex185.trans": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.Ex185.feas": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.Ex185.ret": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.Ex185.kern": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.Ex185.Valid": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.ex185_trans_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.ex185_trans_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.ex185Bellman": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.exercise_18_5_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.exercise_18_5_c": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.ex185Chain": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.Ex185Eqm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.Ex185Eqm.mk": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.Ex185Eqm.v": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.Ex185Eqm.pol": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.Ex185Eqm.lam": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.Ex185Eqm.bellman": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.Ex185Eqm.feasible": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.Ex185Eqm.attains": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.Ex185Eqm.prob": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.Ex185Eqm.stationary": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.Ex185Eqm.budget": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.ex185OnePoint": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.ex185_onePoint_feas": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.exercise_18_5_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.exercise_18_6_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.exercise_18_6_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.exercise_18_6_e": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.exQuantile": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.exercise_18_6_galois": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.ex186_quantile_mono": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.exercise_18_6_f_quantile": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.exercise_18_6_f": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.exercise_18_6_f_printed_false": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.exercise_18_6_f_corrected": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.exercise_18_7_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.exercise_18_7_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LS.IncompleteMarkets.exercise_18_7_c": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "source_sha256": {
+    "LSIncompleteMarkets/Basics.lean": "afecb83f162dd6ba17509b410eb16d7cc88b1e81388c5cd6323ca22adb7b5a0d",
+    "LSIncompleteMarkets/SavingsGrid.lean": "acf89b15f0ff79bc82d6b6a047868092d85ef4e8cdde349eb23b5e47d0b14d8c",
+    "LSIncompleteMarkets/Deterministic.lean": "67f4692666a111a2c43b2d57732e77d85dab8587384ce7ce2d113cd525e53ddd",
+    "LSIncompleteMarkets/BorrowingLimits.lean": "4b80763b0edd4665398dcc8fb8a76d28b8ce4955a6a3d8565d7ed2456328c5b6",
+    "LSIncompleteMarkets/Supermartingale.lean": "ac035635aaff2a1182cece514ef132991131ba5cf1e03d9fe8d72e973086258c",
+    "LSIncompleteMarkets/EaCurve.lean": "3d906f2ecbfe85583d2e82df6239c3bb79cb656f22c3e97c704c41f8346f09b8",
+    "LSIncompleteMarkets/ExchangeRates.lean": "3b7453b4837d26f74d9c29f30c46679bf0bec148fb5c09f3cd2be6039ae44b00",
+    "LSIncompleteMarkets/InterestOnCurrency.lean": "59f90408c56fdeddf98697f0fba996ca993b5004e58aafd2df171fc6d70624f2",
+    "LSIncompleteMarkets/Precautionary.lean": "fc50c9d0aed31c2c3581fa511780dcdc4cd8fa65d5a03397801a3ae5db13158d",
+    "LSIncompleteMarkets/KrusellSmith.lean": "9c0798ccefa891dd2ce7a1ace7da64ee80ddb3e2d08d69f535c6539ba18a7425",
+    "LSIncompleteMarkets/Exercises.lean": "dce182eea721d0d0b13b9da14d440a8121e7599cc03c365aa374470402b93afa",
+    "LSIncompleteMarkets.lean": "6e49815a8dc224722f57dd372d658e49374d64c1a0fce3e6313ebe90e29295e5",
+    "lean-toolchain": "8733782dc070a99b312039cda424f601b80f3be6f6f512627da5ba25adc27632",
+    "lakefile.toml": "7b63cf005500bee80e743fa32505b8edd65439141fcaa237f9cb991c958af671",
+    "lake-manifest.json": "76345298abd1f047d5943850f80e32b4c4a7925258ec984c26f3f5675d6ab6a4",
+    "proof-manifest.json": "bbc8343332c0b811c2ce69eae1458c25c3310ec9d5c9417f977e68deeb04c0cd",
+    "scripts/verify.py": "a70b1fa704dd590f937f8b37682afa88a9d85a9150065acb935c7d2c9589da3b",
+    "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+  },
+  "fresh_audit_sha256": "6da98d78e76a0dae45ffb74cf59cfdb43e82ae835322316abf6eb523dbbe9f7d",
+  "lean_toolchain": "leanprover/lean4:v4.34.0",
+  "scope": "Ljungqvist and Sargent, Chapter 18: incomplete markets models: the grid savings problem and stationary distributions, Huggett and Aiyagari equilibria, natural and ad hoc borrowing limits, supermartingale convergence, the Ea(r) curve and Propositions 1-4, fiat money, seigniorage, exchange rate indeterminacy, interest on currency, precautionary savings, Krusell-Smith, and Exercises 18.1-18.7.",
+  "source": "Lars Ljungqvist and Thomas J. Sargent, Recursive Macroeconomic Theory, 4th edition (MIT Press, 2018), Chapter 18"
+}

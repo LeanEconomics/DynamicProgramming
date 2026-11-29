@@ -1,0 +1,39 @@
+name = "HMBasicModels"
+version = "0.1.0"
+keywords = ["math", "economics", "macroeconomics", "computational economics"]
+defaultTargets = ["HMBasicModels"]
+
+[leanOptions]
+pp.unicode.fun = true # pretty-prints `fun a ↦ b`
+autoImplicit = false
+relaxedAutoImplicit = false
+weak.linter.mathlibStandardSet = true
+maxSynthPendingDepth = 3
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "v4.34.0"
+
+[[require]]
+name = "DeterministicDP"
+path = "../../RecursiveMethods/DeterministicDP"
+
+[[require]]
+name = "DeterministicApplications"
+path = "../../RecursiveMethods/DeterministicApplications"
+
+[[require]]
+name = "EulerTransversality"
+path = "../../Extensions/EulerTransversality"
+
+[[require]]
+name = "AKMMDynamicOptimization"
+path = "../../AKMM/DynamicOptimization"
+
+[[require]]
+name = "AKMMLaborSupply"
+path = "../../AKMM/LaborSupply"
+
+[[lean_lib]]
+name = "HMBasicModels"
