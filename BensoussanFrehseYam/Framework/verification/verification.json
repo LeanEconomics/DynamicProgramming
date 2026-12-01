@@ -1,0 +1,858 @@
+{
+  "checked_at_utc": "2026-12-01T23:16:11.361405+00:00",
+  "theorems": 38,
+  "module_theorems": {
+    "BFYFramework/Abstract.lean": 12,
+    "BFYFramework/FiniteState.lean": 6,
+    "BFYFramework/Diffusion.lean": 11,
+    "BFYFramework/DiffusionExamples.lean": 9
+  },
+  "audited_declarations": 82,
+  "declarations": [
+    {
+      "name": "BFY.Framework.fw_Problem",
+      "kind": "structure",
+      "module": "BFYFramework/Abstract.lean"
+    },
+    {
+      "name": "BFY.Framework.fw_Problem.mk",
+      "kind": "constructor",
+      "module": "BFYFramework/Abstract.lean"
+    },
+    {
+      "name": "BFY.Framework.fw_Problem.adm",
+      "kind": "projection",
+      "module": "BFYFramework/Abstract.lean"
+    },
+    {
+      "name": "BFY.Framework.fw_Problem.J",
+      "kind": "projection",
+      "module": "BFYFramework/Abstract.lean"
+    },
+    {
+      "name": "BFY.Framework.fw_IsMFG",
+      "kind": "def",
+      "module": "BFYFramework/Abstract.lean"
+    },
+    {
+      "name": "BFY.Framework.fw_IsMFTC",
+      "kind": "def",
+      "module": "BFYFramework/Abstract.lean"
+    },
+    {
+      "name": "BFY.Framework.fw_bestResponse",
+      "kind": "def",
+      "module": "BFYFramework/Abstract.lean"
+    },
+    {
+      "name": "BFY.Framework.fw_mfgMap",
+      "kind": "def",
+      "module": "BFYFramework/Abstract.lean"
+    },
+    {
+      "name": "BFY.Framework.fw_mftc_le_mfg",
+      "kind": "theorem",
+      "module": "BFYFramework/Abstract.lean"
+    },
+    {
+      "name": "BFY.Framework.fw_adm_of_isMFG_or_isMFTC",
+      "kind": "theorem",
+      "module": "BFYFramework/Abstract.lean"
+    },
+    {
+      "name": "BFY.Framework.fw_isMFG_iff_isMFTC_of_indep",
+      "kind": "theorem",
+      "module": "BFYFramework/Abstract.lean"
+    },
+    {
+      "name": "BFY.Framework.fw_isMFG_iff_mem_mfgMap",
+      "kind": "theorem",
+      "module": "BFYFramework/Abstract.lean"
+    },
+    {
+      "name": "BFY.Framework.fw_isMFG_iff_bestResponse",
+      "kind": "theorem",
+      "module": "BFYFramework/Abstract.lean"
+    },
+    {
+      "name": "BFY.Framework.fw_ofLaw",
+      "kind": "def",
+      "module": "BFYFramework/Abstract.lean"
+    },
+    {
+      "name": "BFY.Framework.eq_2_8",
+      "kind": "theorem",
+      "module": "BFYFramework/Abstract.lean"
+    },
+    {
+      "name": "BFY.Framework.eq_2_12",
+      "kind": "theorem",
+      "module": "BFYFramework/Abstract.lean"
+    },
+    {
+      "name": "BFY.Framework.eq_2_11",
+      "kind": "theorem",
+      "module": "BFYFramework/Abstract.lean"
+    },
+    {
+      "name": "BFY.Framework.fw_toy",
+      "kind": "def",
+      "module": "BFYFramework/Abstract.lean"
+    },
+    {
+      "name": "BFY.Framework.fw_toy_isMFG",
+      "kind": "theorem",
+      "module": "BFYFramework/Abstract.lean"
+    },
+    {
+      "name": "BFY.Framework.fw_toy_isMFG_unique",
+      "kind": "theorem",
+      "module": "BFYFramework/Abstract.lean"
+    },
+    {
+      "name": "BFY.Framework.fw_toy_isMFTC",
+      "kind": "theorem",
+      "module": "BFYFramework/Abstract.lean"
+    },
+    {
+      "name": "BFY.Framework.fw_toy_gap",
+      "kind": "theorem",
+      "module": "BFYFramework/Abstract.lean"
+    },
+    {
+      "name": "BFY.Framework.fw_fsmProblem",
+      "kind": "def",
+      "module": "BFYFramework/FiniteState.lean"
+    },
+    {
+      "name": "BFY.Framework.fw_fsm_isMFG_iff",
+      "kind": "theorem",
+      "module": "BFYFramework/FiniteState.lean"
+    },
+    {
+      "name": "BFY.Framework.fw_fsm_isMFTC_iff",
+      "kind": "theorem",
+      "module": "BFYFramework/FiniteState.lean"
+    },
+    {
+      "name": "BFY.Framework.fw_fsm_mfgMap_eq",
+      "kind": "theorem",
+      "module": "BFYFramework/FiniteState.lean"
+    },
+    {
+      "name": "BFY.Framework.fw_fsm_mftc_le_mfg",
+      "kind": "theorem",
+      "module": "BFYFramework/FiniteState.lean"
+    },
+    {
+      "name": "BFY.Framework.fw_fsm_isMFG_iff_mem_mfgMap",
+      "kind": "theorem",
+      "module": "BFYFramework/FiniteState.lean"
+    },
+    {
+      "name": "BFY.Framework.fw_fsm_twoState_exists",
+      "kind": "theorem",
+      "module": "BFYFramework/FiniteState.lean"
+    },
+    {
+      "name": "BFY.Framework.fw_ScalarModel",
+      "kind": "structure",
+      "module": "BFYFramework/Diffusion.lean"
+    },
+    {
+      "name": "BFY.Framework.fw_ScalarModel.mk",
+      "kind": "constructor",
+      "module": "BFYFramework/Diffusion.lean"
+    },
+    {
+      "name": "BFY.Framework.fw_ScalarModel.g",
+      "kind": "projection",
+      "module": "BFYFramework/Diffusion.lean"
+    },
+    {
+      "name": "BFY.Framework.fw_ScalarModel.sig",
+      "kind": "projection",
+      "module": "BFYFramework/Diffusion.lean"
+    },
+    {
+      "name": "BFY.Framework.fw_ScalarModel.f",
+      "kind": "projection",
+      "module": "BFYFramework/Diffusion.lean"
+    },
+    {
+      "name": "BFY.Framework.fw_ScalarModel.h",
+      "kind": "projection",
+      "module": "BFYFramework/Diffusion.lean"
+    },
+    {
+      "name": "BFY.Framework.fw_CoeffAssumptions",
+      "kind": "structure",
+      "module": "BFYFramework/Diffusion.lean"
+    },
+    {
+      "name": "BFY.Framework.fw_CoeffAssumptions.mk",
+      "kind": "constructor",
+      "module": "BFYFramework/Diffusion.lean"
+    },
+    {
+      "name": "BFY.Framework.fw_CoeffAssumptions.L_nonneg",
+      "kind": "projection",
+      "module": "BFYFramework/Diffusion.lean"
+    },
+    {
+      "name": "BFY.Framework.fw_CoeffAssumptions.g_lip",
+      "kind": "projection",
+      "module": "BFYFramework/Diffusion.lean"
+    },
+    {
+      "name": "BFY.Framework.fw_CoeffAssumptions.g_growth",
+      "kind": "projection",
+      "module": "BFYFramework/Diffusion.lean"
+    },
+    {
+      "name": "BFY.Framework.fw_CoeffAssumptions.sig_lip",
+      "kind": "projection",
+      "module": "BFYFramework/Diffusion.lean"
+    },
+    {
+      "name": "BFY.Framework.fw_CoeffAssumptions.sig_bdd",
+      "kind": "projection",
+      "module": "BFYFramework/Diffusion.lean"
+    },
+    {
+      "name": "BFY.Framework.fw_CoeffAssumptions.sig_inv_bdd",
+      "kind": "projection",
+      "module": "BFYFramework/Diffusion.lean"
+    },
+    {
+      "name": "BFY.Framework.fw_FeedbackAssumptions",
+      "kind": "structure",
+      "module": "BFYFramework/Diffusion.lean"
+    },
+    {
+      "name": "BFY.Framework.fw_FeedbackAssumptions.mk",
+      "kind": "constructor",
+      "module": "BFYFramework/Diffusion.lean"
+    },
+    {
+      "name": "BFY.Framework.fw_FeedbackAssumptions.lip",
+      "kind": "projection",
+      "module": "BFYFramework/Diffusion.lean"
+    },
+    {
+      "name": "BFY.Framework.fw_FeedbackAssumptions.bound0",
+      "kind": "projection",
+      "module": "BFYFramework/Diffusion.lean"
+    },
+    {
+      "name": "BFY.Framework.fw_FeedbackAssumptions.time",
+      "kind": "projection",
+      "module": "BFYFramework/Diffusion.lean"
+    },
+    {
+      "name": "BFY.Framework.fw_drift",
+      "kind": "def",
+      "module": "BFYFramework/Diffusion.lean"
+    },
+    {
+      "name": "BFY.Framework.fw_vol",
+      "kind": "def",
+      "module": "BFYFramework/Diffusion.lean"
+    },
+    {
+      "name": "BFY.Framework.fw_drift_sdeCoeff",
+      "kind": "theorem",
+      "module": "BFYFramework/Diffusion.lean"
+    },
+    {
+      "name": "BFY.Framework.fw_vol_sdeCoeff",
+      "kind": "theorem",
+      "module": "BFYFramework/Diffusion.lean"
+    },
+    {
+      "name": "BFY.Framework.fw_IsSolution",
+      "kind": "def",
+      "module": "BFYFramework/Diffusion.lean"
+    },
+    {
+      "name": "BFY.Framework.eq_2_3",
+      "kind": "theorem",
+      "module": "BFYFramework/Diffusion.lean"
+    },
+    {
+      "name": "BFY.Framework.fw_IsLawFlow",
+      "kind": "def",
+      "module": "BFYFramework/Diffusion.lean"
+    },
+    {
+      "name": "BFY.Framework.fw_lawFlow_existsUnique",
+      "kind": "theorem",
+      "module": "BFYFramework/Diffusion.lean"
+    },
+    {
+      "name": "BFY.Framework.fw_lawFlow_zero",
+      "kind": "theorem",
+      "module": "BFYFramework/Diffusion.lean"
+    },
+    {
+      "name": "BFY.Framework.fw_CostAssumptions",
+      "kind": "structure",
+      "module": "BFYFramework/Diffusion.lean"
+    },
+    {
+      "name": "BFY.Framework.fw_CostAssumptions.mk",
+      "kind": "constructor",
+      "module": "BFYFramework/Diffusion.lean"
+    },
+    {
+      "name": "BFY.Framework.fw_CostAssumptions.f_meas",
+      "kind": "projection",
+      "module": "BFYFramework/Diffusion.lean"
+    },
+    {
+      "name": "BFY.Framework.fw_CostAssumptions.h_meas",
+      "kind": "projection",
+      "module": "BFYFramework/Diffusion.lean"
+    },
+    {
+      "name": "BFY.Framework.fw_CostAssumptions.f_growth",
+      "kind": "projection",
+      "module": "BFYFramework/Diffusion.lean"
+    },
+    {
+      "name": "BFY.Framework.fw_CostAssumptions.h_growth",
+      "kind": "projection",
+      "module": "BFYFramework/Diffusion.lean"
+    },
+    {
+      "name": "BFY.Framework.fw_runCost",
+      "kind": "def",
+      "module": "BFYFramework/Diffusion.lean"
+    },
+    {
+      "name": "BFY.Framework.fw_cost",
+      "kind": "def",
+      "module": "BFYFramework/Diffusion.lean"
+    },
+    {
+      "name": "BFY.Framework.fw_feedback_sq_le",
+      "kind": "theorem",
+      "module": "BFYFramework/Diffusion.lean"
+    },
+    {
+      "name": "BFY.Framework.eq_2_5",
+      "kind": "theorem",
+      "module": "BFYFramework/Diffusion.lean"
+    },
+    {
+      "name": "BFY.Framework.fw_runCost_intervalIntegrable",
+      "kind": "theorem",
+      "module": "BFYFramework/Diffusion.lean"
+    },
+    {
+      "name": "BFY.Framework.fw_diffProblem",
+      "kind": "def",
+      "module": "BFYFramework/Diffusion.lean"
+    },
+    {
+      "name": "BFY.Framework.fw_diff_mftc_le_mfg",
+      "kind": "theorem",
+      "module": "BFYFramework/Diffusion.lean"
+    },
+    {
+      "name": "BFY.Framework.fw_xsin_not_lipschitz",
+      "kind": "theorem",
+      "module": "BFYFramework/Diffusion.lean"
+    },
+    {
+      "name": "BFY.Framework.fw_xsin_not_sdeCoeff",
+      "kind": "theorem",
+      "module": "BFYFramework/Diffusion.lean"
+    },
+    {
+      "name": "BFY.Framework.fw_ouModel",
+      "kind": "def",
+      "module": "BFYFramework/DiffusionExamples.lean"
+    },
+    {
+      "name": "BFY.Framework.fw_ou_coeff",
+      "kind": "theorem",
+      "module": "BFYFramework/DiffusionExamples.lean"
+    },
+    {
+      "name": "BFY.Framework.fw_ou_feedback",
+      "kind": "theorem",
+      "module": "BFYFramework/DiffusionExamples.lean"
+    },
+    {
+      "name": "BFY.Framework.fw_ou_cost",
+      "kind": "theorem",
+      "module": "BFYFramework/DiffusionExamples.lean"
+    },
+    {
+      "name": "BFY.Framework.fw_ou_adm",
+      "kind": "theorem",
+      "module": "BFYFramework/DiffusionExamples.lean"
+    },
+    {
+      "name": "BFY.Framework.fw_ou_adm_bmPath",
+      "kind": "theorem",
+      "module": "BFYFramework/DiffusionExamples.lean"
+    },
+    {
+      "name": "BFY.Framework.fw_ou_cost_nonneg",
+      "kind": "theorem",
+      "module": "BFYFramework/DiffusionExamples.lean"
+    },
+    {
+      "name": "BFY.Framework.fw_ou_cost_zero",
+      "kind": "theorem",
+      "module": "BFYFramework/DiffusionExamples.lean"
+    },
+    {
+      "name": "BFY.Framework.fw_ou_mfg_mftc",
+      "kind": "theorem",
+      "module": "BFYFramework/DiffusionExamples.lean"
+    },
+    {
+      "name": "BFY.Framework.fw_ou_mfg_mftc_bmPath",
+      "kind": "theorem",
+      "module": "BFYFramework/DiffusionExamples.lean"
+    }
+  ],
+  "full_build": "passed",
+  "fresh_source_compilation": "passed",
+  "fresh_source_lint_options": [
+    "-Dlinter.mathlibStandardSet=true",
+    "-Dlinter.style.header=false"
+  ],
+  "axioms": {
+    "BFY.Framework.fw_Problem": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.Framework.fw_Problem.mk": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.Framework.fw_Problem.adm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.Framework.fw_Problem.J": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.Framework.fw_IsMFG": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.Framework.fw_IsMFTC": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.Framework.fw_bestResponse": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.Framework.fw_mfgMap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.Framework.fw_mftc_le_mfg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.Framework.fw_adm_of_isMFG_or_isMFTC": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.Framework.fw_isMFG_iff_isMFTC_of_indep": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.Framework.fw_isMFG_iff_mem_mfgMap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.Framework.fw_isMFG_iff_bestResponse": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.Framework.fw_ofLaw": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.Framework.eq_2_8": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.Framework.eq_2_12": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.Framework.eq_2_11": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.Framework.fw_toy": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.Framework.fw_toy_isMFG": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.Framework.fw_toy_isMFG_unique": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.Framework.fw_toy_isMFTC": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.Framework.fw_toy_gap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.Framework.fw_fsmProblem": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.Framework.fw_fsm_isMFG_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.Framework.fw_fsm_isMFTC_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.Framework.fw_fsm_mfgMap_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.Framework.fw_fsm_mftc_le_mfg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.Framework.fw_fsm_isMFG_iff_mem_mfgMap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.Framework.fw_fsm_twoState_exists": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.Framework.fw_ScalarModel": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.Framework.fw_ScalarModel.mk": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.Framework.fw_ScalarModel.g": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.Framework.fw_ScalarModel.sig": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.Framework.fw_ScalarModel.f": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.Framework.fw_ScalarModel.h": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.Framework.fw_CoeffAssumptions": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.Framework.fw_CoeffAssumptions.mk": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.Framework.fw_CoeffAssumptions.L_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.Framework.fw_CoeffAssumptions.g_lip": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.Framework.fw_CoeffAssumptions.g_growth": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.Framework.fw_CoeffAssumptions.sig_lip": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.Framework.fw_CoeffAssumptions.sig_bdd": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.Framework.fw_CoeffAssumptions.sig_inv_bdd": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.Framework.fw_FeedbackAssumptions": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.Framework.fw_FeedbackAssumptions.mk": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.Framework.fw_FeedbackAssumptions.lip": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.Framework.fw_FeedbackAssumptions.bound0": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.Framework.fw_FeedbackAssumptions.time": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.Framework.fw_drift": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.Framework.fw_vol": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.Framework.fw_drift_sdeCoeff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.Framework.fw_vol_sdeCoeff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.Framework.fw_IsSolution": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.Framework.eq_2_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.Framework.fw_IsLawFlow": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.Framework.fw_lawFlow_existsUnique": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.Framework.fw_lawFlow_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.Framework.fw_CostAssumptions": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.Framework.fw_CostAssumptions.mk": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.Framework.fw_CostAssumptions.f_meas": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.Framework.fw_CostAssumptions.h_meas": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.Framework.fw_CostAssumptions.f_growth": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.Framework.fw_CostAssumptions.h_growth": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.Framework.fw_runCost": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.Framework.fw_cost": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.Framework.fw_feedback_sq_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.Framework.eq_2_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.Framework.fw_runCost_intervalIntegrable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.Framework.fw_diffProblem": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.Framework.fw_diff_mftc_le_mfg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.Framework.fw_xsin_not_lipschitz": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.Framework.fw_xsin_not_sdeCoeff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.Framework.fw_ouModel": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.Framework.fw_ou_coeff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.Framework.fw_ou_feedback": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.Framework.fw_ou_cost": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.Framework.fw_ou_adm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.Framework.fw_ou_adm_bmPath": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.Framework.fw_ou_cost_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.Framework.fw_ou_cost_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.Framework.fw_ou_mfg_mftc": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.Framework.fw_ou_mfg_mftc_bmPath": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "source_sha256": {
+    "BFYFramework/Abstract.lean": "9f1109e7fb56fdbcc31a40a6e49dbd26fdf17a9021315a46bd18d0bc256e40b7",
+    "BFYFramework/FiniteState.lean": "ed697e0e4f26814db6d3d13f09cc4095582f8f1e005c113df423e0f2d630aca1",
+    "BFYFramework/Diffusion.lean": "102d8f7344ab627d490b1202dc94ee1fd738579972410b2b7142bcc8c65dac06",
+    "BFYFramework/DiffusionExamples.lean": "1347d94c94dbb4a549a0db0c626815850f70516299b6844eaf9555e523a0930a",
+    "BFYFramework.lean": "2ba6dd7e087a7559c814f813dc8fa9c332195288ad2be9214b1217ad6ccecf2c",
+    "lean-toolchain": "8733782dc070a99b312039cda424f601b80f3be6f6f512627da5ba25adc27632",
+    "lakefile.toml": "649447853de37c61ed02fa2aaf6ba010eb1ec8239289668af81ffc15d2314685",
+    "lake-manifest.json": "3826be56652e31c0fe2aca00c7679106cdbc2848ed9a4e57c32292b851f73cd7",
+    "proof-manifest.json": "ec3db7309dd62a4fbbac636ce88bd87c621dbdb022b6ed4fabc01a6041d5f8db",
+    "scripts/verify.py": "a70b1fa704dd590f937f8b37682afa88a9d85a9150065acb935c7d2c9589da3b",
+    "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+  },
+  "fresh_audit_sha256": "01cef457884f5b367e65f0da428132570c3ec76c79de6f45ce6bcd5bc123f502",
+  "lean_toolchain": "leanprover/lean4:v4.34.0",
+  "scope": "General presentation of mean field control problems (Ch 1-2): abstract MFG/MFTC definitions with the finite-state instance, and the scalar diffusion model (2.1)-(2.6) with an Ornstein-Uhlenbeck instance",
+  "source": "Alain Bensoussan, Jens Frehse and Phillip Yam, Mean Field Games and Mean Field Type Control Theory (SpringerBriefs in Mathematics, Springer, 2013), Chapter 2"
+}
