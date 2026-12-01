@@ -1,0 +1,1478 @@
+{
+  "checked_at_utc": "2026-12-01T21:26:04.405403+00:00",
+  "theorems": 105,
+  "module_theorems": {
+    "BFYFiniteStateMFG/ODE.lean": 13,
+    "BFYFiniteStateMFG/Forward.lean": 21,
+    "BFYFiniteStateMFG/Backward.lean": 8,
+    "BFYFiniteStateMFG/Model.lean": 8,
+    "BFYFiniteStateMFG/HJB.lean": 12,
+    "BFYFiniteStateMFG/Equilibrium.lean": 8,
+    "BFYFiniteStateMFG/MeanFieldTypeControl.lean": 10,
+    "BFYFiniteStateMFG/Stationary.lean": 15,
+    "BFYFiniteStateMFG/Examples.lean": 10
+  },
+  "audited_declarations": 143,
+  "declarations": [
+    {
+      "name": "BFY.FiniteStateMFG.fsm_IsSol",
+      "kind": "def",
+      "module": "BFYFiniteStateMFG/ODE.lean"
+    },
+    {
+      "name": "BFY.FiniteStateMFG.fsm_clamp",
+      "kind": "def",
+      "module": "BFYFiniteStateMFG/ODE.lean"
+    },
+    {
+      "name": "BFY.FiniteStateMFG.fsm_clamp_lipschitz",
+      "kind": "theorem",
+      "module": "BFYFiniteStateMFG/ODE.lean"
+    },
+    {
+      "name": "BFY.FiniteStateMFG.fsm_norm_clamp_le",
+      "kind": "theorem",
+      "module": "BFYFiniteStateMFG/ODE.lean"
+    },
+    {
+      "name": "BFY.FiniteStateMFG.fsm_norm_clamp_le_norm",
+      "kind": "theorem",
+      "module": "BFYFiniteStateMFG/ODE.lean"
+    },
+    {
+      "name": "BFY.FiniteStateMFG.fsm_clamp_eq",
+      "kind": "theorem",
+      "module": "BFYFiniteStateMFG/ODE.lean"
+    },
+    {
+      "name": "BFY.FiniteStateMFG.fsm_hasDerivWithinAt_Ici",
+      "kind": "theorem",
+      "module": "BFYFiniteStateMFG/ODE.lean"
+    },
+    {
+      "name": "BFY.FiniteStateMFG.fsm_hasDerivWithinAt_Iic",
+      "kind": "theorem",
+      "module": "BFYFiniteStateMFG/ODE.lean"
+    },
+    {
+      "name": "BFY.FiniteStateMFG.fsm_IsSol.continuousOn",
+      "kind": "theorem",
+      "module": "BFYFiniteStateMFG/ODE.lean"
+    },
+    {
+      "name": "BFY.FiniteStateMFG.fsm_ode_exists",
+      "kind": "theorem",
+      "module": "BFYFiniteStateMFG/ODE.lean"
+    },
+    {
+      "name": "BFY.FiniteStateMFG.fsm_ode_unique",
+      "kind": "theorem",
+      "module": "BFYFiniteStateMFG/ODE.lean"
+    },
+    {
+      "name": "BFY.FiniteStateMFG.fsm_ode_unique_backward",
+      "kind": "theorem",
+      "module": "BFYFiniteStateMFG/ODE.lean"
+    },
+    {
+      "name": "BFY.FiniteStateMFG.fsm_hasDerivWithinAt_reverse",
+      "kind": "theorem",
+      "module": "BFYFiniteStateMFG/ODE.lean"
+    },
+    {
+      "name": "BFY.FiniteStateMFG.fsm_ode_exists_backward",
+      "kind": "theorem",
+      "module": "BFYFiniteStateMFG/ODE.lean"
+    },
+    {
+      "name": "BFY.FiniteStateMFG.fsm_nonneg_of_deriv",
+      "kind": "theorem",
+      "module": "BFYFiniteStateMFG/ODE.lean"
+    },
+    {
+      "name": "BFY.FiniteStateMFG.fsm_simplex",
+      "kind": "def",
+      "module": "BFYFiniteStateMFG/Forward.lean"
+    },
+    {
+      "name": "BFY.FiniteStateMFG.fsm_convex_simplex",
+      "kind": "theorem",
+      "module": "BFYFiniteStateMFG/Forward.lean"
+    },
+    {
+      "name": "BFY.FiniteStateMFG.fsm_isClosed_simplex",
+      "kind": "theorem",
+      "module": "BFYFiniteStateMFG/Forward.lean"
+    },
+    {
+      "name": "BFY.FiniteStateMFG.fsm_isCompact_simplex",
+      "kind": "theorem",
+      "module": "BFYFiniteStateMFG/Forward.lean"
+    },
+    {
+      "name": "BFY.FiniteStateMFG.fsm_le_one_of_mem_simplex",
+      "kind": "theorem",
+      "module": "BFYFiniteStateMFG/Forward.lean"
+    },
+    {
+      "name": "BFY.FiniteStateMFG.fsm_simplex_nonempty",
+      "kind": "theorem",
+      "module": "BFYFiniteStateMFG/Forward.lean"
+    },
+    {
+      "name": "BFY.FiniteStateMFG.fsm_sum_vecMul_eq_zero",
+      "kind": "theorem",
+      "module": "BFYFiniteStateMFG/Forward.lean"
+    },
+    {
+      "name": "BFY.FiniteStateMFG.fsm_norm_vecMul_le",
+      "kind": "theorem",
+      "module": "BFYFiniteStateMFG/Forward.lean"
+    },
+    {
+      "name": "BFY.FiniteStateMFG.fsm_norm_mulVec_le",
+      "kind": "theorem",
+      "module": "BFYFiniteStateMFG/Forward.lean"
+    },
+    {
+      "name": "BFY.FiniteStateMFG.fsm_exists_entry_bound",
+      "kind": "theorem",
+      "module": "BFYFiniteStateMFG/Forward.lean"
+    },
+    {
+      "name": "BFY.FiniteStateMFG.fsm_fpField",
+      "kind": "def",
+      "module": "BFYFiniteStateMFG/Forward.lean"
+    },
+    {
+      "name": "BFY.FiniteStateMFG.fsm_fpField_lipschitz",
+      "kind": "theorem",
+      "module": "BFYFiniteStateMFG/Forward.lean"
+    },
+    {
+      "name": "BFY.FiniteStateMFG.fsm_fpField_continuousOn",
+      "kind": "theorem",
+      "module": "BFYFiniteStateMFG/Forward.lean"
+    },
+    {
+      "name": "BFY.FiniteStateMFG.fsm_fp_exists",
+      "kind": "theorem",
+      "module": "BFYFiniteStateMFG/Forward.lean"
+    },
+    {
+      "name": "BFY.FiniteStateMFG.fsm_fp_unique",
+      "kind": "theorem",
+      "module": "BFYFiniteStateMFG/Forward.lean"
+    },
+    {
+      "name": "BFY.FiniteStateMFG.fsm_hasDerivWithinAt_sum",
+      "kind": "theorem",
+      "module": "BFYFiniteStateMFG/Forward.lean"
+    },
+    {
+      "name": "BFY.FiniteStateMFG.fsm_const_of_deriv_zero",
+      "kind": "theorem",
+      "module": "BFYFiniteStateMFG/Forward.lean"
+    },
+    {
+      "name": "BFY.FiniteStateMFG.fsm_fp_sum",
+      "kind": "theorem",
+      "module": "BFYFiniteStateMFG/Forward.lean"
+    },
+    {
+      "name": "BFY.FiniteStateMFG.fsm_pos",
+      "kind": "def",
+      "module": "BFYFiniteStateMFG/Forward.lean"
+    },
+    {
+      "name": "BFY.FiniteStateMFG.fsm_pos_lipschitz",
+      "kind": "theorem",
+      "module": "BFYFiniteStateMFG/Forward.lean"
+    },
+    {
+      "name": "BFY.FiniteStateMFG.fsm_fp_nonneg",
+      "kind": "theorem",
+      "module": "BFYFiniteStateMFG/Forward.lean"
+    },
+    {
+      "name": "BFY.FiniteStateMFG.fsm_fp_isDistribution",
+      "kind": "theorem",
+      "module": "BFYFiniteStateMFG/Forward.lean"
+    },
+    {
+      "name": "BFY.FiniteStateMFG.fsm_fp_const_isSol",
+      "kind": "theorem",
+      "module": "BFYFiniteStateMFG/Forward.lean"
+    },
+    {
+      "name": "BFY.FiniteStateMFG.fsm_fp_const",
+      "kind": "theorem",
+      "module": "BFYFiniteStateMFG/Forward.lean"
+    },
+    {
+      "name": "BFY.FiniteStateMFG.fsm_bwField",
+      "kind": "def",
+      "module": "BFYFiniteStateMFG/Backward.lean"
+    },
+    {
+      "name": "BFY.FiniteStateMFG.fsm_bwField_lipschitz",
+      "kind": "theorem",
+      "module": "BFYFiniteStateMFG/Backward.lean"
+    },
+    {
+      "name": "BFY.FiniteStateMFG.fsm_bwField_continuousOn",
+      "kind": "theorem",
+      "module": "BFYFiniteStateMFG/Backward.lean"
+    },
+    {
+      "name": "BFY.FiniteStateMFG.fsm_bw_exists",
+      "kind": "theorem",
+      "module": "BFYFiniteStateMFG/Backward.lean"
+    },
+    {
+      "name": "BFY.FiniteStateMFG.fsm_bw_unique",
+      "kind": "theorem",
+      "module": "BFYFiniteStateMFG/Backward.lean"
+    },
+    {
+      "name": "BFY.FiniteStateMFG.fsm_hasDerivWithinAt_dot",
+      "kind": "theorem",
+      "module": "BFYFiniteStateMFG/Backward.lean"
+    },
+    {
+      "name": "BFY.FiniteStateMFG.fsm_duality_deriv",
+      "kind": "theorem",
+      "module": "BFYFiniteStateMFG/Backward.lean"
+    },
+    {
+      "name": "BFY.FiniteStateMFG.fsm_duality",
+      "kind": "theorem",
+      "module": "BFYFiniteStateMFG/Backward.lean"
+    },
+    {
+      "name": "BFY.FiniteStateMFG.fsm_cost_eq_initial",
+      "kind": "theorem",
+      "module": "BFYFiniteStateMFG/Backward.lean"
+    },
+    {
+      "name": "BFY.FiniteStateMFG.fsm_Model",
+      "kind": "structure",
+      "module": "BFYFiniteStateMFG/Model.lean"
+    },
+    {
+      "name": "BFY.FiniteStateMFG.fsm_Model.mk",
+      "kind": "constructor",
+      "module": "BFYFiniteStateMFG/Model.lean"
+    },
+    {
+      "name": "BFY.FiniteStateMFG.fsm_Model.Q",
+      "kind": "projection",
+      "module": "BFYFiniteStateMFG/Model.lean"
+    },
+    {
+      "name": "BFY.FiniteStateMFG.fsm_Model.f",
+      "kind": "projection",
+      "module": "BFYFiniteStateMFG/Model.lean"
+    },
+    {
+      "name": "BFY.FiniteStateMFG.fsm_Model.h",
+      "kind": "projection",
+      "module": "BFYFiniteStateMFG/Model.lean"
+    },
+    {
+      "name": "BFY.FiniteStateMFG.fsm_Model.rate_nonneg",
+      "kind": "projection",
+      "module": "BFYFiniteStateMFG/Model.lean"
+    },
+    {
+      "name": "BFY.FiniteStateMFG.fsm_Model.rate_sum",
+      "kind": "projection",
+      "module": "BFYFiniteStateMFG/Model.lean"
+    },
+    {
+      "name": "BFY.FiniteStateMFG.fsm_gen",
+      "kind": "def",
+      "module": "BFYFiniteStateMFG/Model.lean"
+    },
+    {
+      "name": "BFY.FiniteStateMFG.fsm_gen_isIntensity",
+      "kind": "theorem",
+      "module": "BFYFiniteStateMFG/Model.lean"
+    },
+    {
+      "name": "BFY.FiniteStateMFG.fsm_genPath",
+      "kind": "def",
+      "module": "BFYFiniteStateMFG/Model.lean"
+    },
+    {
+      "name": "BFY.FiniteStateMFG.fsm_lag",
+      "kind": "def",
+      "module": "BFYFiniteStateMFG/Model.lean"
+    },
+    {
+      "name": "BFY.FiniteStateMFG.fsm_ham",
+      "kind": "def",
+      "module": "BFYFiniteStateMFG/Model.lean"
+    },
+    {
+      "name": "BFY.FiniteStateMFG.fsm_ham_eq_lag",
+      "kind": "theorem",
+      "module": "BFYFiniteStateMFG/Model.lean"
+    },
+    {
+      "name": "BFY.FiniteStateMFG.fsm_lag_sub",
+      "kind": "theorem",
+      "module": "BFYFiniteStateMFG/Model.lean"
+    },
+    {
+      "name": "BFY.FiniteStateMFG.fsm_argmin",
+      "kind": "def",
+      "module": "BFYFiniteStateMFG/Model.lean"
+    },
+    {
+      "name": "BFY.FiniteStateMFG.fsm_argmin_spec",
+      "kind": "theorem",
+      "module": "BFYFiniteStateMFG/Model.lean"
+    },
+    {
+      "name": "BFY.FiniteStateMFG.fsm_ham_eq_lag_argmin",
+      "kind": "theorem",
+      "module": "BFYFiniteStateMFG/Model.lean"
+    },
+    {
+      "name": "BFY.FiniteStateMFG.fsm_ham_eq_inf'",
+      "kind": "theorem",
+      "module": "BFYFiniteStateMFG/Model.lean"
+    },
+    {
+      "name": "BFY.FiniteStateMFG.fsm_runCost",
+      "kind": "def",
+      "module": "BFYFiniteStateMFG/Model.lean"
+    },
+    {
+      "name": "BFY.FiniteStateMFG.fsm_cost",
+      "kind": "def",
+      "module": "BFYFiniteStateMFG/Model.lean"
+    },
+    {
+      "name": "BFY.FiniteStateMFG.fsm_IsLaw",
+      "kind": "def",
+      "module": "BFYFiniteStateMFG/Model.lean"
+    },
+    {
+      "name": "BFY.FiniteStateMFG.fsm_law_exists",
+      "kind": "theorem",
+      "module": "BFYFiniteStateMFG/Model.lean"
+    },
+    {
+      "name": "BFY.FiniteStateMFG.fsm_law_unique",
+      "kind": "theorem",
+      "module": "BFYFiniteStateMFG/Model.lean"
+    },
+    {
+      "name": "BFY.FiniteStateMFG.fsm_hjbField",
+      "kind": "def",
+      "module": "BFYFiniteStateMFG/HJB.lean"
+    },
+    {
+      "name": "BFY.FiniteStateMFG.fsm_abs_sum_mul_le",
+      "kind": "theorem",
+      "module": "BFYFiniteStateMFG/HJB.lean"
+    },
+    {
+      "name": "BFY.FiniteStateMFG.fsm_ham_lipschitz",
+      "kind": "theorem",
+      "module": "BFYFiniteStateMFG/HJB.lean"
+    },
+    {
+      "name": "BFY.FiniteStateMFG.fsm_exists_rate_bound",
+      "kind": "theorem",
+      "module": "BFYFiniteStateMFG/HJB.lean"
+    },
+    {
+      "name": "BFY.FiniteStateMFG.fsm_hjbField_lipschitz",
+      "kind": "theorem",
+      "module": "BFYFiniteStateMFG/HJB.lean"
+    },
+    {
+      "name": "BFY.FiniteStateMFG.fsm_hjbField_continuousOn",
+      "kind": "theorem",
+      "module": "BFYFiniteStateMFG/HJB.lean"
+    },
+    {
+      "name": "BFY.FiniteStateMFG.fsm_hjb_exists",
+      "kind": "theorem",
+      "module": "BFYFiniteStateMFG/HJB.lean"
+    },
+    {
+      "name": "BFY.FiniteStateMFG.fsm_hjb_unique",
+      "kind": "theorem",
+      "module": "BFYFiniteStateMFG/HJB.lean"
+    },
+    {
+      "name": "BFY.FiniteStateMFG.fsm_hjb_exists_feedback",
+      "kind": "theorem",
+      "module": "BFYFiniteStateMFG/HJB.lean"
+    },
+    {
+      "name": "BFY.FiniteStateMFG.fsm_hasDerivWithinAt_pairing",
+      "kind": "theorem",
+      "module": "BFYFiniteStateMFG/HJB.lean"
+    },
+    {
+      "name": "BFY.FiniteStateMFG.fsm_verification",
+      "kind": "theorem",
+      "module": "BFYFiniteStateMFG/HJB.lean"
+    },
+    {
+      "name": "BFY.FiniteStateMFG.fsm_verification_eq",
+      "kind": "theorem",
+      "module": "BFYFiniteStateMFG/HJB.lean"
+    },
+    {
+      "name": "BFY.FiniteStateMFG.eq_3_10",
+      "kind": "theorem",
+      "module": "BFYFiniteStateMFG/HJB.lean"
+    },
+    {
+      "name": "BFY.FiniteStateMFG.fsm_IsMFG",
+      "kind": "def",
+      "module": "BFYFiniteStateMFG/Equilibrium.lean"
+    },
+    {
+      "name": "BFY.FiniteStateMFG.fsm_IsMFTC",
+      "kind": "def",
+      "module": "BFYFiniteStateMFG/Equilibrium.lean"
+    },
+    {
+      "name": "BFY.FiniteStateMFG.fsm_mftc_le_mfg",
+      "kind": "theorem",
+      "module": "BFYFiniteStateMFG/Equilibrium.lean"
+    },
+    {
+      "name": "BFY.FiniteStateMFG.eq_3_11",
+      "kind": "theorem",
+      "module": "BFYFiniteStateMFG/Equilibrium.lean"
+    },
+    {
+      "name": "BFY.FiniteStateMFG.fsm_mfgMap",
+      "kind": "def",
+      "module": "BFYFiniteStateMFG/Equilibrium.lean"
+    },
+    {
+      "name": "BFY.FiniteStateMFG.fsm_isMFG_iff_mem_mfgMap",
+      "kind": "theorem",
+      "module": "BFYFiniteStateMFG/Equilibrium.lean"
+    },
+    {
+      "name": "BFY.FiniteStateMFG.fsm_IsLaw.isDistribution",
+      "kind": "theorem",
+      "module": "BFYFiniteStateMFG/Equilibrium.lean"
+    },
+    {
+      "name": "BFY.FiniteStateMFG.fsm_IsLaw.of_rates_indep",
+      "kind": "theorem",
+      "module": "BFYFiniteStateMFG/Equilibrium.lean"
+    },
+    {
+      "name": "BFY.FiniteStateMFG.fsm_runCost_sep",
+      "kind": "theorem",
+      "module": "BFYFiniteStateMFG/Equilibrium.lean"
+    },
+    {
+      "name": "BFY.FiniteStateMFG.fsm_lasryLions",
+      "kind": "theorem",
+      "module": "BFYFiniteStateMFG/Equilibrium.lean"
+    },
+    {
+      "name": "BFY.FiniteStateMFG.fsm_lasryLions_value",
+      "kind": "theorem",
+      "module": "BFYFiniteStateMFG/Equilibrium.lean"
+    },
+    {
+      "name": "BFY.FiniteStateMFG.fsm_mKernel",
+      "kind": "def",
+      "module": "BFYFiniteStateMFG/MeanFieldTypeControl.lean"
+    },
+    {
+      "name": "BFY.FiniteStateMFG.fsm_vForcing",
+      "kind": "def",
+      "module": "BFYFiniteStateMFG/MeanFieldTypeControl.lean"
+    },
+    {
+      "name": "BFY.FiniteStateMFG.fsm_IsLinFP",
+      "kind": "def",
+      "module": "BFYFiniteStateMFG/MeanFieldTypeControl.lean"
+    },
+    {
+      "name": "BFY.FiniteStateMFG.fsm_sum_swap",
+      "kind": "theorem",
+      "module": "BFYFiniteStateMFG/MeanFieldTypeControl.lean"
+    },
+    {
+      "name": "BFY.FiniteStateMFG.fsm_linFP_apply",
+      "kind": "theorem",
+      "module": "BFYFiniteStateMFG/MeanFieldTypeControl.lean"
+    },
+    {
+      "name": "BFY.FiniteStateMFG.fsm_adjCost",
+      "kind": "def",
+      "module": "BFYFiniteStateMFG/MeanFieldTypeControl.lean"
+    },
+    {
+      "name": "BFY.FiniteStateMFG.fsm_adjTerminal",
+      "kind": "def",
+      "module": "BFYFiniteStateMFG/MeanFieldTypeControl.lean"
+    },
+    {
+      "name": "BFY.FiniteStateMFG.fsm_adjoint_apply",
+      "kind": "theorem",
+      "module": "BFYFiniteStateMFG/MeanFieldTypeControl.lean"
+    },
+    {
+      "name": "BFY.FiniteStateMFG.fsm_gateauxRun",
+      "kind": "def",
+      "module": "BFYFiniteStateMFG/MeanFieldTypeControl.lean"
+    },
+    {
+      "name": "BFY.FiniteStateMFG.fsm_gateaux",
+      "kind": "def",
+      "module": "BFYFiniteStateMFG/MeanFieldTypeControl.lean"
+    },
+    {
+      "name": "BFY.FiniteStateMFG.fsm_focRun",
+      "kind": "def",
+      "module": "BFYFiniteStateMFG/MeanFieldTypeControl.lean"
+    },
+    {
+      "name": "BFY.FiniteStateMFG.eq_4_5",
+      "kind": "theorem",
+      "module": "BFYFiniteStateMFG/MeanFieldTypeControl.lean"
+    },
+    {
+      "name": "BFY.FiniteStateMFG.eq_4_7",
+      "kind": "theorem",
+      "module": "BFYFiniteStateMFG/MeanFieldTypeControl.lean"
+    },
+    {
+      "name": "BFY.FiniteStateMFG.fsm_envelope",
+      "kind": "theorem",
+      "module": "BFYFiniteStateMFG/MeanFieldTypeControl.lean"
+    },
+    {
+      "name": "BFY.FiniteStateMFG.eq_4_10",
+      "kind": "theorem",
+      "module": "BFYFiniteStateMFG/MeanFieldTypeControl.lean"
+    },
+    {
+      "name": "BFY.FiniteStateMFG.fsm_envelope_q",
+      "kind": "theorem",
+      "module": "BFYFiniteStateMFG/MeanFieldTypeControl.lean"
+    },
+    {
+      "name": "BFY.FiniteStateMFG.eq_4_15",
+      "kind": "theorem",
+      "module": "BFYFiniteStateMFG/MeanFieldTypeControl.lean"
+    },
+    {
+      "name": "BFY.FiniteStateMFG.fsm_cost_difference",
+      "kind": "theorem",
+      "module": "BFYFiniteStateMFG/MeanFieldTypeControl.lean"
+    },
+    {
+      "name": "BFY.FiniteStateMFG.fsm_resolventLaw",
+      "kind": "def",
+      "module": "BFYFiniteStateMFG/Stationary.lean"
+    },
+    {
+      "name": "BFY.FiniteStateMFG.fsm_isUnit_det",
+      "kind": "theorem",
+      "module": "BFYFiniteStateMFG/Stationary.lean"
+    },
+    {
+      "name": "BFY.FiniteStateMFG.fsm_resolventLaw_spec",
+      "kind": "theorem",
+      "module": "BFYFiniteStateMFG/Stationary.lean"
+    },
+    {
+      "name": "BFY.FiniteStateMFG.eq_7_8",
+      "kind": "theorem",
+      "module": "BFYFiniteStateMFG/Stationary.lean"
+    },
+    {
+      "name": "BFY.FiniteStateMFG.fsm_resolventLaw_unique",
+      "kind": "theorem",
+      "module": "BFYFiniteStateMFG/Stationary.lean"
+    },
+    {
+      "name": "BFY.FiniteStateMFG.fsm_resolventLaw_isDistribution",
+      "kind": "theorem",
+      "module": "BFYFiniteStateMFG/Stationary.lean"
+    },
+    {
+      "name": "BFY.FiniteStateMFG.fsm_statValue",
+      "kind": "def",
+      "module": "BFYFiniteStateMFG/Stationary.lean"
+    },
+    {
+      "name": "BFY.FiniteStateMFG.fsm_statValue_spec",
+      "kind": "theorem",
+      "module": "BFYFiniteStateMFG/Stationary.lean"
+    },
+    {
+      "name": "BFY.FiniteStateMFG.fsm_le_statValue",
+      "kind": "theorem",
+      "module": "BFYFiniteStateMFG/Stationary.lean"
+    },
+    {
+      "name": "BFY.FiniteStateMFG.eq_7_13",
+      "kind": "theorem",
+      "module": "BFYFiniteStateMFG/Stationary.lean"
+    },
+    {
+      "name": "BFY.FiniteStateMFG.fsm_statCost",
+      "kind": "def",
+      "module": "BFYFiniteStateMFG/Stationary.lean"
+    },
+    {
+      "name": "BFY.FiniteStateMFG.fsm_stat_verification",
+      "kind": "theorem",
+      "module": "BFYFiniteStateMFG/Stationary.lean"
+    },
+    {
+      "name": "BFY.FiniteStateMFG.fsm_stat_hjb_exists",
+      "kind": "theorem",
+      "module": "BFYFiniteStateMFG/Stationary.lean"
+    },
+    {
+      "name": "BFY.FiniteStateMFG.fsm_IsStatMFG",
+      "kind": "def",
+      "module": "BFYFiniteStateMFG/Stationary.lean"
+    },
+    {
+      "name": "BFY.FiniteStateMFG.eq_7_1",
+      "kind": "theorem",
+      "module": "BFYFiniteStateMFG/Stationary.lean"
+    },
+    {
+      "name": "BFY.FiniteStateMFG.eq_7_12",
+      "kind": "theorem",
+      "module": "BFYFiniteStateMFG/Stationary.lean"
+    },
+    {
+      "name": "BFY.FiniteStateMFG.fsm_statMFG_exists",
+      "kind": "theorem",
+      "module": "BFYFiniteStateMFG/Stationary.lean"
+    },
+    {
+      "name": "BFY.FiniteStateMFG.fsm_statLasryLions",
+      "kind": "theorem",
+      "module": "BFYFiniteStateMFG/Stationary.lean"
+    },
+    {
+      "name": "BFY.FiniteStateMFG.fsm_exists_invariant",
+      "kind": "theorem",
+      "module": "BFYFiniteStateMFG/Stationary.lean"
+    },
+    {
+      "name": "BFY.FiniteStateMFG.fsm_IsLaw.of_uncontrolled",
+      "kind": "theorem",
+      "module": "BFYFiniteStateMFG/Examples.lean"
+    },
+    {
+      "name": "BFY.FiniteStateMFG.fsm_mfg_exists_uncontrolled",
+      "kind": "theorem",
+      "module": "BFYFiniteStateMFG/Examples.lean"
+    },
+    {
+      "name": "BFY.FiniteStateMFG.fsm_twoState",
+      "kind": "def",
+      "module": "BFYFiniteStateMFG/Examples.lean"
+    },
+    {
+      "name": "BFY.FiniteStateMFG.fsm_twoState_strictMono",
+      "kind": "theorem",
+      "module": "BFYFiniteStateMFG/Examples.lean"
+    },
+    {
+      "name": "BFY.FiniteStateMFG.fsm_twoState_rates",
+      "kind": "theorem",
+      "module": "BFYFiniteStateMFG/Examples.lean"
+    },
+    {
+      "name": "BFY.FiniteStateMFG.fsm_twoState_sep",
+      "kind": "theorem",
+      "module": "BFYFiniteStateMFG/Examples.lean"
+    },
+    {
+      "name": "BFY.FiniteStateMFG.fsm_twoState_mfg_exists",
+      "kind": "theorem",
+      "module": "BFYFiniteStateMFG/Examples.lean"
+    },
+    {
+      "name": "BFY.FiniteStateMFG.fsm_twoState_mfg_unique",
+      "kind": "theorem",
+      "module": "BFYFiniteStateMFG/Examples.lean"
+    },
+    {
+      "name": "BFY.FiniteStateMFG.fsm_twoState_mftc",
+      "kind": "theorem",
+      "module": "BFYFiniteStateMFG/Examples.lean"
+    },
+    {
+      "name": "BFY.FiniteStateMFG.fsm_twoState_mftc_le_mfg",
+      "kind": "theorem",
+      "module": "BFYFiniteStateMFG/Examples.lean"
+    },
+    {
+      "name": "BFY.FiniteStateMFG.fsm_twoState_statMFG_exists",
+      "kind": "theorem",
+      "module": "BFYFiniteStateMFG/Examples.lean"
+    }
+  ],
+  "full_build": "passed",
+  "fresh_source_compilation": "passed",
+  "fresh_source_lint_options": [
+    "-Dlinter.mathlibStandardSet=true",
+    "-Dlinter.style.header=false"
+  ],
+  "axioms": {
+    "BFY.FiniteStateMFG.fsm_IsSol": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.FiniteStateMFG.fsm_clamp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.FiniteStateMFG.fsm_clamp_lipschitz": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.FiniteStateMFG.fsm_norm_clamp_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.FiniteStateMFG.fsm_norm_clamp_le_norm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.FiniteStateMFG.fsm_clamp_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.FiniteStateMFG.fsm_hasDerivWithinAt_Ici": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.FiniteStateMFG.fsm_hasDerivWithinAt_Iic": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.FiniteStateMFG.fsm_IsSol.continuousOn": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.FiniteStateMFG.fsm_ode_exists": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.FiniteStateMFG.fsm_ode_unique": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.FiniteStateMFG.fsm_ode_unique_backward": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.FiniteStateMFG.fsm_hasDerivWithinAt_reverse": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.FiniteStateMFG.fsm_ode_exists_backward": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.FiniteStateMFG.fsm_nonneg_of_deriv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.FiniteStateMFG.fsm_simplex": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.FiniteStateMFG.fsm_convex_simplex": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.FiniteStateMFG.fsm_isClosed_simplex": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.FiniteStateMFG.fsm_isCompact_simplex": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.FiniteStateMFG.fsm_le_one_of_mem_simplex": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.FiniteStateMFG.fsm_simplex_nonempty": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.FiniteStateMFG.fsm_sum_vecMul_eq_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.FiniteStateMFG.fsm_norm_vecMul_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.FiniteStateMFG.fsm_norm_mulVec_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.FiniteStateMFG.fsm_exists_entry_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.FiniteStateMFG.fsm_fpField": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.FiniteStateMFG.fsm_fpField_lipschitz": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.FiniteStateMFG.fsm_fpField_continuousOn": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.FiniteStateMFG.fsm_fp_exists": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.FiniteStateMFG.fsm_fp_unique": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.FiniteStateMFG.fsm_hasDerivWithinAt_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.FiniteStateMFG.fsm_const_of_deriv_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.FiniteStateMFG.fsm_fp_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.FiniteStateMFG.fsm_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.FiniteStateMFG.fsm_pos_lipschitz": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.FiniteStateMFG.fsm_fp_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.FiniteStateMFG.fsm_fp_isDistribution": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.FiniteStateMFG.fsm_fp_const_isSol": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.FiniteStateMFG.fsm_fp_const": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.FiniteStateMFG.fsm_bwField": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.FiniteStateMFG.fsm_bwField_lipschitz": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.FiniteStateMFG.fsm_bwField_continuousOn": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.FiniteStateMFG.fsm_bw_exists": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.FiniteStateMFG.fsm_bw_unique": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.FiniteStateMFG.fsm_hasDerivWithinAt_dot": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.FiniteStateMFG.fsm_duality_deriv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.FiniteStateMFG.fsm_duality": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.FiniteStateMFG.fsm_cost_eq_initial": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.FiniteStateMFG.fsm_Model": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.FiniteStateMFG.fsm_Model.mk": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.FiniteStateMFG.fsm_Model.Q": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.FiniteStateMFG.fsm_Model.f": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.FiniteStateMFG.fsm_Model.h": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.FiniteStateMFG.fsm_Model.rate_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.FiniteStateMFG.fsm_Model.rate_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.FiniteStateMFG.fsm_gen": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.FiniteStateMFG.fsm_gen_isIntensity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.FiniteStateMFG.fsm_genPath": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.FiniteStateMFG.fsm_lag": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.FiniteStateMFG.fsm_ham": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.FiniteStateMFG.fsm_ham_eq_lag": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.FiniteStateMFG.fsm_lag_sub": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.FiniteStateMFG.fsm_argmin": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.FiniteStateMFG.fsm_argmin_spec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.FiniteStateMFG.fsm_ham_eq_lag_argmin": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.FiniteStateMFG.fsm_ham_eq_inf'": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.FiniteStateMFG.fsm_runCost": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.FiniteStateMFG.fsm_cost": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.FiniteStateMFG.fsm_IsLaw": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.FiniteStateMFG.fsm_law_exists": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.FiniteStateMFG.fsm_law_unique": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.FiniteStateMFG.fsm_hjbField": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.FiniteStateMFG.fsm_abs_sum_mul_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.FiniteStateMFG.fsm_ham_lipschitz": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.FiniteStateMFG.fsm_exists_rate_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.FiniteStateMFG.fsm_hjbField_lipschitz": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.FiniteStateMFG.fsm_hjbField_continuousOn": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.FiniteStateMFG.fsm_hjb_exists": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.FiniteStateMFG.fsm_hjb_unique": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.FiniteStateMFG.fsm_hjb_exists_feedback": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.FiniteStateMFG.fsm_hasDerivWithinAt_pairing": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.FiniteStateMFG.fsm_verification": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.FiniteStateMFG.fsm_verification_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.FiniteStateMFG.eq_3_10": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.FiniteStateMFG.fsm_IsMFG": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.FiniteStateMFG.fsm_IsMFTC": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.FiniteStateMFG.fsm_mftc_le_mfg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.FiniteStateMFG.eq_3_11": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.FiniteStateMFG.fsm_mfgMap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.FiniteStateMFG.fsm_isMFG_iff_mem_mfgMap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.FiniteStateMFG.fsm_IsLaw.isDistribution": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.FiniteStateMFG.fsm_IsLaw.of_rates_indep": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.FiniteStateMFG.fsm_runCost_sep": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.FiniteStateMFG.fsm_lasryLions": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.FiniteStateMFG.fsm_lasryLions_value": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.FiniteStateMFG.fsm_mKernel": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.FiniteStateMFG.fsm_vForcing": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.FiniteStateMFG.fsm_IsLinFP": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.FiniteStateMFG.fsm_sum_swap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.FiniteStateMFG.fsm_linFP_apply": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.FiniteStateMFG.fsm_adjCost": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.FiniteStateMFG.fsm_adjTerminal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.FiniteStateMFG.fsm_adjoint_apply": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.FiniteStateMFG.fsm_gateauxRun": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.FiniteStateMFG.fsm_gateaux": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.FiniteStateMFG.fsm_focRun": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.FiniteStateMFG.eq_4_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.FiniteStateMFG.eq_4_7": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.FiniteStateMFG.fsm_envelope": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.FiniteStateMFG.eq_4_10": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.FiniteStateMFG.fsm_envelope_q": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.FiniteStateMFG.eq_4_15": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.FiniteStateMFG.fsm_cost_difference": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.FiniteStateMFG.fsm_resolventLaw": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.FiniteStateMFG.fsm_isUnit_det": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.FiniteStateMFG.fsm_resolventLaw_spec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.FiniteStateMFG.eq_7_8": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.FiniteStateMFG.fsm_resolventLaw_unique": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.FiniteStateMFG.fsm_resolventLaw_isDistribution": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.FiniteStateMFG.fsm_statValue": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.FiniteStateMFG.fsm_statValue_spec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.FiniteStateMFG.fsm_le_statValue": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.FiniteStateMFG.eq_7_13": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.FiniteStateMFG.fsm_statCost": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.FiniteStateMFG.fsm_stat_verification": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.FiniteStateMFG.fsm_stat_hjb_exists": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.FiniteStateMFG.fsm_IsStatMFG": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.FiniteStateMFG.eq_7_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.FiniteStateMFG.eq_7_12": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.FiniteStateMFG.fsm_statMFG_exists": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.FiniteStateMFG.fsm_statLasryLions": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.FiniteStateMFG.fsm_exists_invariant": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.FiniteStateMFG.fsm_IsLaw.of_uncontrolled": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.FiniteStateMFG.fsm_mfg_exists_uncontrolled": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.FiniteStateMFG.fsm_twoState": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.FiniteStateMFG.fsm_twoState_strictMono": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.FiniteStateMFG.fsm_twoState_rates": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.FiniteStateMFG.fsm_twoState_sep": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.FiniteStateMFG.fsm_twoState_mfg_exists": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.FiniteStateMFG.fsm_twoState_mfg_unique": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.FiniteStateMFG.fsm_twoState_mftc": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.FiniteStateMFG.fsm_twoState_mftc_le_mfg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.FiniteStateMFG.fsm_twoState_statMFG_exists": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "source_sha256": {
+    "BFYFiniteStateMFG/ODE.lean": "67f41d446b74c10610abdfea4c6f5d6d92b4a4923f4c5d47c8b5c0b78d4c67ff",
+    "BFYFiniteStateMFG/Forward.lean": "8d28cd2d31af80a46648390f0719983d073521390eec0d0165e776ee1d68a681",
+    "BFYFiniteStateMFG/Backward.lean": "c5701cb8ce01db110edd350718fa3ef10150eaa75e496dedff7fffa778588218",
+    "BFYFiniteStateMFG/Model.lean": "276b2617a964de2e24090f0f735989cb8c59e865ba2c3a45cddb5aa928c32692",
+    "BFYFiniteStateMFG/HJB.lean": "eeebd4d97c45993025370866dee01e50d46aa4b5659ac26a5c115e8a5237166a",
+    "BFYFiniteStateMFG/Equilibrium.lean": "83cef1422da6812837ac6036d40c72dffefbdce7fc476cb7d732fc51578c1ad2",
+    "BFYFiniteStateMFG/MeanFieldTypeControl.lean": "11e3f7b13df73a4b8208374507f4f18f477014683164901db3e317c28f640e34",
+    "BFYFiniteStateMFG/Stationary.lean": "0a93f41a6fc79e2648c1e308da154d13104fefaa980e38a8e7b39874ee08be9b",
+    "BFYFiniteStateMFG/Examples.lean": "2f69a585bb03774bbf40b13057fc1785900024e398c9f26492d1eca852af91ef",
+    "BFYFiniteStateMFG.lean": "76b439968b055f2b6c65e09ed4ee1fb5d462d6ac3da0cb24424bba771676ab03",
+    "lean-toolchain": "8733782dc070a99b312039cda424f601b80f3be6f6f512627da5ba25adc27632",
+    "lakefile.toml": "b676155f6f74159ce56125a861b040c1157e77fdba4908bfe4caa9825e315866",
+    "lake-manifest.json": "d5ff8796efa1dfc9db480d098ad0317b6e5a7ecf9ee0d3d5b0d61b2703f04f6c",
+    "proof-manifest.json": "61fb50bb8dc0f56a32d6153b01c63285a33d34a6c121e165c7778bb80fd1683c",
+    "scripts/verify.py": "a70b1fa704dd590f937f8b37682afa88a9d85a9150065acb935c7d2c9589da3b",
+    "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+  },
+  "fresh_audit_sha256": "3a1e81007072fa88e728cad23a4763695729cfde4b51959ed1e2688f64f91d78",
+  "lean_toolchain": "leanprover/lean4:v4.34.0",
+  "scope": "Finite-state continuous-time mean field games and mean field type control (tool project): forward and backward ODEs, HJB verification, MFG/MFTC, Lasry-Lions uniqueness, existence, stationary problems",
+  "source": "Alain Bensoussan, Jens Frehse and Phillip Yam, Mean Field Games and Mean Field Type Control Theory (SpringerBriefs in Mathematics, Springer, 2013), tool project (beyond the text)"
+}

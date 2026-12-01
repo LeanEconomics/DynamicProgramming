@@ -46,7 +46,7 @@ printed errors**, each checked on the image or by script.
 
 **Target.** `LeanEconomics/DynamicProgramming`, folder `BensoussanFrehseYam/` (decision 1).
 
-Status: decisions settled by the user 2026-12-02 ("Yes, as proposed": every §4 item as proposed); Phase 0 scaffold done 2026-12-02; no chapter built yet.
+Status: decisions settled by the user 2026-12-02 ("Yes, as proposed": every §4 item as proposed); Phase 0 scaffold done 2026-12-02; Projects done: F.
 
 ---
 

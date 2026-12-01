@@ -270,6 +270,7 @@ continuous-time Riccati equations) come first, then Chapters 1–10. The plan is
 
 | Project | Chapter | Checked results | Start here |
 | --- | --- | --- | --- |
+| [BensoussanFrehseYam/FiniteStateMFG](BensoussanFrehseYam/FiniteStateMFG/README.md) | Tool: finite-state mean field games | 105 theorems: global ODE existence and uniqueness on [0, T], the finite-state Fokker–Planck equation preserving probability vectors, the backward equation with the duality identity, controlled generators with the Lagrangian and Hamiltonian (3.5)–(3.7), the HJB equation with existence, a feedback for finite action sets and the verification theorem (3.10), MFG equilibria and MFTC optima (2.7)–(2.12) with MFTC cost ≤ MFG cost, the HJB–FP system (3.11), MFG as a fixed point and Lasry–Lions uniqueness, mean field type control with the adjoint (4.6), the first-order condition (4.7), the envelope results and the spike identity, and the stationary problem with the resolvent law, verification, existence by Kakutani and Lasry–Lions; a two-state model instantiates every hypothesis. Depends on Sargent–Stachurski ContinuousTime and Extensions/SetValuedFixedPoints | [Overview](BensoussanFrehseYam/FiniteStateMFG/README.md) |
 
 ## RQMC for Markov chains
 
