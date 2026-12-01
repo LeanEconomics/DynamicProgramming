@@ -5,12 +5,14 @@ Programming*, Volume 1: *Finite States* and Volume 2: *General States*; Stokey
 and Lucas with Prescott, *Recursive Methods in Economic Dynamics*; Miao,
 *Economic Dynamics in Discrete Time*; and Azzimonti, Krusell, McKay and Mukoyama,
 *Macroeconomics*; Heer and Maußner, *Dynamic General Equilibrium Modeling*; Ljungqvist
-and Sargent, *Recursive Macroeconomic Theory*; and Pissarides, *Equilibrium Unemployment Theory*. Each folder is an independent Lean/Mathlib
+and Sargent, *Recursive Macroeconomic Theory*; Pissarides, *Equilibrium Unemployment Theory*; and Bensoussan,
+Frehse and Yam, *Mean Field Games and Mean Field Type Control Theory*. Each folder is an independent Lean/Mathlib
 project for one chapter, with precise statements, a source map to the book's
 results and pages, and reproducible proof checks. Volume 1 projects live under
 `FiniteStates/`, Volume 2 under `GeneralStates/`, Stokey–Lucas–Prescott under
 `RecursiveMethods/`, Miao under `EconomicDynamics/`, Azzimonti–Krusell–McKay–Mukoyama under
-`AKMM/`, Heer–Maußner under `HeerMaussner/`, Ljungqvist–Sargent under `LjungqvistSargent/`, Pissarides under `Pissarides/`.
+`AKMM/`, Heer–Maußner under `HeerMaussner/`, Ljungqvist–Sargent under `LjungqvistSargent/`, Pissarides under `Pissarides/`,
+Bensoussan–Frehse–Yam under `BensoussanFrehseYam/`.
 Results beyond the books
 that build on them live under `Extensions/`.
 
@@ -254,6 +256,20 @@ projects through Lake `require`s instead of copying their material. The plan is 
 | [Pissarides/ParticipationHours](Pissarides/ParticipationHours/README.md) | 7 Labor Force Participation and Hours of Work | 60 theorems: participation with its partial statics (§7.1), the added- and discouraged-worker effects with secondary workers, the exact (7.16) by the mean value theorem and the sharp condition r > (θq)²/λ for the added-worker effect to dominate (§7.2), and hours of work chosen by the worker and set by Nash bargaining, with bargained hours exceeding the worker's choice and their statics (§7.3). Depends on Chapter 1 and Miao SearchAndMatching. Lean counterexample: "U/W rises as θ falls" (p. 173); (7.14) and (7.16) proved as first-order and exact mean-value statements | [Chapter overview](Pissarides/ParticipationHours/README.md) |
 | [Pissarides/Efficiency](Pissarides/Efficiency/README.md) | 8 Efficiency | 59 theorems: the job-creation planner with its Euler conditions as Hamiltonian derivatives, the Hosios condition β = η and the duration elasticities, and catching-up optimality of the steady state by a Mangasarian argument in (u, v = θu) (§8.1), rU maximised at β = η for every constant-returns matching function (uniquely under Cobb–Douglas), the job-destruction planner with R and rU never too high (§8.2), search intensity and advertising with advertising always efficient (§8.3), acceptance in stochastic matchings (§8.4), participation (§8.5) and the av/su ratio (§8.6). Depends on Chapters 1, 2 and 5–7, Miao SearchAndMatching, AKMM ContinuousTime and Ljungqvist–Sargent Chapter 29. Lean counterexample: the costate (8.33), which drops e^{−rt}p | [Chapter overview](Pissarides/Efficiency/README.md) |
 | [Pissarides/Policy](Pissarides/Policy/README.md) | 9 The Role of Policy | 121 theorems: policy instruments and the tax function (§9.1), inside and outside wages under hiring subsidies, firing taxes, taxes and benefits with labour's share β(1−T′)/(1−βT′) and the two-tier gap (§9.2), job creation with policy and the global effect of every instrument on θ (§9.3), job destruction and creation with global comparative statics (§9.4), search intensity (§9.5) and acceptance (§9.6) with policy, compensating packages with the corrected (9.57)–(9.58) (§9.7), externality-correcting packages that implement the Chapter 8 planner's steady state (§9.8), and policy design with (9.63)–(9.65) (§9.9). Depends on Chapters 1, 2, 5, 6 and 8 and Miao SearchAndMatching. Lean counterexamples: (9.57)–(9.58) without the factor p, (9.65) from a start with F ≠ H, firing taxes strictly lowering job creation (p. 218), positive revenue for any b (p. 228) | [Chapter overview](Pissarides/Policy/README.md) |
+
+## Bensoussan, Frehse and Yam
+
+Alain Bensoussan, Jens Frehse and Phillip Yam, *Mean Field Games and Mean Field Type Control
+Theory* (SpringerBriefs in Mathematics, 2013), under `BensoussanFrehseYam/`, cited by printed
+page. Each result is formalised at a stated level: fully, in finite-state continuous-time or
+linear–quadratic settings; conditionally, the book's derivation given the regularity it assumes,
+with a proved instance; or listed as out of reach of current Mathlib (Sobolev spaces on domains,
+parabolic regularity, propagation of chaos). Two tool projects (finite-state mean field games and
+continuous-time Riccati equations) come first, then Chapters 1–10. The plan is in
+[PROPOSAL-BensoussanFrehseYam.md](PROPOSAL-BensoussanFrehseYam.md).
+
+| Project | Chapter | Checked results | Start here |
+| --- | --- | --- | --- |
 
 ## RQMC for Markov chains
 
