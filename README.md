@@ -4,13 +4,13 @@ Checked dynamic programming, following Sargent and Stachurski, *Dynamic
 Programming*, Volume 1: *Finite States* and Volume 2: *General States*; Stokey
 and Lucas with Prescott, *Recursive Methods in Economic Dynamics*; Miao,
 *Economic Dynamics in Discrete Time*; and Azzimonti, Krusell, McKay and Mukoyama,
-*Macroeconomics*; Heer and Maußner, *Dynamic General Equilibrium Modeling*; and Ljungqvist
-and Sargent, *Recursive Macroeconomic Theory*. Each folder is an independent Lean/Mathlib
+*Macroeconomics*; Heer and Maußner, *Dynamic General Equilibrium Modeling*; Ljungqvist
+and Sargent, *Recursive Macroeconomic Theory*; and Pissarides, *Equilibrium Unemployment Theory*. Each folder is an independent Lean/Mathlib
 project for one chapter, with precise statements, a source map to the book's
 results and pages, and reproducible proof checks. Volume 1 projects live under
 `FiniteStates/`, Volume 2 under `GeneralStates/`, Stokey–Lucas–Prescott under
 `RecursiveMethods/`, Miao under `EconomicDynamics/`, Azzimonti–Krusell–McKay–Mukoyama under
-`AKMM/`, Heer–Maußner under `HeerMaussner/`, Ljungqvist–Sargent under `LjungqvistSargent/`.
+`AKMM/`, Heer–Maußner under `HeerMaussner/`, Ljungqvist–Sargent under `LjungqvistSargent/`, Pissarides under `Pissarides/`.
 Results beyond the books
 that build on them live under `Extensions/`.
 
@@ -232,6 +232,19 @@ is in [PROPOSAL-LjungqvistSargent.md](PROPOSAL-LjungqvistSargent.md).
 | [LjungqvistSargent/SearchMatchingLotteries](LjungqvistSargent/SearchMatchingLotteries/README.md) | 29 Search, Matching, Lotteries | 222 theorems: the Lucas–Prescott island model (§29.2) with the unique solution of (29.2.3), its monotonicity, the thresholds and a unique stationary distribution via a Doeblin theorem for finite chains, the matching model (§29.3) with the Nash wage, existence and uniqueness of θ and the Hosios condition in every form, heterogeneous jobs and separate markets with Davis's tension and Moen's result (§29.4), employment lotteries for households and firms (§29.5–29.6), layoff taxes in the lottery, island and matching models with dN/dτ < 0 and the two-tier wages (§29.7), Kiyotaki–Wright with exactly three symmetric equilibria and the welfare result (§29.8), and the analytic parts of Exercises 29.1–29.11. Depends on AKMM FrictionalLaborMarkets and LaborSupply and on Chapter 6. Corrections: the (29.7.9) "inequality", the "convex" production function of p. 1232, the p. 1248 present-value equivalence | [Chapter overview](LjungqvistSargent/SearchMatchingLotteries/README.md) |
 | [LjungqvistSargent/MatchingMechanics](LjungqvistSargent/MatchingMechanics/README.md) | 30 Matching Mechanics | 124 theorems: the fundamental-surplus template (30.2.1) by the inverse function theorem and its four applications (Nash bargaining, fixed matching cost, sticky wages, Hall–Milgrom alternating offers), the bounds on Υ and Shimer's bound, small fundamental surplus vs small match surplus (§30.2), the productivity chain of §30.3, the overlapping-generations matching market with existence of tightness by the intermediate value theorem, the planner and implementing subsidies (§30.4), and directed search with a unique block-recursive equilibrium, convergence to the infinitely-lived tightness and Hosios (§30.5). Depends on Chapter 29. Lean counterexamples: the p. 1305 identity, the planner sign of pp. 1310–11, the p. 1283 grid, and the age-monotonicity claims of pp. 1306–07 (with a corrected sufficient condition) | [Chapter overview](LjungqvistSargent/MatchingMechanics/README.md) |
 | [LjungqvistSargent/AggregateLaborSupply](LjungqvistSargent/AggregateLaborSupply/README.md) | 31 Foundations of Aggregate Labor Supply | 250 theorems: continuous-time indivisible labour by a Jensen/supergradient argument with the three cases (31.2.6) and the equivalence of time averaging and lotteries (§31.2), Prescott taxation and the social-security proposition (§31.3), experience and back-loading (§31.4), the intensive margin (§31.5), human capital with the lottery case (§31.6), earnings shocks (§31.7), the complete-markets Chang–Kim steady state with a unique z* and r < ρ raising the wage (§31.8), the Krusell et al. guess-and-verify value with every segment of the policy and the sequence-problem value despite unbounded log returns (§31.9), and the Rogerson–Wallenius and Prescott pillars with fragility (§31.11). Depends on AKMM LaborSupply. Lean counterexamples: the p. 1347 production function vs (31.8.5), the p. 1348 invariant-distribution formula, (31.4.9) and (31.6.13) as equilibria, the p. 1328 slope claim | [Chapter overview](LjungqvistSargent/AggregateLaborSupply/README.md) |
+
+## Pissarides
+
+Christopher A. Pissarides, *Equilibrium Unemployment Theory* (2nd edition, MIT Press, 2000), one
+project per chapter under `Pissarides/`, cited by the 2nd edition's pages. The book is in
+continuous time; asset-value equations are proved as stationary relations, the unemployment
+dynamics as ODEs, and optimal-control problems by Mangasarian sufficiency where they are concave.
+Chapters 1–9 are built in book order. As in the earlier programmes, projects depend on earlier
+projects through Lake `require`s instead of copying their material. The plan is in
+[PROPOSAL-Pissarides.md](PROPOSAL-Pissarides.md).
+
+| Project | Chapter | Checked results | Start here |
+| --- | --- | --- | --- |
 
 ## RQMC for Markov chains
 
