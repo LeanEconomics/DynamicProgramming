@@ -245,6 +245,7 @@ projects through Lake `require`s instead of copying their material. The plan is 
 
 | Project | Chapter | Checked results | Start here |
 | --- | --- | --- | --- |
+| [Pissarides/LaborMarket](Pissarides/LaborMarket/README.md) | 1 The Labor Market | 88 theorems: the matching function with the durations and the unemployment ODE (solution, uniqueness, convergence), the Beveridge curve falling and convex (§1.1), the asset values of jobs and workers with job creation (§1.2–1.3), Nash bargaining with the sharing rule necessary and sufficient and the wage equation (§1.4), existence and uniqueness of the steady state (θ, u, w) and comparative statics in every parameter with both vacancy signs where ambiguous (§1.5), capital with the unique k and the recursive system (§1.6), and out-of-steady-state dynamics: exponential instability of the asset values, the only bounded θ-path is the steady state, the saddle path with u converging, and the vacancy overshoot loop (§1.7). Depends on Miao SearchAndMatching and AKMM ContinuousTime. Corrections: productivity raises θ only when z > 0 (θ independent of p at z = 0), the mismatch vacancy claim, the capital-scaling remark | [Chapter overview](Pissarides/LaborMarket/README.md) |
 
 ## RQMC for Markov chains
 
