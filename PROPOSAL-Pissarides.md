@@ -43,7 +43,7 @@ algebra on the page image or a script.
 **Target.** `LeanEconomics/DynamicProgramming`, in a top-level folder `Pissarides/`, alongside
 `AKMM/`, `HeerMaussner/`, `LjungqvistSargent/` and the Miao projects, on which it depends.
 
-Status: decisions settled by the user 2026-11-29 ("Yes, as proposed": every §4 item as proposed); Phase 0 scaffold done 2026-11-29; Projects done: 1, 2, 3, 4, 5, 6, 7, 8, 9.
+Status: decisions settled by the user 2026-11-29 ("Yes, as proposed": every §4 item as proposed); Phase 0 scaffold done 2026-11-29; Projects done: 1, 2, 3, 4, 5, 6, 7, 8, 9. COMPLETE 2026-12-01: final sequential rebuild of all 9 projects passed (build, fresh source elaboration and axiom audits), 900 theorems.
 
 ---
 
