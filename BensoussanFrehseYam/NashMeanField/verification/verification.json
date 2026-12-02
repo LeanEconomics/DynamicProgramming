@@ -1,0 +1,1025 @@
+{
+  "checked_at_utc": "2026-12-02T06:18:32.671653+00:00",
+  "theorems": 47,
+  "module_theorems": {
+    "BFYNashMeanField/NashPoint.lean": 12,
+    "BFYNashMeanField/FiniteState.lean": 15,
+    "BFYNashMeanField/DualGame.lean": 9,
+    "BFYNashMeanField/Communities.lean": 8,
+    "BFYNashMeanField/ClosedLoop.lean": 3
+  },
+  "audited_declarations": 99,
+  "declarations": [
+    {
+      "name": "BFY.NashMeanField.nmf_IsNashPt",
+      "kind": "def",
+      "module": "BFYNashMeanField/NashPoint.lean"
+    },
+    {
+      "name": "BFY.NashMeanField.nmf_lagr",
+      "kind": "def",
+      "module": "BFYNashMeanField/NashPoint.lean"
+    },
+    {
+      "name": "BFY.NashMeanField.nmf_ham",
+      "kind": "def",
+      "module": "BFYNashMeanField/NashPoint.lean"
+    },
+    {
+      "name": "BFY.NashMeanField.nmf_drift",
+      "kind": "def",
+      "module": "BFYNashMeanField/NashPoint.lean"
+    },
+    {
+      "name": "BFY.NashMeanField.eq_9_2",
+      "kind": "theorem",
+      "module": "BFYNashMeanField/NashPoint.lean"
+    },
+    {
+      "name": "BFY.NashMeanField.nmf_convex_line",
+      "kind": "theorem",
+      "module": "BFYNashMeanField/NashPoint.lean"
+    },
+    {
+      "name": "BFY.NashMeanField.nmf_isNashPt_of_convex",
+      "kind": "theorem",
+      "module": "BFYNashMeanField/NashPoint.lean"
+    },
+    {
+      "name": "BFY.NashMeanField.nmf_foc_not_nashPt",
+      "kind": "theorem",
+      "module": "BFYNashMeanField/NashPoint.lean"
+    },
+    {
+      "name": "BFY.NashMeanField.nmf_nashPt_exists",
+      "kind": "theorem",
+      "module": "BFYNashMeanField/NashPoint.lean"
+    },
+    {
+      "name": "BFY.NashMeanField.nmf_envelope",
+      "kind": "theorem",
+      "module": "BFYNashMeanField/NashPoint.lean"
+    },
+    {
+      "name": "BFY.NashMeanField.nmf_envelope_of_others_fixed",
+      "kind": "theorem",
+      "module": "BFYNashMeanField/NashPoint.lean"
+    },
+    {
+      "name": "BFY.NashMeanField.nmf_lqLag",
+      "kind": "def",
+      "module": "BFYNashMeanField/NashPoint.lean"
+    },
+    {
+      "name": "BFY.NashMeanField.nmf_lqHat",
+      "kind": "def",
+      "module": "BFYNashMeanField/NashPoint.lean"
+    },
+    {
+      "name": "BFY.NashMeanField.nmf_lqLag_eq",
+      "kind": "theorem",
+      "module": "BFYNashMeanField/NashPoint.lean"
+    },
+    {
+      "name": "BFY.NashMeanField.nmf_lqLag_update",
+      "kind": "theorem",
+      "module": "BFYNashMeanField/NashPoint.lean"
+    },
+    {
+      "name": "BFY.NashMeanField.nmf_lq_isNashPt_iff",
+      "kind": "theorem",
+      "module": "BFYNashMeanField/NashPoint.lean"
+    },
+    {
+      "name": "BFY.NashMeanField.nmf_lq_nashPt_exists_box",
+      "kind": "theorem",
+      "module": "BFYNashMeanField/NashPoint.lean"
+    },
+    {
+      "name": "BFY.NashMeanField.nmf_envelope_fails",
+      "kind": "theorem",
+      "module": "BFYNashMeanField/NashPoint.lean"
+    },
+    {
+      "name": "BFY.NashMeanField.nmf_Model",
+      "kind": "structure",
+      "module": "BFYNashMeanField/FiniteState.lean"
+    },
+    {
+      "name": "BFY.NashMeanField.nmf_Model.mk",
+      "kind": "constructor",
+      "module": "BFYNashMeanField/FiniteState.lean"
+    },
+    {
+      "name": "BFY.NashMeanField.nmf_Model.Q",
+      "kind": "projection",
+      "module": "BFYNashMeanField/FiniteState.lean"
+    },
+    {
+      "name": "BFY.NashMeanField.nmf_Model.f",
+      "kind": "projection",
+      "module": "BFYNashMeanField/FiniteState.lean"
+    },
+    {
+      "name": "BFY.NashMeanField.nmf_Model.h",
+      "kind": "projection",
+      "module": "BFYNashMeanField/FiniteState.lean"
+    },
+    {
+      "name": "BFY.NashMeanField.nmf_Model.rate_nonneg",
+      "kind": "projection",
+      "module": "BFYNashMeanField/FiniteState.lean"
+    },
+    {
+      "name": "BFY.NashMeanField.nmf_Model.rate_sum",
+      "kind": "projection",
+      "module": "BFYNashMeanField/FiniteState.lean"
+    },
+    {
+      "name": "BFY.NashMeanField.nmf_ctrl",
+      "kind": "def",
+      "module": "BFYNashMeanField/FiniteState.lean"
+    },
+    {
+      "name": "BFY.NashMeanField.nmf_lag",
+      "kind": "def",
+      "module": "BFYNashMeanField/FiniteState.lean"
+    },
+    {
+      "name": "BFY.NashMeanField.nmf_gen",
+      "kind": "def",
+      "module": "BFYNashMeanField/FiniteState.lean"
+    },
+    {
+      "name": "BFY.NashMeanField.nmf_runCost",
+      "kind": "def",
+      "module": "BFYNashMeanField/FiniteState.lean"
+    },
+    {
+      "name": "BFY.NashMeanField.nmf_cost",
+      "kind": "def",
+      "module": "BFYNashMeanField/FiniteState.lean"
+    },
+    {
+      "name": "BFY.NashMeanField.nmf_IsLaw",
+      "kind": "def",
+      "module": "BFYNashMeanField/FiniteState.lean"
+    },
+    {
+      "name": "BFY.NashMeanField.nmf_IsNash",
+      "kind": "def",
+      "module": "BFYNashMeanField/FiniteState.lean"
+    },
+    {
+      "name": "BFY.NashMeanField.nmf_IsMFNash",
+      "kind": "def",
+      "module": "BFYNashMeanField/FiniteState.lean"
+    },
+    {
+      "name": "BFY.NashMeanField.nmf_IsHJB",
+      "kind": "def",
+      "module": "BFYNashMeanField/FiniteState.lean"
+    },
+    {
+      "name": "BFY.NashMeanField.nmf_IsSystem",
+      "kind": "def",
+      "module": "BFYNashMeanField/FiniteState.lean"
+    },
+    {
+      "name": "BFY.NashMeanField.nmf_clock",
+      "kind": "def",
+      "module": "BFYNashMeanField/FiniteState.lean"
+    },
+    {
+      "name": "BFY.NashMeanField.nmf_devModel",
+      "kind": "def",
+      "module": "BFYNashMeanField/FiniteState.lean"
+    },
+    {
+      "name": "BFY.NashMeanField.nmf_ctrl_update",
+      "kind": "theorem",
+      "module": "BFYNashMeanField/FiniteState.lean"
+    },
+    {
+      "name": "BFY.NashMeanField.nmf_devModel_gen",
+      "kind": "theorem",
+      "module": "BFYNashMeanField/FiniteState.lean"
+    },
+    {
+      "name": "BFY.NashMeanField.nmf_devModel_runCost",
+      "kind": "theorem",
+      "module": "BFYNashMeanField/FiniteState.lean"
+    },
+    {
+      "name": "BFY.NashMeanField.nmf_devModel_cost",
+      "kind": "theorem",
+      "module": "BFYNashMeanField/FiniteState.lean"
+    },
+    {
+      "name": "BFY.NashMeanField.nmf_devModel_lag",
+      "kind": "theorem",
+      "module": "BFYNashMeanField/FiniteState.lean"
+    },
+    {
+      "name": "BFY.NashMeanField.eq_9_19",
+      "kind": "theorem",
+      "module": "BFYNashMeanField/FiniteState.lean"
+    },
+    {
+      "name": "BFY.NashMeanField.eq_9_22",
+      "kind": "theorem",
+      "module": "BFYNashMeanField/FiniteState.lean"
+    },
+    {
+      "name": "BFY.NashMeanField.eq_9_5",
+      "kind": "theorem",
+      "module": "BFYNashMeanField/FiniteState.lean"
+    },
+    {
+      "name": "BFY.NashMeanField.nmf_law_exists",
+      "kind": "theorem",
+      "module": "BFYNashMeanField/FiniteState.lean"
+    },
+    {
+      "name": "BFY.NashMeanField.nmf_basic",
+      "kind": "def",
+      "module": "BFYNashMeanField/FiniteState.lean"
+    },
+    {
+      "name": "BFY.NashMeanField.nmf_basic_lag",
+      "kind": "theorem",
+      "module": "BFYNashMeanField/FiniteState.lean"
+    },
+    {
+      "name": "BFY.NashMeanField.nmf_ceF",
+      "kind": "def",
+      "module": "BFYNashMeanField/FiniteState.lean"
+    },
+    {
+      "name": "BFY.NashMeanField.nmf_ceModel",
+      "kind": "def",
+      "module": "BFYNashMeanField/FiniteState.lean"
+    },
+    {
+      "name": "BFY.NashMeanField.nmf_foc_not_nash",
+      "kind": "theorem",
+      "module": "BFYNashMeanField/FiniteState.lean"
+    },
+    {
+      "name": "BFY.NashMeanField.nmf_system_exists_uncontrolled",
+      "kind": "theorem",
+      "module": "BFYNashMeanField/FiniteState.lean"
+    },
+    {
+      "name": "BFY.NashMeanField.nmf_isNashPt_subtype",
+      "kind": "theorem",
+      "module": "BFYNashMeanField/FiniteState.lean"
+    },
+    {
+      "name": "BFY.NashMeanField.nmf_exQ",
+      "kind": "def",
+      "module": "BFYNashMeanField/FiniteState.lean"
+    },
+    {
+      "name": "BFY.NashMeanField.nmf_exF",
+      "kind": "def",
+      "module": "BFYNashMeanField/FiniteState.lean"
+    },
+    {
+      "name": "BFY.NashMeanField.nmf_exModel",
+      "kind": "def",
+      "module": "BFYNashMeanField/FiniteState.lean"
+    },
+    {
+      "name": "BFY.NashMeanField.nmf_exModel_system_exists",
+      "kind": "theorem",
+      "module": "BFYNashMeanField/FiniteState.lean"
+    },
+    {
+      "name": "BFY.NashMeanField.nmf_exModel_mfNash_exists",
+      "kind": "theorem",
+      "module": "BFYNashMeanField/FiniteState.lean"
+    },
+    {
+      "name": "BFY.NashMeanField.nmf_dualGen",
+      "kind": "def",
+      "module": "BFYNashMeanField/DualGame.lean"
+    },
+    {
+      "name": "BFY.NashMeanField.nmf_IsDualLaw",
+      "kind": "def",
+      "module": "BFYNashMeanField/DualGame.lean"
+    },
+    {
+      "name": "BFY.NashMeanField.nmf_dualRun",
+      "kind": "def",
+      "module": "BFYNashMeanField/DualGame.lean"
+    },
+    {
+      "name": "BFY.NashMeanField.nmf_dualCost",
+      "kind": "def",
+      "module": "BFYNashMeanField/DualGame.lean"
+    },
+    {
+      "name": "BFY.NashMeanField.nmf_forcing",
+      "kind": "def",
+      "module": "BFYNashMeanField/DualGame.lean"
+    },
+    {
+      "name": "BFY.NashMeanField.nmf_IsLinFP",
+      "kind": "def",
+      "module": "BFYNashMeanField/DualGame.lean"
+    },
+    {
+      "name": "BFY.NashMeanField.nmf_gateauxRun",
+      "kind": "def",
+      "module": "BFYNashMeanField/DualGame.lean"
+    },
+    {
+      "name": "BFY.NashMeanField.nmf_gateaux",
+      "kind": "def",
+      "module": "BFYNashMeanField/DualGame.lean"
+    },
+    {
+      "name": "BFY.NashMeanField.nmf_adjCost",
+      "kind": "def",
+      "module": "BFYNashMeanField/DualGame.lean"
+    },
+    {
+      "name": "BFY.NashMeanField.nmf_focRun",
+      "kind": "def",
+      "module": "BFYNashMeanField/DualGame.lean"
+    },
+    {
+      "name": "BFY.NashMeanField.eq_9_14",
+      "kind": "theorem",
+      "module": "BFYNashMeanField/DualGame.lean"
+    },
+    {
+      "name": "BFY.NashMeanField.nmf_linFP_exists",
+      "kind": "theorem",
+      "module": "BFYNashMeanField/DualGame.lean"
+    },
+    {
+      "name": "BFY.NashMeanField.nmf_zQ",
+      "kind": "def",
+      "module": "BFYNashMeanField/DualGame.lean"
+    },
+    {
+      "name": "BFY.NashMeanField.nmf_zv",
+      "kind": "def",
+      "module": "BFYNashMeanField/DualGame.lean"
+    },
+    {
+      "name": "BFY.NashMeanField.nmf_oneF",
+      "kind": "def",
+      "module": "BFYNashMeanField/DualGame.lean"
+    },
+    {
+      "name": "BFY.NashMeanField.nmf_eq_9_12_printed",
+      "kind": "theorem",
+      "module": "BFYNashMeanField/DualGame.lean"
+    },
+    {
+      "name": "BFY.NashMeanField.nmf_dual_foc",
+      "kind": "theorem",
+      "module": "BFYNashMeanField/DualGame.lean"
+    },
+    {
+      "name": "BFY.NashMeanField.nmf_IsSubgrad",
+      "kind": "def",
+      "module": "BFYNashMeanField/DualGame.lean"
+    },
+    {
+      "name": "BFY.NashMeanField.nmf_isSubgrad_of_convex",
+      "kind": "theorem",
+      "module": "BFYNashMeanField/DualGame.lean"
+    },
+    {
+      "name": "BFY.NashMeanField.nmf_quadPot",
+      "kind": "def",
+      "module": "BFYNashMeanField/DualGame.lean"
+    },
+    {
+      "name": "BFY.NashMeanField.nmf_quadPot_subgrad",
+      "kind": "theorem",
+      "module": "BFYNashMeanField/DualGame.lean"
+    },
+    {
+      "name": "BFY.NashMeanField.nmf_IsDualNash",
+      "kind": "def",
+      "module": "BFYNashMeanField/DualGame.lean"
+    },
+    {
+      "name": "BFY.NashMeanField.nmf_dual_nash",
+      "kind": "theorem",
+      "module": "BFYNashMeanField/DualGame.lean"
+    },
+    {
+      "name": "BFY.NashMeanField.nmf_foc_not_dualNash",
+      "kind": "theorem",
+      "module": "BFYNashMeanField/DualGame.lean"
+    },
+    {
+      "name": "BFY.NashMeanField.nmf_exModel_dualNash",
+      "kind": "theorem",
+      "module": "BFYNashMeanField/DualGame.lean"
+    },
+    {
+      "name": "BFY.NashMeanField.nmf_commTraj",
+      "kind": "def",
+      "module": "BFYNashMeanField/Communities.lean"
+    },
+    {
+      "name": "BFY.NashMeanField.nmf_commJ",
+      "kind": "def",
+      "module": "BFYNashMeanField/Communities.lean"
+    },
+    {
+      "name": "BFY.NashMeanField.nmf_commTraj_eq",
+      "kind": "theorem",
+      "module": "BFYNashMeanField/Communities.lean"
+    },
+    {
+      "name": "BFY.NashMeanField.nmf_commJ_eq",
+      "kind": "theorem",
+      "module": "BFYNashMeanField/Communities.lean"
+    },
+    {
+      "name": "BFY.NashMeanField.nmf_IsCommEpsNash",
+      "kind": "def",
+      "module": "BFYNashMeanField/Communities.lean"
+    },
+    {
+      "name": "BFY.NashMeanField.nmf_admC",
+      "kind": "def",
+      "module": "BFYNashMeanField/Communities.lean"
+    },
+    {
+      "name": "BFY.NashMeanField.nmf_dev_profile",
+      "kind": "theorem",
+      "module": "BFYNashMeanField/Communities.lean"
+    },
+    {
+      "name": "BFY.NashMeanField.eq_9_28",
+      "kind": "theorem",
+      "module": "BFYNashMeanField/Communities.lean"
+    },
+    {
+      "name": "BFY.NashMeanField.nmf_comm_value_rate",
+      "kind": "theorem",
+      "module": "BFYNashMeanField/Communities.lean"
+    },
+    {
+      "name": "BFY.NashMeanField.nmf_commPull",
+      "kind": "def",
+      "module": "BFYNashMeanField/Communities.lean"
+    },
+    {
+      "name": "BFY.NashMeanField.nmf_dtHyp_pull",
+      "kind": "theorem",
+      "module": "BFYNashMeanField/Communities.lean"
+    },
+    {
+      "name": "BFY.NashMeanField.nmf_traj_pull",
+      "kind": "theorem",
+      "module": "BFYNashMeanField/Communities.lean"
+    },
+    {
+      "name": "BFY.NashMeanField.nmf_eq_9_28_example",
+      "kind": "theorem",
+      "module": "BFYNashMeanField/Communities.lean"
+    },
+    {
+      "name": "BFY.NashMeanField.nmf_cl_drift_eq",
+      "kind": "theorem",
+      "module": "BFYNashMeanField/ClosedLoop.lean"
+    },
+    {
+      "name": "BFY.NashMeanField.eq_9_20_closedLoop",
+      "kind": "theorem",
+      "module": "BFYNashMeanField/ClosedLoop.lean"
+    },
+    {
+      "name": "BFY.NashMeanField.eq_9_20_bmPath",
+      "kind": "theorem",
+      "module": "BFYNashMeanField/ClosedLoop.lean"
+    }
+  ],
+  "full_build": "passed",
+  "fresh_source_compilation": "passed",
+  "fresh_source_lint_options": [
+    "-Dlinter.mathlibStandardSet=true",
+    "-Dlinter.style.header=false"
+  ],
+  "axioms": {
+    "BFY.NashMeanField.nmf_IsNashPt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.NashMeanField.nmf_lagr": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.NashMeanField.nmf_ham": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.NashMeanField.nmf_drift": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.NashMeanField.eq_9_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.NashMeanField.nmf_convex_line": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.NashMeanField.nmf_isNashPt_of_convex": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.NashMeanField.nmf_foc_not_nashPt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.NashMeanField.nmf_nashPt_exists": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.NashMeanField.nmf_envelope": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.NashMeanField.nmf_envelope_of_others_fixed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.NashMeanField.nmf_lqLag": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.NashMeanField.nmf_lqHat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.NashMeanField.nmf_lqLag_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.NashMeanField.nmf_lqLag_update": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.NashMeanField.nmf_lq_isNashPt_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.NashMeanField.nmf_lq_nashPt_exists_box": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.NashMeanField.nmf_envelope_fails": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.NashMeanField.nmf_Model": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.NashMeanField.nmf_Model.mk": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.NashMeanField.nmf_Model.Q": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.NashMeanField.nmf_Model.f": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.NashMeanField.nmf_Model.h": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.NashMeanField.nmf_Model.rate_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.NashMeanField.nmf_Model.rate_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.NashMeanField.nmf_ctrl": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.NashMeanField.nmf_lag": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.NashMeanField.nmf_gen": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.NashMeanField.nmf_runCost": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.NashMeanField.nmf_cost": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.NashMeanField.nmf_IsLaw": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.NashMeanField.nmf_IsNash": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.NashMeanField.nmf_IsMFNash": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.NashMeanField.nmf_IsHJB": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.NashMeanField.nmf_IsSystem": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.NashMeanField.nmf_clock": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.NashMeanField.nmf_devModel": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.NashMeanField.nmf_ctrl_update": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.NashMeanField.nmf_devModel_gen": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.NashMeanField.nmf_devModel_runCost": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.NashMeanField.nmf_devModel_cost": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.NashMeanField.nmf_devModel_lag": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.NashMeanField.eq_9_19": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.NashMeanField.eq_9_22": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.NashMeanField.eq_9_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.NashMeanField.nmf_law_exists": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.NashMeanField.nmf_basic": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.NashMeanField.nmf_basic_lag": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.NashMeanField.nmf_ceF": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.NashMeanField.nmf_ceModel": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.NashMeanField.nmf_foc_not_nash": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.NashMeanField.nmf_system_exists_uncontrolled": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.NashMeanField.nmf_isNashPt_subtype": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.NashMeanField.nmf_exQ": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.NashMeanField.nmf_exF": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.NashMeanField.nmf_exModel": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.NashMeanField.nmf_exModel_system_exists": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.NashMeanField.nmf_exModel_mfNash_exists": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.NashMeanField.nmf_dualGen": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.NashMeanField.nmf_IsDualLaw": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.NashMeanField.nmf_dualRun": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.NashMeanField.nmf_dualCost": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.NashMeanField.nmf_forcing": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.NashMeanField.nmf_IsLinFP": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.NashMeanField.nmf_gateauxRun": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.NashMeanField.nmf_gateaux": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.NashMeanField.nmf_adjCost": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.NashMeanField.nmf_focRun": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.NashMeanField.eq_9_14": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.NashMeanField.nmf_linFP_exists": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.NashMeanField.nmf_zQ": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.NashMeanField.nmf_zv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.NashMeanField.nmf_oneF": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.NashMeanField.nmf_eq_9_12_printed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.NashMeanField.nmf_dual_foc": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.NashMeanField.nmf_IsSubgrad": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.NashMeanField.nmf_isSubgrad_of_convex": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.NashMeanField.nmf_quadPot": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.NashMeanField.nmf_quadPot_subgrad": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.NashMeanField.nmf_IsDualNash": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.NashMeanField.nmf_dual_nash": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.NashMeanField.nmf_foc_not_dualNash": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.NashMeanField.nmf_exModel_dualNash": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.NashMeanField.nmf_commTraj": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.NashMeanField.nmf_commJ": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.NashMeanField.nmf_commTraj_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.NashMeanField.nmf_commJ_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.NashMeanField.nmf_IsCommEpsNash": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.NashMeanField.nmf_admC": [],
+    "BFY.NashMeanField.nmf_dev_profile": [
+      "propext",
+      "Quot.sound"
+    ],
+    "BFY.NashMeanField.eq_9_28": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.NashMeanField.nmf_comm_value_rate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.NashMeanField.nmf_commPull": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.NashMeanField.nmf_dtHyp_pull": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.NashMeanField.nmf_traj_pull": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.NashMeanField.nmf_eq_9_28_example": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.NashMeanField.nmf_cl_drift_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.NashMeanField.eq_9_20_closedLoop": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.NashMeanField.eq_9_20_bmPath": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "source_sha256": {
+    "BFYNashMeanField/NashPoint.lean": "947171377d0341ce7352fbc8bc31fa096f7542459b49865e02f4a25546860f43",
+    "BFYNashMeanField/FiniteState.lean": "eaf67b4c638f6fd68fe1cadf4f889a60fbca3510390e2ddf04f424fbbe5c868f",
+    "BFYNashMeanField/DualGame.lean": "ef00c0e74cf0b10e7a4474d0cd119067bdf0e4de00b33ff4446507c18397f4e6",
+    "BFYNashMeanField/Communities.lean": "13f7797e57b8ba8504e85b30c5bd972b9c246446349d4cbcab989c8861eb1d45",
+    "BFYNashMeanField/ClosedLoop.lean": "6d15e5a93cdc650cae2402da362a3fb8c38a46e83615c9c8b8ca005338e6ebf7",
+    "BFYNashMeanField.lean": "a47018dfb149e01c7bd13ce4fd0cce799f4ac91c7a424dcb40c8ab64e834bd8f",
+    "lean-toolchain": "8733782dc070a99b312039cda424f601b80f3be6f6f512627da5ba25adc27632",
+    "lakefile.toml": "5427bc865b9d94a329dff659528a72e079b8c49c9aad0eb585a2cd13eed2f34a",
+    "lake-manifest.json": "a362c15197e170ff3a1b03d55cd21ca470a9d6cc1cfd4ef1ff37604c1f94fa93",
+    "proof-manifest.json": "864851c14047971c337568851a029132cd2bb54dd97df763785ade3ef5807010",
+    "scripts/verify.py": "a70b1fa704dd590f937f8b37682afa88a9d85a9150065acb935c7d2c9589da3b",
+    "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+  },
+  "fresh_audit_sha256": "be02c36995ebfd122505858e0600a3ee3c06db5d5b619f08f41d8f965cba7dac",
+  "lean_toolchain": "leanprover/lean4:v4.34.0",
+  "scope": "Nash differential games with mean field effect (Ch 9): Nash points of the Lagrangians (existence by Kakutani, the corrected envelope identity), the finite-state system of N HJB-FP pairs and its verification, the dual game with the Gateaux derivative and a sufficient condition for Nash, the epsilon-Nash equilibrium for large communities with rate, and the scalar closed loop",
+  "source": "Alain Bensoussan, Jens Frehse and Phillip Yam, Mean Field Games and Mean Field Type Control Theory (SpringerBriefs in Mathematics, Springer, 2013), Chapter 9"
+}
