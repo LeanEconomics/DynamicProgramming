@@ -1,0 +1,1090 @@
+{
+  "checked_at_utc": "2026-12-02T07:02:55.707706+00:00",
+  "theorems": 97,
+  "module_theorems": {
+    "BFYRiccatiODE/Basic.lean": 27,
+    "BFYRiccatiODE/Verification.lean": 16,
+    "BFYRiccatiODE/Global.lean": 14,
+    "BFYRiccatiODE/Companion.lean": 12,
+    "BFYRiccatiODE/Scalar.lean": 28
+  },
+  "audited_declarations": 105,
+  "declarations": [
+    {
+      "name": "BFY.RiccatiODE.ric_vec",
+      "kind": "def",
+      "module": "BFYRiccatiODE/Basic.lean"
+    },
+    {
+      "name": "BFY.RiccatiODE.ric_field",
+      "kind": "def",
+      "module": "BFYRiccatiODE/Basic.lean"
+    },
+    {
+      "name": "BFY.RiccatiODE.ric_vfield",
+      "kind": "def",
+      "module": "BFYRiccatiODE/Basic.lean"
+    },
+    {
+      "name": "BFY.RiccatiODE.ric_IsSol",
+      "kind": "def",
+      "module": "BFYRiccatiODE/Basic.lean"
+    },
+    {
+      "name": "BFY.RiccatiODE.ric_vec_injective",
+      "kind": "theorem",
+      "module": "BFYRiccatiODE/Basic.lean"
+    },
+    {
+      "name": "BFY.RiccatiODE.ric_vec_add",
+      "kind": "theorem",
+      "module": "BFYRiccatiODE/Basic.lean"
+    },
+    {
+      "name": "BFY.RiccatiODE.ric_vec_sub",
+      "kind": "theorem",
+      "module": "BFYRiccatiODE/Basic.lean"
+    },
+    {
+      "name": "BFY.RiccatiODE.ric_vec_neg",
+      "kind": "theorem",
+      "module": "BFYRiccatiODE/Basic.lean"
+    },
+    {
+      "name": "BFY.RiccatiODE.ric_abs_entry_le",
+      "kind": "theorem",
+      "module": "BFYRiccatiODE/Basic.lean"
+    },
+    {
+      "name": "BFY.RiccatiODE.ric_norm_mul_le",
+      "kind": "theorem",
+      "module": "BFYRiccatiODE/Basic.lean"
+    },
+    {
+      "name": "BFY.RiccatiODE.ric_norm_mulVec_le",
+      "kind": "theorem",
+      "module": "BFYRiccatiODE/Basic.lean"
+    },
+    {
+      "name": "BFY.RiccatiODE.ric_abs_dot_le",
+      "kind": "theorem",
+      "module": "BFYRiccatiODE/Basic.lean"
+    },
+    {
+      "name": "BFY.RiccatiODE.ric_lip",
+      "kind": "def",
+      "module": "BFYRiccatiODE/Basic.lean"
+    },
+    {
+      "name": "BFY.RiccatiODE.ric_lip_nonneg",
+      "kind": "theorem",
+      "module": "BFYRiccatiODE/Basic.lean"
+    },
+    {
+      "name": "BFY.RiccatiODE.ric_field_sub",
+      "kind": "theorem",
+      "module": "BFYRiccatiODE/Basic.lean"
+    },
+    {
+      "name": "BFY.RiccatiODE.ric_field_lipschitz",
+      "kind": "theorem",
+      "module": "BFYRiccatiODE/Basic.lean"
+    },
+    {
+      "name": "BFY.RiccatiODE.ric_vfield_vec",
+      "kind": "theorem",
+      "module": "BFYRiccatiODE/Basic.lean"
+    },
+    {
+      "name": "BFY.RiccatiODE.ric_vfield_lipschitzOnWith",
+      "kind": "theorem",
+      "module": "BFYRiccatiODE/Basic.lean"
+    },
+    {
+      "name": "BFY.RiccatiODE.ric_vfield_clamp_lipschitz",
+      "kind": "theorem",
+      "module": "BFYRiccatiODE/Basic.lean"
+    },
+    {
+      "name": "BFY.RiccatiODE.ric_hasDerivWithinAt_entry",
+      "kind": "theorem",
+      "module": "BFYRiccatiODE/Basic.lean"
+    },
+    {
+      "name": "BFY.RiccatiODE.ric_hasDerivWithinAt_mulVec",
+      "kind": "theorem",
+      "module": "BFYRiccatiODE/Basic.lean"
+    },
+    {
+      "name": "BFY.RiccatiODE.ric_hasDerivWithinAt_const_mulVec",
+      "kind": "theorem",
+      "module": "BFYRiccatiODE/Basic.lean"
+    },
+    {
+      "name": "BFY.RiccatiODE.ric_hasDerivWithinAt_dot",
+      "kind": "theorem",
+      "module": "BFYRiccatiODE/Basic.lean"
+    },
+    {
+      "name": "BFY.RiccatiODE.ric_continuousOn_mulVec",
+      "kind": "theorem",
+      "module": "BFYRiccatiODE/Basic.lean"
+    },
+    {
+      "name": "BFY.RiccatiODE.ric_continuousOn_dot",
+      "kind": "theorem",
+      "module": "BFYRiccatiODE/Basic.lean"
+    },
+    {
+      "name": "BFY.RiccatiODE.ric_IsSol.continuousOn",
+      "kind": "theorem",
+      "module": "BFYRiccatiODE/Basic.lean"
+    },
+    {
+      "name": "BFY.RiccatiODE.ric_IsSol.mono",
+      "kind": "theorem",
+      "module": "BFYRiccatiODE/Basic.lean"
+    },
+    {
+      "name": "BFY.RiccatiODE.ric_unique",
+      "kind": "theorem",
+      "module": "BFYRiccatiODE/Basic.lean"
+    },
+    {
+      "name": "BFY.RiccatiODE.ric_field_transpose",
+      "kind": "theorem",
+      "module": "BFYRiccatiODE/Basic.lean"
+    },
+    {
+      "name": "BFY.RiccatiODE.ric_symm",
+      "kind": "theorem",
+      "module": "BFYRiccatiODE/Basic.lean"
+    },
+    {
+      "name": "BFY.RiccatiODE.ric_linear_exists",
+      "kind": "theorem",
+      "module": "BFYRiccatiODE/Basic.lean"
+    },
+    {
+      "name": "BFY.RiccatiODE.ric_local_exists",
+      "kind": "theorem",
+      "module": "BFYRiccatiODE/Basic.lean"
+    },
+    {
+      "name": "BFY.RiccatiODE.ric_dot_mulVec_symm",
+      "kind": "theorem",
+      "module": "BFYRiccatiODE/Verification.lean"
+    },
+    {
+      "name": "BFY.RiccatiODE.ric_dot_mulVec_rect",
+      "kind": "theorem",
+      "module": "BFYRiccatiODE/Verification.lean"
+    },
+    {
+      "name": "BFY.RiccatiODE.ric_dot_transpose",
+      "kind": "theorem",
+      "module": "BFYRiccatiODE/Verification.lean"
+    },
+    {
+      "name": "BFY.RiccatiODE.ric_square",
+      "kind": "theorem",
+      "module": "BFYRiccatiODE/Verification.lean"
+    },
+    {
+      "name": "BFY.RiccatiODE.ric_continuousOn_const_mulVec",
+      "kind": "theorem",
+      "module": "BFYRiccatiODE/Verification.lean"
+    },
+    {
+      "name": "BFY.RiccatiODE.ric_continuousOn_const_mul",
+      "kind": "theorem",
+      "module": "BFYRiccatiODE/Verification.lean"
+    },
+    {
+      "name": "BFY.RiccatiODE.ric_cost",
+      "kind": "def",
+      "module": "BFYRiccatiODE/Verification.lean"
+    },
+    {
+      "name": "BFY.RiccatiODE.ric_N_symm",
+      "kind": "theorem",
+      "module": "BFYRiccatiODE/Verification.lean"
+    },
+    {
+      "name": "BFY.RiccatiODE.ric_verification",
+      "kind": "theorem",
+      "module": "BFYRiccatiODE/Verification.lean"
+    },
+    {
+      "name": "BFY.RiccatiODE.ric_transpose_of_isHermitian",
+      "kind": "theorem",
+      "module": "BFYRiccatiODE/Verification.lean"
+    },
+    {
+      "name": "BFY.RiccatiODE.ric_isUnit_det",
+      "kind": "theorem",
+      "module": "BFYRiccatiODE/Verification.lean"
+    },
+    {
+      "name": "BFY.RiccatiODE.ric_value_le_cost",
+      "kind": "theorem",
+      "module": "BFYRiccatiODE/Verification.lean"
+    },
+    {
+      "name": "BFY.RiccatiODE.ric_cost_feedback",
+      "kind": "theorem",
+      "module": "BFYRiccatiODE/Verification.lean"
+    },
+    {
+      "name": "BFY.RiccatiODE.ric_closedLoop_exists",
+      "kind": "theorem",
+      "module": "BFYRiccatiODE/Verification.lean"
+    },
+    {
+      "name": "BFY.RiccatiODE.ric_value_attained",
+      "kind": "theorem",
+      "module": "BFYRiccatiODE/Verification.lean"
+    },
+    {
+      "name": "BFY.RiccatiODE.ric_companion_zero",
+      "kind": "theorem",
+      "module": "BFYRiccatiODE/Verification.lean"
+    },
+    {
+      "name": "BFY.RiccatiODE.ric_posSemidef",
+      "kind": "theorem",
+      "module": "BFYRiccatiODE/Verification.lean"
+    },
+    {
+      "name": "BFY.RiccatiODE.ric_quad_single",
+      "kind": "theorem",
+      "module": "BFYRiccatiODE/Global.lean"
+    },
+    {
+      "name": "BFY.RiccatiODE.ric_norm_single_add_le",
+      "kind": "theorem",
+      "module": "BFYRiccatiODE/Global.lean"
+    },
+    {
+      "name": "BFY.RiccatiODE.ric_entry_bound",
+      "kind": "theorem",
+      "module": "BFYRiccatiODE/Global.lean"
+    },
+    {
+      "name": "BFY.RiccatiODE.ric_bound",
+      "kind": "def",
+      "module": "BFYRiccatiODE/Global.lean"
+    },
+    {
+      "name": "BFY.RiccatiODE.ric_bound_nonneg",
+      "kind": "theorem",
+      "module": "BFYRiccatiODE/Global.lean"
+    },
+    {
+      "name": "BFY.RiccatiODE.ric_abs_quad_le",
+      "kind": "theorem",
+      "module": "BFYRiccatiODE/Global.lean"
+    },
+    {
+      "name": "BFY.RiccatiODE.ric_norm_QT_le",
+      "kind": "theorem",
+      "module": "BFYRiccatiODE/Global.lean"
+    },
+    {
+      "name": "BFY.RiccatiODE.ric_zero_control_norm",
+      "kind": "theorem",
+      "module": "BFYRiccatiODE/Global.lean"
+    },
+    {
+      "name": "BFY.RiccatiODE.ric_apriori",
+      "kind": "theorem",
+      "module": "BFYRiccatiODE/Global.lean"
+    },
+    {
+      "name": "BFY.RiccatiODE.ric_global_exists",
+      "kind": "theorem",
+      "module": "BFYRiccatiODE/Global.lean"
+    },
+    {
+      "name": "BFY.RiccatiODE.ric_exists_unique",
+      "kind": "theorem",
+      "module": "BFYRiccatiODE/Global.lean"
+    },
+    {
+      "name": "BFY.RiccatiODE.ric_eq_6_9",
+      "kind": "theorem",
+      "module": "BFYRiccatiODE/Global.lean"
+    },
+    {
+      "name": "BFY.RiccatiODE.ric_eq_6_36",
+      "kind": "theorem",
+      "module": "BFYRiccatiODE/Global.lean"
+    },
+    {
+      "name": "BFY.RiccatiODE.ric_eq_8_71",
+      "kind": "theorem",
+      "module": "BFYRiccatiODE/Global.lean"
+    },
+    {
+      "name": "BFY.RiccatiODE.ric_zero_solution",
+      "kind": "theorem",
+      "module": "BFYRiccatiODE/Global.lean"
+    },
+    {
+      "name": "BFY.RiccatiODE.ric_linear_exists_backward",
+      "kind": "theorem",
+      "module": "BFYRiccatiODE/Companion.lean"
+    },
+    {
+      "name": "BFY.RiccatiODE.ric_continuousOn_transpose",
+      "kind": "theorem",
+      "module": "BFYRiccatiODE/Companion.lean"
+    },
+    {
+      "name": "BFY.RiccatiODE.ric_companion_r_exists",
+      "kind": "theorem",
+      "module": "BFYRiccatiODE/Companion.lean"
+    },
+    {
+      "name": "BFY.RiccatiODE.ric_companion_s_exists",
+      "kind": "theorem",
+      "module": "BFYRiccatiODE/Companion.lean"
+    },
+    {
+      "name": "BFY.RiccatiODE.ric_lq_solution",
+      "kind": "theorem",
+      "module": "BFYRiccatiODE/Companion.lean"
+    },
+    {
+      "name": "BFY.RiccatiODE.ric_reduction",
+      "kind": "theorem",
+      "module": "BFYRiccatiODE/Companion.lean"
+    },
+    {
+      "name": "BFY.RiccatiODE.ric_reduction_exists",
+      "kind": "theorem",
+      "module": "BFYRiccatiODE/Companion.lean"
+    },
+    {
+      "name": "BFY.RiccatiODE.ric_mftc_mean_system_exists",
+      "kind": "theorem",
+      "module": "BFYRiccatiODE/Companion.lean"
+    },
+    {
+      "name": "BFY.RiccatiODE.ric_mean_cost_split",
+      "kind": "theorem",
+      "module": "BFYRiccatiODE/Companion.lean"
+    },
+    {
+      "name": "BFY.RiccatiODE.ric_mean_dynamics",
+      "kind": "theorem",
+      "module": "BFYRiccatiODE/Companion.lean"
+    },
+    {
+      "name": "BFY.RiccatiODE.ric_mean_problem",
+      "kind": "theorem",
+      "module": "BFYRiccatiODE/Companion.lean"
+    },
+    {
+      "name": "BFY.RiccatiODE.ric_eq_6_32_coeff",
+      "kind": "theorem",
+      "module": "BFYRiccatiODE/Companion.lean"
+    },
+    {
+      "name": "BFY.RiccatiODE.ric_sc",
+      "kind": "def",
+      "module": "BFYRiccatiODE/Scalar.lean"
+    },
+    {
+      "name": "BFY.RiccatiODE.ric_sc_add",
+      "kind": "theorem",
+      "module": "BFYRiccatiODE/Scalar.lean"
+    },
+    {
+      "name": "BFY.RiccatiODE.ric_sc_sub",
+      "kind": "theorem",
+      "module": "BFYRiccatiODE/Scalar.lean"
+    },
+    {
+      "name": "BFY.RiccatiODE.ric_sc_mul",
+      "kind": "theorem",
+      "module": "BFYRiccatiODE/Scalar.lean"
+    },
+    {
+      "name": "BFY.RiccatiODE.ric_sc_transpose",
+      "kind": "theorem",
+      "module": "BFYRiccatiODE/Scalar.lean"
+    },
+    {
+      "name": "BFY.RiccatiODE.ric_sc_one",
+      "kind": "theorem",
+      "module": "BFYRiccatiODE/Scalar.lean"
+    },
+    {
+      "name": "BFY.RiccatiODE.ric_sc_one_inv",
+      "kind": "theorem",
+      "module": "BFYRiccatiODE/Scalar.lean"
+    },
+    {
+      "name": "BFY.RiccatiODE.ric_sc_posSemidef",
+      "kind": "theorem",
+      "module": "BFYRiccatiODE/Scalar.lean"
+    },
+    {
+      "name": "BFY.RiccatiODE.ric_sc_posDef",
+      "kind": "theorem",
+      "module": "BFYRiccatiODE/Scalar.lean"
+    },
+    {
+      "name": "BFY.RiccatiODE.ric_field_sc",
+      "kind": "theorem",
+      "module": "BFYRiccatiODE/Scalar.lean"
+    },
+    {
+      "name": "BFY.RiccatiODE.ric_field_sc_apply",
+      "kind": "theorem",
+      "module": "BFYRiccatiODE/Scalar.lean"
+    },
+    {
+      "name": "BFY.RiccatiODE.ric_sc_isSol_iff",
+      "kind": "theorem",
+      "module": "BFYRiccatiODE/Scalar.lean"
+    },
+    {
+      "name": "BFY.RiccatiODE.ric_sc_entry_deriv",
+      "kind": "theorem",
+      "module": "BFYRiccatiODE/Scalar.lean"
+    },
+    {
+      "name": "BFY.RiccatiODE.ric_sc_mulVec",
+      "kind": "theorem",
+      "module": "BFYRiccatiODE/Scalar.lean"
+    },
+    {
+      "name": "BFY.RiccatiODE.ric_scalar_tanh_deriv",
+      "kind": "theorem",
+      "module": "BFYRiccatiODE/Scalar.lean"
+    },
+    {
+      "name": "BFY.RiccatiODE.ric_scalar_tanh",
+      "kind": "theorem",
+      "module": "BFYRiccatiODE/Scalar.lean"
+    },
+    {
+      "name": "BFY.RiccatiODE.ric_scalar_tanh_unique",
+      "kind": "theorem",
+      "module": "BFYRiccatiODE/Scalar.lean"
+    },
+    {
+      "name": "BFY.RiccatiODE.ric_scalar_coth",
+      "kind": "theorem",
+      "module": "BFYRiccatiODE/Scalar.lean"
+    },
+    {
+      "name": "BFY.RiccatiODE.ric_scalar_rational",
+      "kind": "theorem",
+      "module": "BFYRiccatiODE/Scalar.lean"
+    },
+    {
+      "name": "BFY.RiccatiODE.ric_scalar_blowup_local",
+      "kind": "theorem",
+      "module": "BFYRiccatiODE/Scalar.lean"
+    },
+    {
+      "name": "BFY.RiccatiODE.ric_scalar_blowup_unbounded",
+      "kind": "theorem",
+      "module": "BFYRiccatiODE/Scalar.lean"
+    },
+    {
+      "name": "BFY.RiccatiODE.ric_scalar_no_solution",
+      "kind": "theorem",
+      "module": "BFYRiccatiODE/Scalar.lean"
+    },
+    {
+      "name": "BFY.RiccatiODE.ric_indefinite_blowup",
+      "kind": "theorem",
+      "module": "BFYRiccatiODE/Scalar.lean"
+    },
+    {
+      "name": "BFY.RiccatiODE.ric_sc_N_one",
+      "kind": "theorem",
+      "module": "BFYRiccatiODE/Scalar.lean"
+    },
+    {
+      "name": "BFY.RiccatiODE.ric_sc_data_6_21",
+      "kind": "theorem",
+      "module": "BFYRiccatiODE/Scalar.lean"
+    },
+    {
+      "name": "BFY.RiccatiODE.ric_eq_6_21_iff",
+      "kind": "theorem",
+      "module": "BFYRiccatiODE/Scalar.lean"
+    },
+    {
+      "name": "BFY.RiccatiODE.ric_eq_6_36_instance",
+      "kind": "theorem",
+      "module": "BFYRiccatiODE/Scalar.lean"
+    },
+    {
+      "name": "BFY.RiccatiODE.ric_eq_6_17_solvable",
+      "kind": "theorem",
+      "module": "BFYRiccatiODE/Scalar.lean"
+    },
+    {
+      "name": "BFY.RiccatiODE.ric_eq_6_32_printed",
+      "kind": "theorem",
+      "module": "BFYRiccatiODE/Scalar.lean"
+    }
+  ],
+  "full_build": "passed",
+  "fresh_source_compilation": "passed",
+  "fresh_source_lint_options": [
+    "-Dlinter.mathlibStandardSet=true",
+    "-Dlinter.style.header=false"
+  ],
+  "axioms": {
+    "BFY.RiccatiODE.ric_vec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.RiccatiODE.ric_field": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.RiccatiODE.ric_vfield": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.RiccatiODE.ric_IsSol": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.RiccatiODE.ric_vec_injective": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.RiccatiODE.ric_vec_add": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.RiccatiODE.ric_vec_sub": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.RiccatiODE.ric_vec_neg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.RiccatiODE.ric_abs_entry_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.RiccatiODE.ric_norm_mul_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.RiccatiODE.ric_norm_mulVec_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.RiccatiODE.ric_abs_dot_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.RiccatiODE.ric_lip": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.RiccatiODE.ric_lip_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.RiccatiODE.ric_field_sub": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.RiccatiODE.ric_field_lipschitz": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.RiccatiODE.ric_vfield_vec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.RiccatiODE.ric_vfield_lipschitzOnWith": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.RiccatiODE.ric_vfield_clamp_lipschitz": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.RiccatiODE.ric_hasDerivWithinAt_entry": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.RiccatiODE.ric_hasDerivWithinAt_mulVec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.RiccatiODE.ric_hasDerivWithinAt_const_mulVec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.RiccatiODE.ric_hasDerivWithinAt_dot": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.RiccatiODE.ric_continuousOn_mulVec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.RiccatiODE.ric_continuousOn_dot": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.RiccatiODE.ric_IsSol.continuousOn": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.RiccatiODE.ric_IsSol.mono": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.RiccatiODE.ric_unique": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.RiccatiODE.ric_field_transpose": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.RiccatiODE.ric_symm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.RiccatiODE.ric_linear_exists": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.RiccatiODE.ric_local_exists": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.RiccatiODE.ric_dot_mulVec_symm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.RiccatiODE.ric_dot_mulVec_rect": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.RiccatiODE.ric_dot_transpose": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.RiccatiODE.ric_square": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.RiccatiODE.ric_continuousOn_const_mulVec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.RiccatiODE.ric_continuousOn_const_mul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.RiccatiODE.ric_cost": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.RiccatiODE.ric_N_symm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.RiccatiODE.ric_verification": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.RiccatiODE.ric_transpose_of_isHermitian": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.RiccatiODE.ric_isUnit_det": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.RiccatiODE.ric_value_le_cost": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.RiccatiODE.ric_cost_feedback": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.RiccatiODE.ric_closedLoop_exists": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.RiccatiODE.ric_value_attained": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.RiccatiODE.ric_companion_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.RiccatiODE.ric_posSemidef": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.RiccatiODE.ric_quad_single": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.RiccatiODE.ric_norm_single_add_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.RiccatiODE.ric_entry_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.RiccatiODE.ric_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.RiccatiODE.ric_bound_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.RiccatiODE.ric_abs_quad_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.RiccatiODE.ric_norm_QT_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.RiccatiODE.ric_zero_control_norm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.RiccatiODE.ric_apriori": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.RiccatiODE.ric_global_exists": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.RiccatiODE.ric_exists_unique": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.RiccatiODE.ric_eq_6_9": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.RiccatiODE.ric_eq_6_36": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.RiccatiODE.ric_eq_8_71": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.RiccatiODE.ric_zero_solution": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.RiccatiODE.ric_linear_exists_backward": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.RiccatiODE.ric_continuousOn_transpose": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.RiccatiODE.ric_companion_r_exists": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.RiccatiODE.ric_companion_s_exists": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.RiccatiODE.ric_lq_solution": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.RiccatiODE.ric_reduction": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.RiccatiODE.ric_reduction_exists": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.RiccatiODE.ric_mftc_mean_system_exists": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.RiccatiODE.ric_mean_cost_split": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.RiccatiODE.ric_mean_dynamics": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.RiccatiODE.ric_mean_problem": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.RiccatiODE.ric_eq_6_32_coeff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.RiccatiODE.ric_sc": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.RiccatiODE.ric_sc_add": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.RiccatiODE.ric_sc_sub": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.RiccatiODE.ric_sc_mul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.RiccatiODE.ric_sc_transpose": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.RiccatiODE.ric_sc_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.RiccatiODE.ric_sc_one_inv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.RiccatiODE.ric_sc_posSemidef": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.RiccatiODE.ric_sc_posDef": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.RiccatiODE.ric_field_sc": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.RiccatiODE.ric_field_sc_apply": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.RiccatiODE.ric_sc_isSol_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.RiccatiODE.ric_sc_entry_deriv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.RiccatiODE.ric_sc_mulVec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.RiccatiODE.ric_scalar_tanh_deriv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.RiccatiODE.ric_scalar_tanh": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.RiccatiODE.ric_scalar_tanh_unique": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.RiccatiODE.ric_scalar_coth": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.RiccatiODE.ric_scalar_rational": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.RiccatiODE.ric_scalar_blowup_local": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.RiccatiODE.ric_scalar_blowup_unbounded": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.RiccatiODE.ric_scalar_no_solution": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.RiccatiODE.ric_indefinite_blowup": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.RiccatiODE.ric_sc_N_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.RiccatiODE.ric_sc_data_6_21": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.RiccatiODE.ric_eq_6_21_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.RiccatiODE.ric_eq_6_36_instance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.RiccatiODE.ric_eq_6_17_solvable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BFY.RiccatiODE.ric_eq_6_32_printed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "source_sha256": {
+    "BFYRiccatiODE/Basic.lean": "159e82713216c18715b76eb408eacb8638a3c86d4139dd20a8f1bfed4ca5693f",
+    "BFYRiccatiODE/Verification.lean": "86206d61bae4af8acc07012db7e940fbd3608d1fad092484059aa0905b4a00e3",
+    "BFYRiccatiODE/Global.lean": "c08bc68a2eb315e65b5464d74b057fe911272b41f9f38bb69bcbb46657853dd2",
+    "BFYRiccatiODE/Companion.lean": "37a168e30733ab51ad580c31d6a5d126ab44cffe681a4d51f77071add70eb850",
+    "BFYRiccatiODE/Scalar.lean": "94b283aa518fc9abaa65bacfe4bd44b7200a3addf32e8bc19eceb63fc9be695b",
+    "BFYRiccatiODE.lean": "8111841e42d52de2a9240da1f5919c2a16d854f093ca3c365f0d309dbb3fa589",
+    "lean-toolchain": "8733782dc070a99b312039cda424f601b80f3be6f6f512627da5ba25adc27632",
+    "lakefile.toml": "816bbf5f1b3b49f3fac7aaf3fc8f83c829cdbf6208d269d30406af0f83381d45",
+    "lake-manifest.json": "7a1acadedf0c5af12521b26c33d361eed445390978d70071d627fc56c2c1605d",
+    "proof-manifest.json": "59d9020553e47c38cd3688ef7a75fac6eac579ef94c52560d78a21dcafd418c3",
+    "scripts/verify.py": "a70b1fa704dd590f937f8b37682afa88a9d85a9150065acb935c7d2c9589da3b",
+    "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+  },
+  "fresh_audit_sha256": "29ef92397acc619e5df743d924ea740638d3c7a3a39bef8ebea439e8272acc87",
+  "lean_toolchain": "leanprover/lean4:v4.34.0",
+  "scope": "Continuous-time matrix Riccati equations and LQ control (tool): local existence, uniqueness, symmetry, positivity, global existence for Q, Q_T >= 0 and R > 0, the LQ verification theorem with affine companion equations, Riccati reduction of forward-backward systems, the cost of means, scalar closed forms and blow-up",
+  "source": "Alain Bensoussan, Jens Frehse and Phillip Yam, Mean Field Games and Mean Field Type Control Theory (SpringerBriefs in Mathematics, Springer, 2013), tool project (beyond the text)"
+}

@@ -1,0 +1,51 @@
+name = "PISEfficiency"
+version = "0.1.0"
+keywords = ["math", "economics", "macroeconomics", "recursive methods"]
+defaultTargets = ["PISEfficiency"]
+
+[leanOptions]
+pp.unicode.fun = true # pretty-prints `fun a ↦ b`
+autoImplicit = false
+relaxedAutoImplicit = false
+weak.linter.mathlibStandardSet = true
+maxSynthPendingDepth = 3
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "v4.34.0"
+
+[[require]]
+name = "PISLaborMarket"
+path = "../../Pissarides/LaborMarket"
+
+[[require]]
+name = "PISJobDestruction"
+path = "../../Pissarides/JobDestruction"
+
+[[require]]
+name = "PISSearchIntensity"
+path = "../../Pissarides/SearchIntensity"
+
+[[require]]
+name = "PISStochasticMatchings"
+path = "../../Pissarides/StochasticMatchings"
+
+[[require]]
+name = "PISParticipationHours"
+path = "../../Pissarides/ParticipationHours"
+
+[[require]]
+name = "SearchAndMatching"
+path = "../../EconomicDynamics/SearchAndMatching"
+
+[[require]]
+name = "AKMMContinuousTime"
+path = "../../AKMM/ContinuousTime"
+
+[[require]]
+name = "LSSearchMatchingLotteries"
+path = "../../LjungqvistSargent/SearchMatchingLotteries"
+
+[[lean_lib]]
+name = "PISEfficiency"
