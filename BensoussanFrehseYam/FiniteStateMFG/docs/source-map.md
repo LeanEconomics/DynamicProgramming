@@ -85,9 +85,9 @@ Picard–Lindelöf (`IsPicardLindelof.exists_eq_forall_mem_Icc_hasDerivWithinAt�
 | (4.11), p. 17 | `g(x, m, v̂) = G(x, m, Du)` | (a) | `fsm_envelope_q` |
 | (4.12), p. 18 | MFTC HJB–FP system | (a) | the adjoint equation of `eq_4_5` with `fsm_IsLaw`; as a necessary condition `eq_4_5` + `eq_4_7` |
 | (4.14)–(4.15), p. 19 | Policy evaluation, `J = ∫u_v(0)m₀` | (a) | `eq_4_15`, `fsm_cost_eq_initial` |
-| (4.16)–(4.17), p. 19 | `ũ` and "(4.5) = (4.17)" | — | beyond the text, deferred (departure 10) |
+| (4.16)–(4.17), p. 19 | `ũ` and "(4.5) = (4.17)" | (a) | Chapter 4 project: `BFY.MeanFieldTypeControl.eq_4_16`, `eq_4_17` |
 | p. 20 | Spike identity | (a) | `fsm_cost_difference` (regrouped, any `v̄`; departure 7) |
-| p. 20 | `ε → 0`: pointwise minimum property | — | beyond the text, deferred (departure 7) |
+| p. 20 | `ε → 0`: pointwise minimum property | (a) | Chapter 4 project: `BFY.MeanFieldTypeControl.sl_spike_min`, `sl_pointwise` |
 | §4.3–§4.4, pp. 21–29 | SMP, time inconsistency | — | not here (Chapter 4 project) |
 
 ## Chapter 7, Stationary problems (pp. 59–61) — `Stationary`

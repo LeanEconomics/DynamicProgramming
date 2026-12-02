@@ -62,8 +62,8 @@ located in the [source map](source-map.md).
    adjoint `u` solving `−u̇ = L(x, m, v̂, u) + Φ` (`fsm_cost_difference`); the book's form is the
    specialisation `v̄ = v̂` outside `(t, t + ε)` with `Φ`, `Ψ` the `∂H/∂m`, `∂h/∂m` terms of
    (4.12). "The left-hand side is positive" should read "nonnegative". The limit `ε → 0` that
-   gives the pointwise minimum property needs `‖m̄ − m‖ = O(ε)` uniformly: beyond the text,
-   deferred.
+   gives the pointwise minimum property needs `‖m̄ − m‖ = O(ε)` uniformly: not proved here; it is
+   proved in the Chapter 4 project (`BFY.MeanFieldTypeControl.sl_spike_min`, `sl_pointwise`).
 
 8. **Lasry–Lions uniqueness (decision 6; not stated in the book).** Proved for two MFG
    equilibria when the jump rates do not depend on `m`, the running cost is separable
@@ -84,7 +84,8 @@ located in the [source map](source-map.md).
    (iii) the fixed-point characterisation (`fsm_isMFG_iff_mem_mfgMap`).
 
 10. **(4.16)–(4.17).** The identity "(4.5) = (4.17)", left to the reader, is not formalised; (4.5)
-    is reduced to the adjoint form by `eq_4_5`. Beyond the text, deferred.
+    is reduced to the adjoint form by `eq_4_5`. The identity itself is proved in the Chapter 4
+    project (`BFY.MeanFieldTypeControl.eq_4_17`).
 
 ## Printed errors in the surveys, as they touch this project
 
