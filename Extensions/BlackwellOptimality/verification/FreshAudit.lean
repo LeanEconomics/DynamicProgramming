@@ -1140,51 +1140,59 @@ noncomputable def feasibleTriples : Finset ((X → A) × (X → A) × X) :=
   open Classical in
   Finset.univ.filter fun q => M.IsFeasible q.1 ∧ M.IsFeasible q.2.1
 
-/-- `β̄`, the supremum of the last roots over feasible policy pairs and states.
-`ℝ` has no bottom element, so this is `Finset.sup'` on the nonempty set of triples, and `0` when
-`X` is empty. -/
+/-- The index of `Finset.sup'` is nonempty when a state exists.
+
+The two policies are `M.defaultPolicy`. That policy exists because `Γ_nonempty` gives every
+state a feasible action, which is `M.policy_nonempty`. A state is a separate fact: each triple
+contains one, so `Nonempty X` cannot be removed. If `X` is empty, `βbar` is defined to be `0`
+and this lemma is not used. -/
+theorem feasibleTriples_nonempty (hX : Nonempty X) : M.feasibleTriples.Nonempty := by
+  classical
+  refine ⟨(M.defaultPolicy.1, M.defaultPolicy.1, Classical.choice hX), ?_⟩
+  unfold feasibleTriples
+  rw [mem_filter]
+  exact ⟨mem_univ _, M.defaultPolicy.2, M.defaultPolicy.2⟩
+
+/-- `β̄`, the supremum of the last roots over stationary feasible policies and states.
+
+`ℝ` has no bottom element, so the value is `Finset.sup'` rather than `Finset.sup`. When a state
+exists, nonemptiness is `feasibleTriples_nonempty`, from `M.defaultPolicy` and that state. If
+`X` is empty the set of triples is empty and `β̄` is `0`. -/
 noncomputable def βbar : ℝ :=
   open Classical in
-  if h : M.feasibleTriples.Nonempty then
-    M.feasibleTriples.sup' h fun q => lastRoot (M.Rnum q.1 q.2.1 q.2.2)
+  if hX : Nonempty X then
+    M.feasibleTriples.sup' (M.feasibleTriples_nonempty hX)
+      fun q => lastRoot (M.Rnum q.1 q.2.1 q.2.2)
   else 0
 
-theorem βbar_eq_sup' (h : M.feasibleTriples.Nonempty) :
-    M.βbar = M.feasibleTriples.sup' h fun q => lastRoot (M.Rnum q.1 q.2.1 q.2.2) := by
-  rw [βbar, dite_eq_left h]
-
-theorem βbar_eq_zero (h : ¬ M.feasibleTriples.Nonempty) : M.βbar = 0 := by
-  rw [βbar, dite_eq_right h]
-
 theorem βbar_lt_one : M.βbar < 1 := by
-  by_cases h : M.feasibleTriples.Nonempty
-  · rw [M.βbar_eq_sup' h]
-    obtain ⟨q, -, hq⟩ := Finset.exists_mem_eq_sup'
-      (s := M.feasibleTriples) h (fun q => lastRoot (M.Rnum q.1 q.2.1 q.2.2))
-    rw [hq]
+  classical
+  by_cases hX : Nonempty X
+  · rw [βbar, dite_eq_left hX, sup'_lt_iff]
+    intro _ _
     exact lastRoot_lt_one _
-  · rw [M.βbar_eq_zero h]
+  · rw [βbar, dite_eq_right hX]
     exact zero_lt_one
 
 theorem βbar_nonneg : 0 ≤ M.βbar := by
-  by_cases h : M.feasibleTriples.Nonempty
-  · rw [M.βbar_eq_sup' h]
-    obtain ⟨q, -, hq⟩ := Finset.exists_mem_eq_sup'
-      (s := M.feasibleTriples) h (fun q => lastRoot (M.Rnum q.1 q.2.1 q.2.2))
-    rw [hq]
-    exact lastRoot_nonneg _
-  · rw [M.βbar_eq_zero h]
+  classical
+  by_cases hX : Nonempty X
+  · rw [βbar, dite_eq_left hX, le_sup'_iff]
+    refine ⟨(M.defaultPolicy.1, M.defaultPolicy.1, Classical.choice hX), ?_, lastRoot_nonneg _⟩
+    unfold feasibleTriples
+    rw [mem_filter]
+    exact ⟨mem_univ _, M.defaultPolicy.2, M.defaultPolicy.2⟩
+  · rw [βbar, dite_eq_right hX]
 
 theorem lastRoot_le_βbar {σ τ : X → A} {x : X} (hσ : M.IsFeasible σ) (hτ : M.IsFeasible τ) :
     lastRoot (M.Rnum σ τ x) ≤ M.βbar := by
   classical
-  have hmem : (σ, τ, x) ∈ M.feasibleTriples := by
-    unfold feasibleTriples
-    rw [mem_filter]
-    exact ⟨mem_univ _, hσ, hτ⟩
-  have hne : M.feasibleTriples.Nonempty := ⟨(σ, τ, x), hmem⟩
-  rw [M.βbar_eq_sup' hne, le_sup'_iff]
-  exact ⟨(σ, τ, x), hmem, le_rfl⟩
+  have hX : Nonempty X := ⟨x⟩
+  rw [βbar, dite_eq_left hX, le_sup'_iff]
+  refine ⟨(σ, τ, x), ?_, le_rfl⟩
+  unfold feasibleTriples
+  rw [mem_filter]
+  exact ⟨mem_univ _, hσ, hτ⟩
 
 /-- On `(β̄, 1)` the sign of `v_σ(·, x) − v_τ(·, x)` does not depend on the discount. -/
 theorem sign_const (σ τ : X → A) (hσ : M.IsFeasible σ) (hτ : M.IsFeasible τ) (x : X)
@@ -1211,8 +1219,8 @@ Authors: Robert Kirkby
 # Blackwell optimality for stationary policies
 
 Blackwell's printed Theorem 5 compares a policy with every policy, including nonstationary ones.
-This formalisation is **Partial**: the comparator `τ` ranges only over stationary deterministic
-feasible policies.
+This formalisation is **Partial**: both the candidate and the comparator range only over
+stationary deterministic feasible policies (`M.Policy`).
 -/
 
 open SignType
@@ -1225,10 +1233,11 @@ variable {X A : Type*} [Fintype X] [DecidableEq X] [Fintype A] (M : MDP X A)
 dominates every such policy for all discounts sufficiently close to 1.
 
 Blackwell's printed Theorem 5 quantifies over all policies, including nonstationary ones. This
-definition is Partial: `τ` ranges only over stationary deterministic feasible policies. -/
-def IsBlackwellOptimal (σ : X → A) : Prop :=
-  M.IsFeasible σ ∧ ∃ β0 : ℝ, β0 < 1 ∧ ∀ β : ℝ, β0 < β → ∀ hβ1 : β < 1, ∀ hβ : 0 < β,
-    ∀ τ : X → A, M.IsFeasible τ → ∀ x : X,
+definition is Partial: `σ` and `τ` are stationary deterministic feasible policies (`M.Policy`)
+only. -/
+def IsBlackwellOptimal (σ : M.Policy) : Prop :=
+  ∃ β0 : ℝ, β0 < 1 ∧ ∀ β : ℝ, β0 < β → ∀ hβ1 : β < 1, ∀ hβ : 0 < β,
+    ∀ τ : M.Policy, ∀ x : X,
       (M.withDiscount β hβ hβ1).vσ τ x ≤ (M.withDiscount β hβ hβ1).vσ σ x
 
 /-- Part (ii): one threshold `β̄ < 1` works for every stationary policy. A policy that is optimal
@@ -1261,8 +1270,12 @@ theorem blackwell_uniform_threshold :
   exact sub_nonneg.mp (not_lt.mp hnot)
 
 omit [DecidableEq X] in
-/-- Part (i): some stationary deterministic feasible policy is Blackwell optimal. -/
-theorem exists_isBlackwellOptimal : ∃ σ : X → A, M.IsBlackwellOptimal σ := by
+/-- Part (i): some stationary deterministic feasible policy is Blackwell optimal.
+
+Blackwell's printed Theorem 5 asserts existence among all policies, including nonstationary
+ones. This statement is Partial: the witness and every comparator are stationary deterministic
+feasible policies (`M.Policy`). -/
+theorem exists_isBlackwellOptimal : ∃ σ : M.Policy, M.IsBlackwellOptimal σ := by
   let _ : DecidableEq X := Classical.typeDecidableEq X
   let _ : DecidableEq A := Classical.typeDecidableEq A
   let β : ℝ := (M.βbar + 1) / 2
@@ -1275,13 +1288,13 @@ theorem exists_isBlackwellOptimal : ∃ σ : X → A, M.IsBlackwellOptimal σ :=
   have h0 : 0 < β := lt_of_le_of_lt M.βbar_nonneg hbar
   obtain ⟨σ, hopt⟩ := (M.withDiscount β h0 h1).exists_isOptimal
   have hσ : M.IsFeasible σ := hopt.1
-  refine ⟨σ, hσ, M.βbar, M.βbar_lt_one, ?_⟩
-  intro β' hβ' hβ'1 hβ'0 τ hτ x
+  refine ⟨⟨σ, hσ⟩, M.βbar, M.βbar_lt_one, ?_⟩
+  intro β' hβ' hβ'1 hβ'0 τ x
   have hopt' : ∀ τ' : X → A, M.IsFeasible τ' → ∀ x' : X,
       (M.withDiscount β h0 h1).vσ τ' x' ≤ (M.withDiscount β h0 h1).vσ σ x' := by
     intro τ' hτ' x'
     exact (((M.withDiscount β h0 h1).isOptimal_iff σ).mp hopt).2 ⟨τ', hτ'⟩ x'
-  have hineq := (M.blackwell_uniform_threshold).2 σ hσ β hbar h1 hopt' β' hβ' hβ'1 τ hτ x
+  have hineq := (M.blackwell_uniform_threshold).2 σ hσ β hbar h1 hopt' β' hβ' hβ'1 τ.1 τ.2 x
   rw [M.vσ_withDiscount_indep hβ'0 (lt_of_le_of_lt M.βbar_nonneg hβ') hβ'1 hβ'1,
     M.vσ_withDiscount_indep hβ'0 (lt_of_le_of_lt M.βbar_nonneg hβ') hβ'1 hβ'1]
   exact hineq
@@ -1297,9 +1310,8 @@ Authors: Robert Kirkby
 /-!
 # A two-state threshold
 
-A concrete stationary problem in which the optimal policy changes with the discount and one
-policy is Blackwell optimal. The printed numerical data of Blackwell's Example 1 could not be
-recovered, so this is a check of the same phenomenon, not a transcription of that example.
+Constructed for this file (illustration). A concrete stationary problem in which the optimal
+policy changes with the discount and one policy is Blackwell optimal.
 
 Two states, `true` (good) and `false`. In the good state, `true` (patient) pays 2 and stays;
 `false` (impatient) pays 3 and moves to the bad state. The bad state pays 0 and returns to the
@@ -1409,12 +1421,13 @@ theorem impatient_better_below (β : ℝ) (h0 : 0 < β) (hβ : β < 1 / 2) :
     _ < 3 * (1 - β) := mul_lt_mul_of_pos_right h2 hden1
 
 /-- The patient policy is Blackwell optimal, with threshold `1 / 2`. -/
-theorem patient_isBlackwellOptimal : ex.IsBlackwellOptimal patient := by
-  refine ⟨ex_feasible patient, 1 / 2, by norm_num, ?_⟩
-  intro β hβ hβ1 hβ0 τ _ x
-  rcases Bool.eq_false_or_eq_true (τ true) with ht | ht
-  · rw [vσ_patient hβ0 hβ1 τ ht, vσ_patient hβ0 hβ1 patient rfl]
-  · rw [vσ_impatient hβ0 hβ1 τ ht, vσ_patient hβ0 hβ1 patient rfl]
+theorem patient_isBlackwellOptimal :
+    ex.IsBlackwellOptimal ⟨patient, ex_feasible patient⟩ := by
+  refine ⟨1 / 2, by norm_num, ?_⟩
+  intro β hβ hβ1 hβ0 τ x
+  rcases Bool.eq_false_or_eq_true (τ.1 true) with ht | ht
+  · rw [vσ_patient hβ0 hβ1 τ.1 ht, vσ_patient hβ0 hβ1 patient rfl]
+  · rw [vσ_impatient hβ0 hβ1 τ.1 ht, vσ_patient hβ0 hβ1 patient rfl]
     exact patientVal_ge β (le_of_lt hβ) hβ1 x
 
 end SargentStachurski.MarkovDecisionProcesses.MDP
@@ -1560,9 +1573,8 @@ set_option linter.style.longLine false
 #print axioms SargentStachurski.MarkovDecisionProcesses.MDP.le_lastRoot_of_isRoot
 #print axioms SargentStachurski.MarkovDecisionProcesses.MDP.eval_sign_const
 #print axioms SargentStachurski.MarkovDecisionProcesses.MDP.feasibleTriples
+#print axioms SargentStachurski.MarkovDecisionProcesses.MDP.feasibleTriples_nonempty
 #print axioms SargentStachurski.MarkovDecisionProcesses.MDP.βbar
-#print axioms SargentStachurski.MarkovDecisionProcesses.MDP.βbar_eq_sup'
-#print axioms SargentStachurski.MarkovDecisionProcesses.MDP.βbar_eq_zero
 #print axioms SargentStachurski.MarkovDecisionProcesses.MDP.βbar_lt_one
 #print axioms SargentStachurski.MarkovDecisionProcesses.MDP.βbar_nonneg
 #print axioms SargentStachurski.MarkovDecisionProcesses.MDP.lastRoot_le_βbar

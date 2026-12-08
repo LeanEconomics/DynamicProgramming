@@ -140,51 +140,59 @@ noncomputable def feasibleTriples : Finset ((X → A) × (X → A) × X) :=
   open Classical in
   Finset.univ.filter fun q => M.IsFeasible q.1 ∧ M.IsFeasible q.2.1
 
-/-- `β̄`, the supremum of the last roots over feasible policy pairs and states.
-`ℝ` has no bottom element, so this is `Finset.sup'` on the nonempty set of triples, and `0` when
-`X` is empty. -/
+/-- The index of `Finset.sup'` is nonempty when a state exists.
+
+The two policies are `M.defaultPolicy`. That policy exists because `Γ_nonempty` gives every
+state a feasible action, which is `M.policy_nonempty`. A state is a separate fact: each triple
+contains one, so `Nonempty X` cannot be removed. If `X` is empty, `βbar` is defined to be `0`
+and this lemma is not used. -/
+theorem feasibleTriples_nonempty (hX : Nonempty X) : M.feasibleTriples.Nonempty := by
+  classical
+  refine ⟨(M.defaultPolicy.1, M.defaultPolicy.1, Classical.choice hX), ?_⟩
+  unfold feasibleTriples
+  rw [mem_filter]
+  exact ⟨mem_univ _, M.defaultPolicy.2, M.defaultPolicy.2⟩
+
+/-- `β̄`, the supremum of the last roots over stationary feasible policies and states.
+
+`ℝ` has no bottom element, so the value is `Finset.sup'` rather than `Finset.sup`. When a state
+exists, nonemptiness is `feasibleTriples_nonempty`, from `M.defaultPolicy` and that state. If
+`X` is empty the set of triples is empty and `β̄` is `0`. -/
 noncomputable def βbar : ℝ :=
   open Classical in
-  if h : M.feasibleTriples.Nonempty then
-    M.feasibleTriples.sup' h fun q => lastRoot (M.Rnum q.1 q.2.1 q.2.2)
+  if hX : Nonempty X then
+    M.feasibleTriples.sup' (M.feasibleTriples_nonempty hX)
+      fun q => lastRoot (M.Rnum q.1 q.2.1 q.2.2)
   else 0
 
-theorem βbar_eq_sup' (h : M.feasibleTriples.Nonempty) :
-    M.βbar = M.feasibleTriples.sup' h fun q => lastRoot (M.Rnum q.1 q.2.1 q.2.2) := by
-  rw [βbar, dite_eq_left h]
-
-theorem βbar_eq_zero (h : ¬ M.feasibleTriples.Nonempty) : M.βbar = 0 := by
-  rw [βbar, dite_eq_right h]
-
 theorem βbar_lt_one : M.βbar < 1 := by
-  by_cases h : M.feasibleTriples.Nonempty
-  · rw [M.βbar_eq_sup' h]
-    obtain ⟨q, -, hq⟩ := Finset.exists_mem_eq_sup'
-      (s := M.feasibleTriples) h (fun q => lastRoot (M.Rnum q.1 q.2.1 q.2.2))
-    rw [hq]
+  classical
+  by_cases hX : Nonempty X
+  · rw [βbar, dite_eq_left hX, sup'_lt_iff]
+    intro _ _
     exact lastRoot_lt_one _
-  · rw [M.βbar_eq_zero h]
+  · rw [βbar, dite_eq_right hX]
     exact zero_lt_one
 
 theorem βbar_nonneg : 0 ≤ M.βbar := by
-  by_cases h : M.feasibleTriples.Nonempty
-  · rw [M.βbar_eq_sup' h]
-    obtain ⟨q, -, hq⟩ := Finset.exists_mem_eq_sup'
-      (s := M.feasibleTriples) h (fun q => lastRoot (M.Rnum q.1 q.2.1 q.2.2))
-    rw [hq]
-    exact lastRoot_nonneg _
-  · rw [M.βbar_eq_zero h]
+  classical
+  by_cases hX : Nonempty X
+  · rw [βbar, dite_eq_left hX, le_sup'_iff]
+    refine ⟨(M.defaultPolicy.1, M.defaultPolicy.1, Classical.choice hX), ?_, lastRoot_nonneg _⟩
+    unfold feasibleTriples
+    rw [mem_filter]
+    exact ⟨mem_univ _, M.defaultPolicy.2, M.defaultPolicy.2⟩
+  · rw [βbar, dite_eq_right hX]
 
 theorem lastRoot_le_βbar {σ τ : X → A} {x : X} (hσ : M.IsFeasible σ) (hτ : M.IsFeasible τ) :
     lastRoot (M.Rnum σ τ x) ≤ M.βbar := by
   classical
-  have hmem : (σ, τ, x) ∈ M.feasibleTriples := by
-    unfold feasibleTriples
-    rw [mem_filter]
-    exact ⟨mem_univ _, hσ, hτ⟩
-  have hne : M.feasibleTriples.Nonempty := ⟨(σ, τ, x), hmem⟩
-  rw [M.βbar_eq_sup' hne, le_sup'_iff]
-  exact ⟨(σ, τ, x), hmem, le_rfl⟩
+  have hX : Nonempty X := ⟨x⟩
+  rw [βbar, dite_eq_left hX, le_sup'_iff]
+  refine ⟨(σ, τ, x), ?_, le_rfl⟩
+  unfold feasibleTriples
+  rw [mem_filter]
+  exact ⟨mem_univ _, hσ, hτ⟩
 
 /-- On `(β̄, 1)` the sign of `v_σ(·, x) − v_τ(·, x)` does not depend on the discount. -/
 theorem sign_const (σ τ : X → A) (hσ : M.IsFeasible σ) (hτ : M.IsFeasible τ) (x : X)

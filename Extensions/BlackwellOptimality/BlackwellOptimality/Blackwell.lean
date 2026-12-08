@@ -11,8 +11,8 @@ import Mathlib.Basic.Sign.Basic
 # Blackwell optimality for stationary policies
 
 Blackwell's printed Theorem 5 compares a policy with every policy, including nonstationary ones.
-This formalisation is **Partial**: the comparator `τ` ranges only over stationary deterministic
-feasible policies.
+This formalisation is **Partial**: both the candidate and the comparator range only over
+stationary deterministic feasible policies (`M.Policy`).
 -/
 
 open SignType
@@ -25,10 +25,11 @@ variable {X A : Type*} [Fintype X] [DecidableEq X] [Fintype A] (M : MDP X A)
 dominates every such policy for all discounts sufficiently close to 1.
 
 Blackwell's printed Theorem 5 quantifies over all policies, including nonstationary ones. This
-definition is Partial: `τ` ranges only over stationary deterministic feasible policies. -/
-def IsBlackwellOptimal (σ : X → A) : Prop :=
-  M.IsFeasible σ ∧ ∃ β0 : ℝ, β0 < 1 ∧ ∀ β : ℝ, β0 < β → ∀ hβ1 : β < 1, ∀ hβ : 0 < β,
-    ∀ τ : X → A, M.IsFeasible τ → ∀ x : X,
+definition is Partial: `σ` and `τ` are stationary deterministic feasible policies (`M.Policy`)
+only. -/
+def IsBlackwellOptimal (σ : M.Policy) : Prop :=
+  ∃ β0 : ℝ, β0 < 1 ∧ ∀ β : ℝ, β0 < β → ∀ hβ1 : β < 1, ∀ hβ : 0 < β,
+    ∀ τ : M.Policy, ∀ x : X,
       (M.withDiscount β hβ hβ1).vσ τ x ≤ (M.withDiscount β hβ hβ1).vσ σ x
 
 /-- Part (ii): one threshold `β̄ < 1` works for every stationary policy. A policy that is optimal
@@ -61,8 +62,12 @@ theorem blackwell_uniform_threshold :
   exact sub_nonneg.mp (not_lt.mp hnot)
 
 omit [DecidableEq X] in
-/-- Part (i): some stationary deterministic feasible policy is Blackwell optimal. -/
-theorem exists_isBlackwellOptimal : ∃ σ : X → A, M.IsBlackwellOptimal σ := by
+/-- Part (i): some stationary deterministic feasible policy is Blackwell optimal.
+
+Blackwell's printed Theorem 5 asserts existence among all policies, including nonstationary
+ones. This statement is Partial: the witness and every comparator are stationary deterministic
+feasible policies (`M.Policy`). -/
+theorem exists_isBlackwellOptimal : ∃ σ : M.Policy, M.IsBlackwellOptimal σ := by
   let _ : DecidableEq X := Classical.typeDecidableEq X
   let _ : DecidableEq A := Classical.typeDecidableEq A
   let β : ℝ := (M.βbar + 1) / 2
@@ -75,13 +80,13 @@ theorem exists_isBlackwellOptimal : ∃ σ : X → A, M.IsBlackwellOptimal σ :=
   have h0 : 0 < β := lt_of_le_of_lt M.βbar_nonneg hbar
   obtain ⟨σ, hopt⟩ := (M.withDiscount β h0 h1).exists_isOptimal
   have hσ : M.IsFeasible σ := hopt.1
-  refine ⟨σ, hσ, M.βbar, M.βbar_lt_one, ?_⟩
-  intro β' hβ' hβ'1 hβ'0 τ hτ x
+  refine ⟨⟨σ, hσ⟩, M.βbar, M.βbar_lt_one, ?_⟩
+  intro β' hβ' hβ'1 hβ'0 τ x
   have hopt' : ∀ τ' : X → A, M.IsFeasible τ' → ∀ x' : X,
       (M.withDiscount β h0 h1).vσ τ' x' ≤ (M.withDiscount β h0 h1).vσ σ x' := by
     intro τ' hτ' x'
     exact (((M.withDiscount β h0 h1).isOptimal_iff σ).mp hopt).2 ⟨τ', hτ'⟩ x'
-  have hineq := (M.blackwell_uniform_threshold).2 σ hσ β hbar h1 hopt' β' hβ' hβ'1 τ hτ x
+  have hineq := (M.blackwell_uniform_threshold).2 σ hσ β hbar h1 hopt' β' hβ' hβ'1 τ.1 τ.2 x
   rw [M.vσ_withDiscount_indep hβ'0 (lt_of_le_of_lt M.βbar_nonneg hβ') hβ'1 hβ'1,
     M.vσ_withDiscount_indep hβ'0 (lt_of_le_of_lt M.βbar_nonneg hβ') hβ'1 hβ'1]
   exact hineq

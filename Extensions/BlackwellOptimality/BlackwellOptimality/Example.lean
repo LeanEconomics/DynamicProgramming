@@ -8,9 +8,8 @@ import BlackwellOptimality.Blackwell
 /-!
 # A two-state threshold
 
-A concrete stationary problem in which the optimal policy changes with the discount and one
-policy is Blackwell optimal. The printed numerical data of Blackwell's Example 1 could not be
-recovered, so this is a check of the same phenomenon, not a transcription of that example.
+Constructed for this file (illustration). A concrete stationary problem in which the optimal
+policy changes with the discount and one policy is Blackwell optimal.
 
 Two states, `true` (good) and `false`. In the good state, `true` (patient) pays 2 and stays;
 `false` (impatient) pays 3 and moves to the bad state. The bad state pays 0 and returns to the
@@ -120,12 +119,13 @@ theorem impatient_better_below (β : ℝ) (h0 : 0 < β) (hβ : β < 1 / 2) :
     _ < 3 * (1 - β) := mul_lt_mul_of_pos_right h2 hden1
 
 /-- The patient policy is Blackwell optimal, with threshold `1 / 2`. -/
-theorem patient_isBlackwellOptimal : ex.IsBlackwellOptimal patient := by
-  refine ⟨ex_feasible patient, 1 / 2, by norm_num, ?_⟩
-  intro β hβ hβ1 hβ0 τ _ x
-  rcases Bool.eq_false_or_eq_true (τ true) with ht | ht
-  · rw [vσ_patient hβ0 hβ1 τ ht, vσ_patient hβ0 hβ1 patient rfl]
-  · rw [vσ_impatient hβ0 hβ1 τ ht, vσ_patient hβ0 hβ1 patient rfl]
+theorem patient_isBlackwellOptimal :
+    ex.IsBlackwellOptimal ⟨patient, ex_feasible patient⟩ := by
+  refine ⟨1 / 2, by norm_num, ?_⟩
+  intro β hβ hβ1 hβ0 τ x
+  rcases Bool.eq_false_or_eq_true (τ.1 true) with ht | ht
+  · rw [vσ_patient hβ0 hβ1 τ.1 ht, vσ_patient hβ0 hβ1 patient rfl]
+  · rw [vσ_impatient hβ0 hβ1 τ.1 ht, vσ_patient hβ0 hβ1 patient rfl]
     exact patientVal_ge β (le_of_lt hβ) hβ1 x
 
 end SargentStachurski.MarkovDecisionProcesses.MDP

@@ -1,17 +1,17 @@
 {
-  "checked_at_utc": "2026-12-08T07:43:24.491750+00:00",
-  "theorems": 104,
+  "checked_at_utc": "2026-12-08T08:17:32.598951+00:00",
+  "theorems": 103,
   "module_theorems": {
     "BlackwellOptimality/Basics.lean": 18,
     "BlackwellOptimality/MDP.lean": 22,
     "BlackwellOptimality/Bellman.lean": 32,
     "BlackwellOptimality/Discount.lean": 3,
     "BlackwellOptimality/Rational.lean": 8,
-    "BlackwellOptimality/Threshold.lean": 13,
+    "BlackwellOptimality/Threshold.lean": 12,
     "BlackwellOptimality/Blackwell.lean": 2,
     "BlackwellOptimality/Example.lean": 6
   },
-  "audited_declarations": 163,
+  "audited_declarations": 162,
   "declarations": [
     {
       "name": "SargentStachurski.MarkovDecisionProcesses.IsMarkov",
@@ -714,18 +714,13 @@
       "module": "BlackwellOptimality/Threshold.lean"
     },
     {
+      "name": "SargentStachurski.MarkovDecisionProcesses.MDP.feasibleTriples_nonempty",
+      "kind": "theorem",
+      "module": "BlackwellOptimality/Threshold.lean"
+    },
+    {
       "name": "SargentStachurski.MarkovDecisionProcesses.MDP.\u03b2bar",
       "kind": "def",
-      "module": "BlackwellOptimality/Threshold.lean"
-    },
-    {
-      "name": "SargentStachurski.MarkovDecisionProcesses.MDP.\u03b2bar_eq_sup'",
-      "kind": "theorem",
-      "module": "BlackwellOptimality/Threshold.lean"
-    },
-    {
-      "name": "SargentStachurski.MarkovDecisionProcesses.MDP.\u03b2bar_eq_zero",
-      "kind": "theorem",
       "module": "BlackwellOptimality/Threshold.lean"
     },
     {
@@ -1535,17 +1530,12 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "SargentStachurski.MarkovDecisionProcesses.MDP.feasibleTriples_nonempty": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "SargentStachurski.MarkovDecisionProcesses.MDP.\u03b2bar": [
-      "propext",
-      "Classical.choice",
-      "Quot.sound"
-    ],
-    "SargentStachurski.MarkovDecisionProcesses.MDP.\u03b2bar_eq_sup'": [
-      "propext",
-      "Classical.choice",
-      "Quot.sound"
-    ],
-    "SargentStachurski.MarkovDecisionProcesses.MDP.\u03b2bar_eq_zero": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -1649,19 +1639,19 @@
     "BlackwellOptimality/Bellman.lean": "a4c1554c8e99a69036250d7a01004bdb8b54217499f1bc82b078c798287efe31",
     "BlackwellOptimality/Discount.lean": "f8535380ccc19538dd3e1a6aa28c7885b1085a3594112fdda04453fb583777df",
     "BlackwellOptimality/Rational.lean": "2b6ef0dc337a0a56549a0054abd9db2c0612f52bc2833ff53da316406b458683",
-    "BlackwellOptimality/Threshold.lean": "79473c3e99ff0b835ca4f1343ef066a35b9c7f1be4243611266554579fb2de43",
-    "BlackwellOptimality/Blackwell.lean": "53124447070009cf450603356a8fb22911ee4dee4cd0b8bdfaa661ee51173411",
-    "BlackwellOptimality/Example.lean": "1f4e54f88b983473cc185d8551f1cbea1e05cf6f6b32803a25ef545e3fc68575",
+    "BlackwellOptimality/Threshold.lean": "464b9092642e61bff3d744feeefd8cad5c5e2e7d2fdb021d95bdd1da88d29e95",
+    "BlackwellOptimality/Blackwell.lean": "e59d44f48755e17993413907707fc68a73cb80dbcf4971959d6cf8b26cf72418",
+    "BlackwellOptimality/Example.lean": "927d03b5e3050dd5ec69865a2e80dce75fc686ccefdcc3299ebebea83917f959",
     "BlackwellOptimality.lean": "b8d479c8a0e7ff01aea36f86ba46e6a145c7af152e5ce0d0cfe5fb604d36f41b",
     "lean-toolchain": "8733782dc070a99b312039cda424f601b80f3be6f6f512627da5ba25adc27632",
     "lakefile.toml": "7021d2b42d692e7b1a8f3f33095267dd12e349c48d7873e8cfa84cee4ef6b21b",
     "lake-manifest.json": "884b0524bc1d145d8e8dc2284f4ac4acbbc68a5eb817f0fb762ae72dafe7fa2d",
-    "proof-manifest.json": "1e62a6bb7eb2672fe8be8fe2a65c029aaaf2ae2d5d85b7c0a100b717033586bf",
-    "scripts/verify.py": "a70b1fa704dd590f937f8b37682afa88a9d85a9150065acb935c7d2c9589da3b",
+    "proof-manifest.json": "3657c8b9a86c5cbb07251e6e9ed494afd7ae7fc2e2d6505e226a17619fc2caab",
+    "scripts/verify.py": "0cefd9a0a4aa94c79f65ea1d0a19b7a2dbf844e585c22fbff6276a63a4894332",
     "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
   },
-  "fresh_audit_sha256": "369caf02be024ec732367eaeed33f0ea9eeb79847fa33cc84a2325d1bc5f7c84",
+  "fresh_audit_sha256": "b6270f822895f8de367811b3483d49b496659bf7e0f2f3480d5fd7526bc70aff",
   "lean_toolchain": "leanprover/lean4:v4.34.0",
-  "scope": "Blackwell (1962) Theorem 5 for stationary deterministic feasible policies on a finite MDP: policy value is a ratio of polynomials in the discount, the sign of a value difference is eventually constant, and some stationary policy is optimal for every discount past a uniform threshold strictly below 1. Partial: comparators are stationary. A two-state example has an explicit threshold at 1/2.",
+  "scope": "Blackwell (1962) Theorem 5 for stationary deterministic feasible policies on a finite MDP: policy value is a ratio of polynomials in the discount, the sign of a value difference is eventually constant, and some stationary policy is optimal for every discount past a uniform threshold strictly below 1. Partial: the witness and the comparators are stationary feasible policies. A two-state illustration, constructed for this file, has an explicit threshold at 1/2.",
   "source": "Blackwell (1962), Theorem 5, stationary deterministic feasible comparators; Sargent and Stachurski, Dynamic Programming, Volume 1, the finite-state MDP and Bellman development vendored from this repository."
 }

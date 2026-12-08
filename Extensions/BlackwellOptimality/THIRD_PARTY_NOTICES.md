@@ -13,16 +13,30 @@ of external components.
 
 ## Vendored Lean sources
 
-The following files are copied from
-`FiniteStates/MarkovDecisionProcesses/MarkovDecisionProcesses/` in this
-repository at commit `0d9ef27d23dede6661b9ffeb71d653cf37a426cc`, under the same
-Apache License 2.0 and the copyright header of Robert Kirkby. `Basics.lean` is
-included because `MDP.lean` imports it. The only changes are the import paths,
-from `MarkovDecisionProcesses.Basics` and `MarkovDecisionProcesses.MDP` to
-`BlackwellOptimality.Basics` and `BlackwellOptimality.MDP`.
+Each entry below is one file copied from this repository at commit
+`0d9ef27d23dede6661b9ffeb71d653cf37a426cc`, under the Apache License 2.0 and the
+copyright header of Robert Kirkby.
 
-| File in this project | Source path |
-| --- | --- |
-| `BlackwellOptimality/Basics.lean` | `FiniteStates/MarkovDecisionProcesses/MarkovDecisionProcesses/Basics.lean` |
-| `BlackwellOptimality/MDP.lean` | `FiniteStates/MarkovDecisionProcesses/MarkovDecisionProcesses/MDP.lean` |
-| `BlackwellOptimality/Bellman.lean` | `FiniteStates/MarkovDecisionProcesses/MarkovDecisionProcesses/Bellman.lean` |
+### `Basics.lean`
+
+* File in this project: `BlackwellOptimality/Basics.lean`
+* Source path: `FiniteStates/MarkovDecisionProcesses/MarkovDecisionProcesses/Basics.lean`
+* Source SHA: `0d9ef27d23dede6661b9ffeb71d653cf37a426cc`
+* Licence: Apache License 2.0, copyright Robert Kirkby
+* Note: copied verbatim. `MDP.lean` imports it.
+
+### `MDP.lean`
+
+* File in this project: `BlackwellOptimality/MDP.lean`
+* Source path: `FiniteStates/MarkovDecisionProcesses/MarkovDecisionProcesses/MDP.lean`
+* Source SHA: `0d9ef27d23dede6661b9ffeb71d653cf37a426cc`
+* Licence: Apache License 2.0, copyright Robert Kirkby
+* Note: the only change is the import path, from `MarkovDecisionProcesses.Basics` to `BlackwellOptimality.Basics`.
+
+### `Bellman.lean`
+
+* File in this project: `BlackwellOptimality/Bellman.lean`
+* Source path: `FiniteStates/MarkovDecisionProcesses/MarkovDecisionProcesses/Bellman.lean`
+* Source SHA: `0d9ef27d23dede6661b9ffeb71d653cf37a426cc`
+* Licence: Apache License 2.0, copyright Robert Kirkby
+* Note: the only change is the import path, from `MarkovDecisionProcesses.MDP` to `BlackwellOptimality.MDP`.
