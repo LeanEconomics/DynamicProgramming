@@ -221,13 +221,29 @@ jobs:
           import json, subprocess, time
           from pathlib import Path
           config = json.loads(Path('proof-manifest.json').read_text())
-          imports = {line.removeprefix('import ') for name in config['modules']
-                     for line in Path(name).read_text().splitlines()
-                     if line.startswith('import Mathlib.')}
-          # Projects with dependencies beyond Mathlib (the AKMM projects) import Mathlib files
-          # through those dependencies too, so they fetch the whole Mathlib cache.
-          if Path('lakefile.toml').read_text().count('[[require]]') > 1:
+          imports = set()
+          # `lake exe cache get` with no module arguments downloads every cached
+          # olean. A bare `import Mathlib` needs that whole set: it does not match
+          # `import Mathlib.`, so a project that also has dotted Mathlib imports
+          # used to download only the dotted closure. SetValuedFixedPoints is the
+          # only project that mixes the two, and the cold run fetched 1918 files
+          # instead of the full cache (8908 for a bare `import Mathlib` project).
+          # `lake build` then compiled the missing Mathlib modules from source
+          # until the 1200s timeout. Projects with dependencies beyond Mathlib
+          # (the AKMM projects) import Mathlib through those dependencies too.
+          fetch_all = Path('lakefile.toml').read_text().count('[[require]]') > 1
+          for name in config['modules']:
+              for line in Path(name).read_text().splitlines():
+                  code = line.split('--', 1)[0].strip()
+                  if code == 'import Mathlib':
+                      fetch_all = True
+                  elif code.startswith('import Mathlib.'):
+                      imports.add(code.removeprefix('import '))
+          if fetch_all:
               imports = set()
+          print('fetching the whole Mathlib cache' if fetch_all
+                else f'fetching {len(imports)} Mathlib module(s) and their dependencies',
+                flush=True)
           for attempt in range(1, 6):
               if subprocess.run(['lake', 'exe', 'cache', 'get', *sorted(imports)]).returncode == 0:
                   break
