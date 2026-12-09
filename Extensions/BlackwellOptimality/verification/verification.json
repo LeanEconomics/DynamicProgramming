@@ -1,0 +1,1657 @@
+{
+  "checked_at_utc": "2026-12-08T08:17:32.598951+00:00",
+  "theorems": 103,
+  "module_theorems": {
+    "BlackwellOptimality/Basics.lean": 18,
+    "BlackwellOptimality/MDP.lean": 22,
+    "BlackwellOptimality/Bellman.lean": 32,
+    "BlackwellOptimality/Discount.lean": 3,
+    "BlackwellOptimality/Rational.lean": 8,
+    "BlackwellOptimality/Threshold.lean": 12,
+    "BlackwellOptimality/Blackwell.lean": 2,
+    "BlackwellOptimality/Example.lean": 6
+  },
+  "audited_declarations": 162,
+  "declarations": [
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.IsMarkov",
+      "kind": "structure",
+      "module": "BlackwellOptimality/Basics.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.IsMarkov.mk",
+      "kind": "constructor",
+      "module": "BlackwellOptimality/Basics.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.IsMarkov.nonneg",
+      "kind": "projection",
+      "module": "BlackwellOptimality/Basics.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.IsMarkov.rowsum",
+      "kind": "projection",
+      "module": "BlackwellOptimality/Basics.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.IsDistribution",
+      "kind": "structure",
+      "module": "BlackwellOptimality/Basics.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.IsDistribution.mk",
+      "kind": "constructor",
+      "module": "BlackwellOptimality/Basics.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.IsDistribution.nonneg",
+      "kind": "projection",
+      "module": "BlackwellOptimality/Basics.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.IsDistribution.sum_eq_one",
+      "kind": "projection",
+      "module": "BlackwellOptimality/Basics.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.mulVec_apply_eq",
+      "kind": "theorem",
+      "module": "BlackwellOptimality/Basics.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.IsMarkov.mul",
+      "kind": "theorem",
+      "module": "BlackwellOptimality/Basics.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.IsMarkov.pow",
+      "kind": "theorem",
+      "module": "BlackwellOptimality/Basics.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.IsMarkov.mulVec_le_mulVec",
+      "kind": "theorem",
+      "module": "BlackwellOptimality/Basics.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.IsMarkov.mulVec_const",
+      "kind": "theorem",
+      "module": "BlackwellOptimality/Basics.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.IsMarkov.abs_mulVec_le",
+      "kind": "theorem",
+      "module": "BlackwellOptimality/Basics.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.IsMarkov.norm_mulVec_le",
+      "kind": "theorem",
+      "module": "BlackwellOptimality/Basics.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.IsMarkov.abs_mulVec_sub_le",
+      "kind": "theorem",
+      "module": "BlackwellOptimality/Basics.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.GloballyStable",
+      "kind": "def",
+      "module": "BlackwellOptimality/Basics.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.IsContractionOn",
+      "kind": "structure",
+      "module": "BlackwellOptimality/Basics.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.IsContractionOn.mk",
+      "kind": "constructor",
+      "module": "BlackwellOptimality/Basics.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.IsContractionOn.mapsTo",
+      "kind": "projection",
+      "module": "BlackwellOptimality/Basics.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.IsContractionOn.nonneg",
+      "kind": "projection",
+      "module": "BlackwellOptimality/Basics.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.IsContractionOn.lt_one",
+      "kind": "projection",
+      "module": "BlackwellOptimality/Basics.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.IsContractionOn.norm_sub_le",
+      "kind": "projection",
+      "module": "BlackwellOptimality/Basics.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.IsContractionOn.fixedPt_unique",
+      "kind": "theorem",
+      "module": "BlackwellOptimality/Basics.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.IsContractionOn.iterate_mem",
+      "kind": "theorem",
+      "module": "BlackwellOptimality/Basics.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.IsContractionOn.norm_iterate_sub_fixedPt_le",
+      "kind": "theorem",
+      "module": "BlackwellOptimality/Basics.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.IsContractionOn.tendsto_iterate_fixedPt",
+      "kind": "theorem",
+      "module": "BlackwellOptimality/Basics.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.IsContractionOn.exists_fixedPt",
+      "kind": "theorem",
+      "module": "BlackwellOptimality/Basics.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.IsContractionOn.globallyStable_univ",
+      "kind": "theorem",
+      "module": "BlackwellOptimality/Basics.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.fixedPt_le_of_le",
+      "kind": "theorem",
+      "module": "BlackwellOptimality/Basics.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.le_fixedPt_of_le_apply",
+      "kind": "theorem",
+      "module": "BlackwellOptimality/Basics.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.isContractionOn_of_blackwell",
+      "kind": "theorem",
+      "module": "BlackwellOptimality/Basics.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.abs_sup'_sub_sup'_le",
+      "kind": "theorem",
+      "module": "BlackwellOptimality/Basics.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.MDP",
+      "kind": "structure",
+      "module": "BlackwellOptimality/MDP.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.MDP.mk",
+      "kind": "constructor",
+      "module": "BlackwellOptimality/MDP.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.MDP.\u0393",
+      "kind": "projection",
+      "module": "BlackwellOptimality/MDP.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.MDP.\u0393_nonempty",
+      "kind": "projection",
+      "module": "BlackwellOptimality/MDP.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.MDP.\u03b2",
+      "kind": "projection",
+      "module": "BlackwellOptimality/MDP.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.MDP.\u03b2_pos",
+      "kind": "projection",
+      "module": "BlackwellOptimality/MDP.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.MDP.\u03b2_lt_one",
+      "kind": "projection",
+      "module": "BlackwellOptimality/MDP.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.MDP.r",
+      "kind": "projection",
+      "module": "BlackwellOptimality/MDP.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.MDP.P",
+      "kind": "projection",
+      "module": "BlackwellOptimality/MDP.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.MDP.P_nonneg",
+      "kind": "projection",
+      "module": "BlackwellOptimality/MDP.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.MDP.P_rowsum",
+      "kind": "projection",
+      "module": "BlackwellOptimality/MDP.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.MDP.Feasible",
+      "kind": "def",
+      "module": "BlackwellOptimality/MDP.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.MDP.IsFeasible",
+      "kind": "abbrev",
+      "module": "BlackwellOptimality/MDP.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.MDP.Policy",
+      "kind": "abbrev",
+      "module": "BlackwellOptimality/MDP.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.MDP.defaultPolicy",
+      "kind": "def",
+      "module": "BlackwellOptimality/MDP.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.MDP.policy_nonempty",
+      "kind": "theorem",
+      "module": "BlackwellOptimality/MDP.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.MDP.isDistribution_P",
+      "kind": "theorem",
+      "module": "BlackwellOptimality/MDP.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.MDP.P\u03c3",
+      "kind": "def",
+      "module": "BlackwellOptimality/MDP.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.MDP.P\u03c3_apply",
+      "kind": "theorem",
+      "module": "BlackwellOptimality/MDP.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.MDP.isMarkov_P\u03c3",
+      "kind": "theorem",
+      "module": "BlackwellOptimality/MDP.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.MDP.r\u03c3",
+      "kind": "def",
+      "module": "BlackwellOptimality/MDP.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.MDP.B",
+      "kind": "def",
+      "module": "BlackwellOptimality/MDP.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.MDP.T\u03c3",
+      "kind": "def",
+      "module": "BlackwellOptimality/MDP.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.MDP.T\u03c3_apply",
+      "kind": "theorem",
+      "module": "BlackwellOptimality/MDP.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.MDP.T\u03c3_eq",
+      "kind": "theorem",
+      "module": "BlackwellOptimality/MDP.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.MDP.T\u03c3_monotone",
+      "kind": "theorem",
+      "module": "BlackwellOptimality/MDP.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.MDP.abs_T\u03c3_sub_le",
+      "kind": "theorem",
+      "module": "BlackwellOptimality/MDP.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.MDP.isContractionOn_T\u03c3",
+      "kind": "theorem",
+      "module": "BlackwellOptimality/MDP.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.MDP.v\u03c3",
+      "kind": "def",
+      "module": "BlackwellOptimality/MDP.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.MDP.isFixedPt_v\u03c3",
+      "kind": "theorem",
+      "module": "BlackwellOptimality/MDP.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.MDP.eq_v\u03c3_of_isFixedPt",
+      "kind": "theorem",
+      "module": "BlackwellOptimality/MDP.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.MDP.tendsto_iterate_T\u03c3",
+      "kind": "theorem",
+      "module": "BlackwellOptimality/MDP.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.MDP.v\u03c3_eq",
+      "kind": "theorem",
+      "module": "BlackwellOptimality/MDP.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.MDP.norm_smul_P\u03c3_mulVec_le",
+      "kind": "theorem",
+      "module": "BlackwellOptimality/MDP.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.MDP.isUnit_one_sub_smul_P\u03c3",
+      "kind": "theorem",
+      "module": "BlackwellOptimality/MDP.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.MDP.v\u03c3_eq_inv",
+      "kind": "theorem",
+      "module": "BlackwellOptimality/MDP.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.MDP.norm_pow_smul_mulVec_le",
+      "kind": "theorem",
+      "module": "BlackwellOptimality/MDP.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.MDP.summable_pow_smul_mulVec",
+      "kind": "theorem",
+      "module": "BlackwellOptimality/MDP.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.MDP.iterate_T\u03c3_eq",
+      "kind": "theorem",
+      "module": "BlackwellOptimality/MDP.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.MDP.iterate_T\u03c3_zero",
+      "kind": "theorem",
+      "module": "BlackwellOptimality/MDP.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.MDP.v\u03c3_eq_tsum",
+      "kind": "theorem",
+      "module": "BlackwellOptimality/MDP.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.MDP.abs_v\u03c3_le",
+      "kind": "theorem",
+      "module": "BlackwellOptimality/MDP.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.MDP.T",
+      "kind": "def",
+      "module": "BlackwellOptimality/Bellman.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.MDP.T_apply",
+      "kind": "theorem",
+      "module": "BlackwellOptimality/Bellman.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.MDP.B_le_T",
+      "kind": "theorem",
+      "module": "BlackwellOptimality/Bellman.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.MDP.T\u03c3_le_T",
+      "kind": "theorem",
+      "module": "BlackwellOptimality/Bellman.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.MDP.B_mono",
+      "kind": "theorem",
+      "module": "BlackwellOptimality/Bellman.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.MDP.T_monotone",
+      "kind": "theorem",
+      "module": "BlackwellOptimality/Bellman.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.MDP.abs_B_sub_le",
+      "kind": "theorem",
+      "module": "BlackwellOptimality/Bellman.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.MDP.isContractionOn_T",
+      "kind": "theorem",
+      "module": "BlackwellOptimality/Bellman.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.MDP.IsGreedy",
+      "kind": "def",
+      "module": "BlackwellOptimality/Bellman.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.MDP.greedy",
+      "kind": "def",
+      "module": "BlackwellOptimality/Bellman.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.MDP.greedy_mem",
+      "kind": "theorem",
+      "module": "BlackwellOptimality/Bellman.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.MDP.isGreedy_greedy",
+      "kind": "theorem",
+      "module": "BlackwellOptimality/Bellman.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.MDP.greedyPolicy",
+      "kind": "def",
+      "module": "BlackwellOptimality/Bellman.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.MDP.isGreedy_iff_T\u03c3_eq_T",
+      "kind": "theorem",
+      "module": "BlackwellOptimality/Bellman.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.MDP.T\u03c3_eq_T_of_isGreedy",
+      "kind": "theorem",
+      "module": "BlackwellOptimality/Bellman.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.MDP.T_apply_eq_sup'",
+      "kind": "theorem",
+      "module": "BlackwellOptimality/Bellman.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.MDP.isGreatest_T",
+      "kind": "theorem",
+      "module": "BlackwellOptimality/Bellman.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.MDP.antiGreedy",
+      "kind": "def",
+      "module": "BlackwellOptimality/Bellman.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.MDP.antiGreedy_mem",
+      "kind": "theorem",
+      "module": "BlackwellOptimality/Bellman.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.MDP.isLeast_T\u03c3_antiGreedy",
+      "kind": "theorem",
+      "module": "BlackwellOptimality/Bellman.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.MDP.vstar",
+      "kind": "def",
+      "module": "BlackwellOptimality/Bellman.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.MDP.v\u03c3_le_vstar",
+      "kind": "theorem",
+      "module": "BlackwellOptimality/Bellman.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.MDP.IsOptimal",
+      "kind": "def",
+      "module": "BlackwellOptimality/Bellman.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.MDP.isFixedPt_T_vstar",
+      "kind": "theorem",
+      "module": "BlackwellOptimality/Bellman.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.MDP.eq_vstar_of_isFixedPt",
+      "kind": "theorem",
+      "module": "BlackwellOptimality/Bellman.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.MDP.bellman_equation",
+      "kind": "theorem",
+      "module": "BlackwellOptimality/Bellman.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.MDP.tendsto_iterate_T",
+      "kind": "theorem",
+      "module": "BlackwellOptimality/Bellman.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.MDP.norm_iterate_T_sub_vstar_le",
+      "kind": "theorem",
+      "module": "BlackwellOptimality/Bellman.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.MDP.globallyStable_T",
+      "kind": "theorem",
+      "module": "BlackwellOptimality/Bellman.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.MDP.isOptimal_iff",
+      "kind": "theorem",
+      "module": "BlackwellOptimality/Bellman.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.MDP.isOptimal_iff_isGreedy",
+      "kind": "theorem",
+      "module": "BlackwellOptimality/Bellman.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.MDP.isOptimal_greedy_vstar",
+      "kind": "theorem",
+      "module": "BlackwellOptimality/Bellman.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.MDP.exists_isOptimal",
+      "kind": "theorem",
+      "module": "BlackwellOptimality/Bellman.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.MDP.subgradient_of_isGreedy",
+      "kind": "theorem",
+      "module": "BlackwellOptimality/Bellman.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.MDP.newton_step_eq_v\u03c3",
+      "kind": "theorem",
+      "module": "BlackwellOptimality/Bellman.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.MDP.v\u03c3_le_v\u03c3_of_isGreedy",
+      "kind": "theorem",
+      "module": "BlackwellOptimality/Bellman.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.MDP.isOptimal_of_hpi_fixed",
+      "kind": "theorem",
+      "module": "BlackwellOptimality/Bellman.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.MDP.opi_one_step_eq_vfi",
+      "kind": "theorem",
+      "module": "BlackwellOptimality/Bellman.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.MDP.tendsto_opi_inner",
+      "kind": "theorem",
+      "module": "BlackwellOptimality/Bellman.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.MDP.withDiscount",
+      "kind": "def",
+      "module": "BlackwellOptimality/Discount.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.MDP.IsFeasible_withDiscount",
+      "kind": "theorem",
+      "module": "BlackwellOptimality/Discount.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.MDP.Policy_withDiscount",
+      "kind": "theorem",
+      "module": "BlackwellOptimality/Discount.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.MDP.v\u03c3_withDiscount_indep",
+      "kind": "theorem",
+      "module": "BlackwellOptimality/Discount.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.MDP.A\u03c3",
+      "kind": "def",
+      "module": "BlackwellOptimality/Rational.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.MDP.D\u03c3",
+      "kind": "def",
+      "module": "BlackwellOptimality/Rational.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.MDP.N\u03c3",
+      "kind": "def",
+      "module": "BlackwellOptimality/Rational.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.MDP.A\u03c3_eval",
+      "kind": "theorem",
+      "module": "BlackwellOptimality/Rational.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.MDP.D\u03c3_eval",
+      "kind": "theorem",
+      "module": "BlackwellOptimality/Rational.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.MDP.N\u03c3_eval",
+      "kind": "theorem",
+      "module": "BlackwellOptimality/Rational.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.MDP.isUnit_one_sub_smul_markov",
+      "kind": "theorem",
+      "module": "BlackwellOptimality/Rational.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.MDP.D\u03c3_eval_pos",
+      "kind": "theorem",
+      "module": "BlackwellOptimality/Rational.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.MDP.cramer_eq_det_smul_v\u03c3",
+      "kind": "theorem",
+      "module": "BlackwellOptimality/Rational.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.MDP.v\u03c3_eq_div",
+      "kind": "theorem",
+      "module": "BlackwellOptimality/Rational.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.MDP.v\u03c3_withDiscount",
+      "kind": "theorem",
+      "module": "BlackwellOptimality/Rational.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.MDP.Rnum",
+      "kind": "def",
+      "module": "BlackwellOptimality/Threshold.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.MDP.diff_eq",
+      "kind": "theorem",
+      "module": "BlackwellOptimality/Threshold.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.MDP.sign_eq",
+      "kind": "theorem",
+      "module": "BlackwellOptimality/Threshold.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.MDP.unitRoots",
+      "kind": "def",
+      "module": "BlackwellOptimality/Threshold.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.MDP.lastRoot",
+      "kind": "def",
+      "module": "BlackwellOptimality/Threshold.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.MDP.mem_unitRoots",
+      "kind": "theorem",
+      "module": "BlackwellOptimality/Threshold.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.MDP.lastRoot_lt_one",
+      "kind": "theorem",
+      "module": "BlackwellOptimality/Threshold.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.MDP.lastRoot_nonneg",
+      "kind": "theorem",
+      "module": "BlackwellOptimality/Threshold.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.MDP.le_lastRoot_of_isRoot",
+      "kind": "theorem",
+      "module": "BlackwellOptimality/Threshold.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.MDP.eval_sign_const",
+      "kind": "theorem",
+      "module": "BlackwellOptimality/Threshold.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.MDP.feasibleTriples",
+      "kind": "def",
+      "module": "BlackwellOptimality/Threshold.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.MDP.feasibleTriples_nonempty",
+      "kind": "theorem",
+      "module": "BlackwellOptimality/Threshold.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.MDP.\u03b2bar",
+      "kind": "def",
+      "module": "BlackwellOptimality/Threshold.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.MDP.\u03b2bar_lt_one",
+      "kind": "theorem",
+      "module": "BlackwellOptimality/Threshold.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.MDP.\u03b2bar_nonneg",
+      "kind": "theorem",
+      "module": "BlackwellOptimality/Threshold.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.MDP.lastRoot_le_\u03b2bar",
+      "kind": "theorem",
+      "module": "BlackwellOptimality/Threshold.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.MDP.sign_const",
+      "kind": "theorem",
+      "module": "BlackwellOptimality/Threshold.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.MDP.IsBlackwellOptimal",
+      "kind": "def",
+      "module": "BlackwellOptimality/Blackwell.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.MDP.blackwell_uniform_threshold",
+      "kind": "theorem",
+      "module": "BlackwellOptimality/Blackwell.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.MDP.exists_isBlackwellOptimal",
+      "kind": "theorem",
+      "module": "BlackwellOptimality/Blackwell.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.MDP.exR",
+      "kind": "def",
+      "module": "BlackwellOptimality/Example.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.MDP.exP",
+      "kind": "def",
+      "module": "BlackwellOptimality/Example.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.MDP.ex",
+      "kind": "def",
+      "module": "BlackwellOptimality/Example.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.MDP.ex_feasible",
+      "kind": "theorem",
+      "module": "BlackwellOptimality/Example.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.MDP.patient",
+      "kind": "def",
+      "module": "BlackwellOptimality/Example.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.MDP.impatient",
+      "kind": "def",
+      "module": "BlackwellOptimality/Example.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.MDP.patientVal",
+      "kind": "def",
+      "module": "BlackwellOptimality/Example.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.MDP.impatientVal",
+      "kind": "def",
+      "module": "BlackwellOptimality/Example.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.MDP.v\u03c3_patient",
+      "kind": "theorem",
+      "module": "BlackwellOptimality/Example.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.MDP.v\u03c3_impatient",
+      "kind": "theorem",
+      "module": "BlackwellOptimality/Example.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.MDP.patientVal_ge",
+      "kind": "theorem",
+      "module": "BlackwellOptimality/Example.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.MDP.impatient_better_below",
+      "kind": "theorem",
+      "module": "BlackwellOptimality/Example.lean"
+    },
+    {
+      "name": "SargentStachurski.MarkovDecisionProcesses.MDP.patient_isBlackwellOptimal",
+      "kind": "theorem",
+      "module": "BlackwellOptimality/Example.lean"
+    }
+  ],
+  "full_build": "passed",
+  "fresh_source_compilation": "passed",
+  "fresh_source_lint_options": [
+    "-Dlinter.mathlibStandardSet=true",
+    "-Dlinter.style.header=false"
+  ],
+  "axioms": {
+    "SargentStachurski.MarkovDecisionProcesses.IsMarkov": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.IsMarkov.mk": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.IsMarkov.nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.IsMarkov.rowsum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.IsDistribution": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.IsDistribution.mk": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.IsDistribution.nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.IsDistribution.sum_eq_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.mulVec_apply_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.IsMarkov.mul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.IsMarkov.pow": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.IsMarkov.mulVec_le_mulVec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.IsMarkov.mulVec_const": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.IsMarkov.abs_mulVec_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.IsMarkov.norm_mulVec_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.IsMarkov.abs_mulVec_sub_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.GloballyStable": [
+      "propext",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.IsContractionOn": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.IsContractionOn.mk": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.IsContractionOn.mapsTo": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.IsContractionOn.nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.IsContractionOn.lt_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.IsContractionOn.norm_sub_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.IsContractionOn.fixedPt_unique": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.IsContractionOn.iterate_mem": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.IsContractionOn.norm_iterate_sub_fixedPt_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.IsContractionOn.tendsto_iterate_fixedPt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.IsContractionOn.exists_fixedPt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.IsContractionOn.globallyStable_univ": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.fixedPt_le_of_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.le_fixedPt_of_le_apply": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.isContractionOn_of_blackwell": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.abs_sup'_sub_sup'_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.MDP": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.MDP.mk": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.MDP.\u0393": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.MDP.\u0393_nonempty": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.MDP.\u03b2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.MDP.\u03b2_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.MDP.\u03b2_lt_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.MDP.r": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.MDP.P": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.MDP.P_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.MDP.P_rowsum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.MDP.Feasible": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.MDP.IsFeasible": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.MDP.Policy": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.MDP.defaultPolicy": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.MDP.policy_nonempty": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.MDP.isDistribution_P": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.MDP.P\u03c3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.MDP.P\u03c3_apply": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.MDP.isMarkov_P\u03c3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.MDP.r\u03c3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.MDP.B": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.MDP.T\u03c3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.MDP.T\u03c3_apply": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.MDP.T\u03c3_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.MDP.T\u03c3_monotone": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.MDP.abs_T\u03c3_sub_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.MDP.isContractionOn_T\u03c3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.MDP.v\u03c3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.MDP.isFixedPt_v\u03c3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.MDP.eq_v\u03c3_of_isFixedPt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.MDP.tendsto_iterate_T\u03c3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.MDP.v\u03c3_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.MDP.norm_smul_P\u03c3_mulVec_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.MDP.isUnit_one_sub_smul_P\u03c3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.MDP.v\u03c3_eq_inv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.MDP.norm_pow_smul_mulVec_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.MDP.summable_pow_smul_mulVec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.MDP.iterate_T\u03c3_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.MDP.iterate_T\u03c3_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.MDP.v\u03c3_eq_tsum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.MDP.abs_v\u03c3_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.MDP.T": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.MDP.T_apply": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.MDP.B_le_T": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.MDP.T\u03c3_le_T": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.MDP.B_mono": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.MDP.T_monotone": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.MDP.abs_B_sub_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.MDP.isContractionOn_T": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.MDP.IsGreedy": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.MDP.greedy": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.MDP.greedy_mem": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.MDP.isGreedy_greedy": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.MDP.greedyPolicy": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.MDP.isGreedy_iff_T\u03c3_eq_T": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.MDP.T\u03c3_eq_T_of_isGreedy": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.MDP.T_apply_eq_sup'": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.MDP.isGreatest_T": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.MDP.antiGreedy": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.MDP.antiGreedy_mem": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.MDP.isLeast_T\u03c3_antiGreedy": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.MDP.vstar": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.MDP.v\u03c3_le_vstar": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.MDP.IsOptimal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.MDP.isFixedPt_T_vstar": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.MDP.eq_vstar_of_isFixedPt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.MDP.bellman_equation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.MDP.tendsto_iterate_T": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.MDP.norm_iterate_T_sub_vstar_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.MDP.globallyStable_T": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.MDP.isOptimal_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.MDP.isOptimal_iff_isGreedy": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.MDP.isOptimal_greedy_vstar": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.MDP.exists_isOptimal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.MDP.subgradient_of_isGreedy": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.MDP.newton_step_eq_v\u03c3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.MDP.v\u03c3_le_v\u03c3_of_isGreedy": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.MDP.isOptimal_of_hpi_fixed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.MDP.opi_one_step_eq_vfi": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.MDP.tendsto_opi_inner": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.MDP.withDiscount": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.MDP.IsFeasible_withDiscount": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.MDP.Policy_withDiscount": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.MDP.v\u03c3_withDiscount_indep": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.MDP.A\u03c3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.MDP.D\u03c3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.MDP.N\u03c3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.MDP.A\u03c3_eval": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.MDP.D\u03c3_eval": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.MDP.N\u03c3_eval": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.MDP.isUnit_one_sub_smul_markov": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.MDP.D\u03c3_eval_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.MDP.cramer_eq_det_smul_v\u03c3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.MDP.v\u03c3_eq_div": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.MDP.v\u03c3_withDiscount": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.MDP.Rnum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.MDP.diff_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.MDP.sign_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.MDP.unitRoots": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.MDP.lastRoot": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.MDP.mem_unitRoots": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.MDP.lastRoot_lt_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.MDP.lastRoot_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.MDP.le_lastRoot_of_isRoot": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.MDP.eval_sign_const": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.MDP.feasibleTriples": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.MDP.feasibleTriples_nonempty": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.MDP.\u03b2bar": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.MDP.\u03b2bar_lt_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.MDP.\u03b2bar_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.MDP.lastRoot_le_\u03b2bar": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.MDP.sign_const": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.MDP.IsBlackwellOptimal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.MDP.blackwell_uniform_threshold": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.MDP.exists_isBlackwellOptimal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.MDP.exR": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.MDP.exP": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.MDP.ex": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.MDP.ex_feasible": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.MDP.patient": [],
+    "SargentStachurski.MarkovDecisionProcesses.MDP.impatient": [],
+    "SargentStachurski.MarkovDecisionProcesses.MDP.patientVal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.MDP.impatientVal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.MDP.v\u03c3_patient": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.MDP.v\u03c3_impatient": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.MDP.patientVal_ge": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.MDP.impatient_better_below": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SargentStachurski.MarkovDecisionProcesses.MDP.patient_isBlackwellOptimal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "source_sha256": {
+    "BlackwellOptimality/Basics.lean": "646367ea958a3c37ce9a5378f19864c86f6a362bf1451669104e4ce74db306a2",
+    "BlackwellOptimality/MDP.lean": "60471876809ed442c676c170178395f5ba4803233019e0e67e3dc140231a22d7",
+    "BlackwellOptimality/Bellman.lean": "a4c1554c8e99a69036250d7a01004bdb8b54217499f1bc82b078c798287efe31",
+    "BlackwellOptimality/Discount.lean": "f8535380ccc19538dd3e1a6aa28c7885b1085a3594112fdda04453fb583777df",
+    "BlackwellOptimality/Rational.lean": "2b6ef0dc337a0a56549a0054abd9db2c0612f52bc2833ff53da316406b458683",
+    "BlackwellOptimality/Threshold.lean": "464b9092642e61bff3d744feeefd8cad5c5e2e7d2fdb021d95bdd1da88d29e95",
+    "BlackwellOptimality/Blackwell.lean": "e59d44f48755e17993413907707fc68a73cb80dbcf4971959d6cf8b26cf72418",
+    "BlackwellOptimality/Example.lean": "927d03b5e3050dd5ec69865a2e80dce75fc686ccefdcc3299ebebea83917f959",
+    "BlackwellOptimality.lean": "b8d479c8a0e7ff01aea36f86ba46e6a145c7af152e5ce0d0cfe5fb604d36f41b",
+    "lean-toolchain": "8733782dc070a99b312039cda424f601b80f3be6f6f512627da5ba25adc27632",
+    "lakefile.toml": "7021d2b42d692e7b1a8f3f33095267dd12e349c48d7873e8cfa84cee4ef6b21b",
+    "lake-manifest.json": "884b0524bc1d145d8e8dc2284f4ac4acbbc68a5eb817f0fb762ae72dafe7fa2d",
+    "proof-manifest.json": "3657c8b9a86c5cbb07251e6e9ed494afd7ae7fc2e2d6505e226a17619fc2caab",
+    "scripts/verify.py": "0cefd9a0a4aa94c79f65ea1d0a19b7a2dbf844e585c22fbff6276a63a4894332",
+    "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+  },
+  "fresh_audit_sha256": "b6270f822895f8de367811b3483d49b496659bf7e0f2f3480d5fd7526bc70aff",
+  "lean_toolchain": "leanprover/lean4:v4.34.0",
+  "scope": "Blackwell (1962) Theorem 5 for stationary deterministic feasible policies on a finite MDP: policy value is a ratio of polynomials in the discount, the sign of a value difference is eventually constant, and some stationary policy is optimal for every discount past a uniform threshold strictly below 1. Partial: the witness and the comparators are stationary feasible policies. A two-state illustration, constructed for this file, has an explicit threshold at 1/2.",
+  "source": "Blackwell (1962), Theorem 5, stationary deterministic feasible comparators; Sargent and Stachurski, Dynamic Programming, Volume 1, the finite-state MDP and Bellman development vendored from this repository."
+}
