@@ -4,9 +4,14 @@ from datetime import datetime, timezone
 import argparse
 import hashlib
 import json
+import os
+import queue
 import re
 import shutil
+import signal
 import subprocess
+import threading
+import time
 
 ROOT = Path(__file__).resolve().parents[1]
 ALLOWED = {"propext", "Classical.choice", "Quot.sound"}
@@ -253,11 +258,48 @@ def main():
     freshpath.write_text(fresh, encoding="utf-8", newline="\n")
 
     def run(command, filename):
-        result = subprocess.run(command, cwd=ROOT, capture_output=True, text=True,
-                                encoding="utf-8", errors="replace", timeout=1200)
-        log = result.stdout + result.stderr
+        """Run a compiler command, streaming combined output into the job log.
+
+        ``capture_output=True`` kept ``lake build`` silent until the 1200s
+        timeout, and the traceback then dropped whatever had been captured.
+        Lines are printed as they arrive and still saved for the audit.
+        """
+        print("$ " + " ".join(command), flush=True)
+        proc = subprocess.Popen(
+            command, cwd=ROOT, stdout=subprocess.PIPE, stderr=subprocess.STDOUT,
+            text=True, encoding="utf-8", errors="replace", bufsize=1,
+            start_new_session=True)
+        lines = queue.Queue()
+
+        def reader():
+            assert proc.stdout is not None
+            for line in proc.stdout:
+                lines.put(line)
+            lines.put(None)
+
+        threading.Thread(target=reader, daemon=True).start()
+        chunks = []
+        deadline = time.monotonic() + 1200
+        while True:
+            remaining = deadline - time.monotonic()
+            if remaining <= 0:
+                os.killpg(proc.pid, signal.SIGKILL)
+                proc.wait()
+                log = "".join(chunks)
+                (out / filename).write_text(log, encoding="utf-8", newline="\n")
+                raise subprocess.TimeoutExpired(command, 1200, output=log)
+            try:
+                line = lines.get(timeout=min(remaining, 0.5))
+            except queue.Empty:
+                continue
+            if line is None:
+                break
+            print(line, end="", flush=True)
+            chunks.append(line)
+        log = "".join(chunks)
         (out / filename).write_text(log, encoding="utf-8", newline="\n")
-        validate_compiler_result(result.returncode, log)
+        returncode = proc.wait()
+        validate_compiler_result(returncode, log)
         return log
 
     run([args.lake, "build"], "build.txt")
