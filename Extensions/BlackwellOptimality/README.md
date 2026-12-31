@@ -23,12 +23,19 @@ its Bellman operator and the optimality of a greedy policy are vendored).
 * **Theorem 5, stationary case:** a feasible policy that is optimal at one discount in `(β̄, 1)`
   is optimal for every discount in `(β̄, 1)` (`blackwell_uniform_threshold`). Some stationary
   policy is Blackwell optimal (`exists_isBlackwellOptimal`).
-* **A two-state check:** constructed for this file (illustration). Patience pays 2 and stays,
-  impatience pays 3 and leaves. The values cross at discount `1 / 2`, and the patient policy
+* **A two-state check.** Constructed for this file (illustration). Patience pays 2 and stays.
+  Impatience pays 3 and leaves. The values cross at discount `1 / 2`, and the patient policy
   is Blackwell optimal. See [departures from the sources](docs/corrections.md).
 
 All names are in the namespace `SargentStachurski.MarkovDecisionProcesses.MDP`. See the
 [source map](docs/source-map.md) and [departures from the sources](docs/corrections.md).
+
+## Source
+
+Blackwell, D. (1962), "Discrete Dynamic Programming", *Annals of Mathematical Statistics* 33(2): 719–726, DOI `10.1214/aoms/1177704593`.
+
+* Theorem 1, p. 720 (page unverified).
+* Theorem 5 and its proof, pp. 725–726 (page unverified).
 
 ## Library map
 
