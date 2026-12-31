@@ -1,5 +1,10 @@
 # Source map
 
+Blackwell, D. (1962), "Discrete Dynamic Programming", *Annals of Mathematical Statistics* 33(2): 719–726, DOI `10.1214/aoms/1177704593`.
+
+* Theorem 1, p. 720 (page unverified).
+* Theorem 5 and its proof, pp. 725–726 (page unverified).
+
 Blackwell optimality for stationary policies, on the finite MDP of Sargent and Stachurski,
 *Dynamic Programming*, Volume 1. Lean names are relative to
 `SargentStachurski.MarkovDecisionProcesses.MDP`. Where the Lean statement departs from the
