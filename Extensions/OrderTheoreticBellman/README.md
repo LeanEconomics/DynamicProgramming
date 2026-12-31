@@ -24,6 +24,12 @@ discount satisfies `β ≥ 0`, including `β = 0`, under Mathlib's `EReal` rules
 All new names are in the namespace `Kamihigashi.OrderTheoreticBellman`. See the
 [source map](docs/source-map.md) and [departures from the source](docs/corrections.md).
 
+## Source
+
+Kamihigashi, T. (2014), "Elementary results on solutions to the Bellman equation of dynamic programming: existence, uniqueness, and convergence", *Economic Theory* 56(2): 251–273, DOI `10.1007/s00199-013-0789-4`.
+
+Numbering from RIEB DP2013-35, revised 2 Dec 2013, Thm 2.1 on p. 5, not checked against the Springer print.
+
 ## Library map
 
 | Module | Theorems | Contents |

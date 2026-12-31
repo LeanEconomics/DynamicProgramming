@@ -6,10 +6,12 @@ of external components.
 
 * Lean 4 and Mathlib retain their upstream licenses (Apache 2.0 and other notices
   applicable to their dependencies). Their source and binaries are not vendored.
-* Kamihigashi, *An order-theoretic approach to the Bellman equation*, RIEB Kobe
-  DP2013-35, retains its own copyright. It is not bundled in this repository.
-  The Lean statements and documentation cite it by author and result, and
-  paraphrase rather than reproduce it.
+* Kamihigashi, T. (2014), "Elementary results on solutions to the Bellman equation of dynamic programming: existence, uniqueness, and convergence", *Economic Theory* 56(2): 251–273, DOI `10.1007/s00199-013-0789-4`.
+
+  Numbering from RIEB DP2013-35, revised 2 Dec 2013, Thm 2.1 on p. 5, not checked against the Springer print.
+
+  The paper retains its own copyright. This repository cites and paraphrases
+  the results and does not bundle the paper.
 
 ## Vendored Lean sources
 

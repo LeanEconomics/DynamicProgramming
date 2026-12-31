@@ -1,7 +1,10 @@
 # Source map
 
-Kamihigashi, *An order-theoretic approach to the Bellman equation*, RIEB Kobe DP2013-35,
-Theorem 2.1, for the liminf value. Lean names of the new development are relative to
+Kamihigashi, T. (2014), "Elementary results on solutions to the Bellman equation of dynamic programming: existence, uniqueness, and convergence", *Economic Theory* 56(2): 251–273, DOI `10.1007/s00199-013-0789-4`.
+
+Numbering from RIEB DP2013-35, revised 2 Dec 2013, Thm 2.1 on p. 5, not checked against the Springer print.
+
+This formalisation covers Theorem 2.1 for the liminf value. Lean names are relative to
 `Kamihigashi.OrderTheoreticBellman`. Where the Lean statement departs from the paper, see
 [departures from the source](corrections.md).
 
